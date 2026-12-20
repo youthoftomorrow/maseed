@@ -1,0 +1,14 @@
+{
+  "name": "MASEED · المسيد",
+  "short_name": "MASEED",
+  "description": "Prayer times, Adhan, Quran, duas and Islamic knowledge.",
+  "start_url": "app.html#/prayer",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f1e7",
+  "theme_color": "#4338a8",
+  "icons": [
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
