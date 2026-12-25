@@ -624,3 +624,15 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
   .baskets div { min-height: 110px; } .trace span { font-size: 46px; } .sheet h2 { margin: 14px 0 6px; } .draw-box { height: 190px; break-inside: avoid; } .small-box { height: 90px; } .learn-title { margin-bottom: 8px; }
   .sheet { border: 0; padding: 0; } .learn-box, .plan-table tr, .sheet-row, .keyverse { break-inside: avoid; } .learn h2 { break-after: avoid; }
 }
+
+/* The Good Tree, levels 7-12 */
+.stage-name { margin: 26px 0 2px; }
+.stage .shade { fill: #8a6240; opacity: .55; } .stage .water { stroke: #3f8fc4; stroke-width: 5; fill: none; stroke-linecap: round; }
+.stage .root { stroke: #7a4b2a; stroke-width: 3; fill: none; stroke-linecap: round; } .stage .beam { stroke: #c9973b; stroke-width: 3; fill: #f3dfae; stroke-linejoin: round; }
+.stage .basket { fill: #c9973b; }
+.deep { display: block; } .deep summary { display: flex; gap: 12px; align-items: center; cursor: pointer; list-style: none; }
+.deep summary::-webkit-details-marker { display: none; } .deep summary small { display: block; color: var(--c); font-weight: 700; }
+.deep summary > .icon:last-child { width: 18px; height: 18px; transition: transform .2s; } .deep[open] summary > .icon:last-child { transform: rotate(90deg); }
+.deep p { margin: 12px 0 0; } .project { margin: 0; padding-inline-start: 20px; } .learn-box .project li { display: list-item; margin: 6px 0; }
+.trace.terms { display: grid; justify-content: stretch; gap: 10px; text-align: start; } .trace.terms > div { min-height: 84px; border-bottom: 1px dashed #998; } .trace.terms span { font-size: 26px; color: inherit; -webkit-text-stroke: 0; }
+@media print { .deep:not([open]) > p { display: block; } }
