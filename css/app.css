@@ -473,7 +473,7 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .tafsir { font-size: 16px; line-height: 1.8; }
 .tafsir .rtl { direction: rtl; text-align: right; font-family: var(--arabic); font-size: 19px; }
 
-@media print { .rail, .tabbar, .topbar, .player { display: none !important; } .shell { display: block; } }
+@media print { .rail, .tabbar, .topbar, .player, .learn-top, .no-print { display: none !important; } .shell { display: block; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media (max-width: 520px) {
   .grid:has(> .tile) { grid-template-columns: 1fr 1fr; }
@@ -562,3 +562,65 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .plan-row.on .box { background: var(--good); border-color: var(--good); color: #fff; } .plan-row.on b { text-decoration: line-through; color: var(--muted); }
 .badge-star { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--primary-soft); color: var(--primary); font-weight: 800; margin-bottom: 8px; }
 .helpers > div { display: grid; grid-template-columns: 130px 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); } .helpers > div:first-child { border-top: 0; }
+
+/* ---------- The Good Tree classes ---------- */
+.level-row .stage { width: 74px; height: 74px; flex: none; }
+.level-row > .icon { width: 18px; height: 18px; color: var(--muted); }
+.level-row.soon { opacity: .75; box-shadow: none; }
+.level-row .badge { margin-top: 6px; }
+.level-row { --c: var(--teal); }
+.school-card { margin-bottom: 12px; background: linear-gradient(120deg, color-mix(in srgb, var(--teal) 16%, var(--surface)), var(--surface)); }
+.stage { fill: #5aa469; } .stage .soil, .good-tree .soil { fill: #a9764b; } .stage .brown { fill: #7a4b2a; }
+.stage .stem { stroke: #3f8a52; stroke-width: 3; fill: none; stroke-linecap: round; } .stage .trunk { stroke: #7a4b2a; stroke-width: 6; fill: none; stroke-linecap: round; }
+.stage .bloom { fill: #f7b9c4; } .stage .fruit, .good-tree .fruit { fill: #e2725b; }
+.tree-card p { margin: 6px 0 0; }
+.good-tree { width: 100%; max-width: 360px; height: auto; }
+.good-tree .trunk { stroke: #8a5a36; stroke-width: 7; fill: none; stroke-linecap: round; }
+.good-tree .leaf { fill: color-mix(in srgb, var(--teal) 12%, var(--surface)); stroke: color-mix(in srgb, var(--teal) 45%, transparent); stroke-width: 1; }
+.good-tree .leaf.on { fill: #4f9f62; stroke: #37794a; }
+.good-tree .leaf.on:nth-of-type(3n) { fill: #7dbb62; }
+.good-tree .fruit { stroke: #fff; stroke-width: 2; }
+.unit-block { margin-top: 22px; }
+.unit-band { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--radius); background: var(--c); color: #fff; margin-bottom: 10px; }
+.unit-band .icon { width: 28px; height: 28px; flex: none; } .unit-band b, .unit-band small { display: block; }
+.unit-block .stack > * + *, .game-match .stack > * + * { margin-top: 0; }
+.sheet-head img { border-radius: 8px; }
+.story-card { padding: 18px 20px; border-radius: var(--radius); background: linear-gradient(135deg, var(--saffron-soft), var(--coral-soft)); }
+.story-card h2 { margin: 0 0 6px; } .story-card .story { margin: 0; }
+.flip-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; }
+.flip-card { min-height: 116px; padding: 14px 10px; border-radius: 18px; border: 2px dashed color-mix(in srgb, var(--c) 45%, transparent); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.flip-card[aria-expanded="true"] { border-style: solid; background: color-mix(in srgb, var(--c) 10%, var(--surface)); }
+.flip-card .front { font: 30px/1.6 var(--arabic); } .flip-card .behind b, .flip-card .behind small { display: block; } .flip-card .behind small { color: var(--muted); font-size: 14px; }
+.game-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.game-row .grow { min-width: 140px; font-weight: 600; }
+.game-picks { display: flex; flex-wrap: wrap; gap: 6px; }
+.game-row .chip { min-height: 40px; padding: 8px 14px; white-space: normal; } .game-row .chip[disabled] { opacity: .45; cursor: default; }
+.game-row .chip.won { opacity: 1; background: var(--good); border-color: var(--good); color: #fff; } .game-row .chip.miss { border-color: var(--bad); color: var(--bad); }
+.game-num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; flex: none; background: color-mix(in srgb, var(--c) 18%, transparent); font-weight: 800; }
+.game-match { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow-wrap: anywhere; gap: 10px; align-items: start; } .game-match .answer { padding: 12px; min-height: 52px; } .game-match .answer[disabled]:not(.right) { opacity: .7; cursor: default; }
+.game-ok { color: var(--good); display: inline-flex; } .game-status { min-height: 24px; font-weight: 700; margin-top: 10px !important; }
+.answer.picked { border-color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--surface)); }
+.review > b { display: flex; gap: 10px; align-items: flex-start; } .review .icon { width: 20px; height: 20px; flex: none; margin-top: 2px; } .review.good .icon { color: var(--good); } .review.bad .icon { color: var(--bad); } .review p { margin: 5px 0 0; }
+.table-scroll { overflow-x: auto; } .plan-table { width: 100%; border-collapse: collapse; background: var(--surface); }
+.plan-table th, .plan-table td { border: 1px solid var(--line); padding: 10px 12px; text-align: start; vertical-align: top; } .plan-table th { background: var(--primary-soft); font-size: 14px; }
+.plan-table a { color: var(--primary); } .ar-word { font: 24px/1.5 var(--arabic); }
+.teacher-row { padding: 9px 0; border-top: 1px solid var(--line); } .teacher-row:first-of-type { margin-top: 10px; } .learn summary { cursor: pointer; }
+.name-line { display: flex; flex-wrap: wrap; gap: 12px 30px; margin: 14px 0; } .name-line i { display: inline-block; width: 190px; max-width: 50vw; border-bottom: 1.5px solid currentColor; }
+.sheet { background: #fff; color: #221d3d; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.sheet-head { display: flex; align-items: center; gap: 10px; font-weight: 700; } .sheet-head img { width: 34px; height: 34px; } .score-box { margin-inline-start: auto; border: 2px solid; border-radius: 10px; padding: 8px 14px 8px 40px; direction: ltr; }
+.sheet-row { display: flex; align-items: center; gap: 12px; margin: 10px 0; } .tickbox { display: inline-block; width: 26px; height: 26px; border: 2px solid currentColor; border-radius: 6px; flex: none; }
+.word-bank { display: flex; flex-wrap: wrap; gap: 8px; } .word-bank span { border: 1.5px dashed; border-radius: 10px; padding: 6px 12px; }
+.baskets { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .baskets div { border: 2px solid; border-radius: 0 0 26px 26px; min-height: 170px; padding: 10px; text-align: center; }
+.join div { display: flex; justify-content: space-between; gap: 40px; padding: 12px 0; }
+.trace { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 16px; text-align: center; } .trace span { display: block; font: 58px/1.6 var(--arabic); color: #fff; -webkit-text-stroke: 1.2px #221d3d; paint-order: stroke; } .trace small { color: #6f6a8a; }
+.draw-box { border: 2px dashed #9a94b5; border-radius: 16px; height: 220px; } .small-box { height: 110px; }
+.exam-q { margin: 14px 0; break-inside: avoid; } .exam-options { display: flex; flex-wrap: wrap; gap: 6px 26px; margin-top: 6px; }
+@media print {
+  :root, [data-theme="dark"] { --bg: #fff; --surface: #fff; --surface-2: #fff; --ink: #111; --ink-2: #222; --muted: #444; --line: #bbb; }
+  body { background: #fff; } .learn { max-width: none; } .learn a { color: inherit; text-decoration: none; }
+  .plan-table th, .plan-table td { padding: 6px 10px; }
+  main, #view { padding-top: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
+  .plan-table .tickbox { width: 20px; height: 20px; }
+  .baskets div { min-height: 110px; } .trace span { font-size: 46px; } .sheet h2 { margin: 14px 0 6px; } .draw-box { height: 190px; break-inside: avoid; } .small-box { height: 90px; } .learn-title { margin-bottom: 8px; }
+  .sheet { border: 0; padding: 0; } .learn-box, .plan-table tr, .sheet-row, .keyverse { break-inside: avoid; } .learn h2 { break-after: avoid; }
+}

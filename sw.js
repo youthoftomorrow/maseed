@@ -1,7 +1,7 @@
 // MASEED offline shell: the app's own files are cached on install; API answers are cached by the app (Cache API).
-const SHELL = "maseed-shell-v2";
+const SHELL = "maseed-shell-v5";
 const FILES = ["app.html", "css/app.css", "js/app/main.js", "js/app/core.js", "js/app/prayer.js", "js/app/quran.js", "js/app/duas.js",
-  "js/app/knowledge.js", "js/app/tools.js", "js/app/learn.js", "js/app/script.js", "data/kids_curriculum.json", "data/teens_curriculum.json", "data/content.json", "data/surahs.json", "data/ar.json", "assets/brand-mark.png",
+  "js/app/knowledge.js", "js/app/tools.js", "js/app/learn.js", "js/app/school.js", "js/app/script.js", "data/kids_curriculum.json", "data/teens_curriculum.json", "data/school_1.json", "data/school_2.json", "data/school_3.json", "data/school_4.json", "data/school_5.json", "data/school_6.json", "data/content.json", "data/surahs.json", "data/ar.json", "assets/brand-mark.png",
   "assets/skyline.png", "assets/icon-512.png", "assets/favicon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {

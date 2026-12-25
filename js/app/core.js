@@ -52,7 +52,7 @@ const webAr = {
   "Open in the app": "افتح في التطبيق", "Get the app": "حمّل التطبيق", "Start compass": "شغّل البوصلة",
   "Turn until the arrow points up": "استدر حتى يشير السهم إلى الأعلى", "You are facing the Qibla": "أنت متجه إلى القبلة",
   "from true north": "من الشمال الحقيقي", "Distance to the Kaaba": "المسافة إلى الكعبة", "km": "كم",
-  "Reset": "تصفير", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة", "Kids": "الأطفال", "Muslim Teens": "الشباب المسلم", "Mushaf style": "شكل المصحف", "Kids & teens": "الأطفال والشباب",
+  "Reset": "تصفير", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة", "Kids": "الأطفال", "Classes": "الدروس", "Muslim Teens": "الشباب المسلم", "Mushaf style": "شكل المصحف", "Kids & teens": "الأطفال والشباب",
 };
 export const lang = () => document.documentElement.lang === "ar" ? "ar" : "en";
 export const isAr = () => lang() === "ar";
@@ -343,7 +343,7 @@ function markNav(path) {
   const section = "/" + (path.split("/")[1] || "prayer");
   const map = { "/surah": "/quran", "/mushaf": "/quran", "/dua": "/duas", "/hisn": "/duas", "/ruqyah": "/duas", "/tasbih": "/duas",
     "/article": "/knowledge", "/prophets": "/knowledge", "/tree": "/knowledge", "/companions": "/knowledge", "/guide": "/knowledge",
-    "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
+    "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/school": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
   const tab = map[section] || section;
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${tab}` || a.getAttribute("href") === `#${section}`));
   $$("[data-nav][aria-current]").forEach((a) => a.setAttribute("aria-current", "page"));

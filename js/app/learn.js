@@ -26,7 +26,7 @@ const COURSES = {
       "على إتمام جميع دروس واختبارات الشباب المسلم. ثبّتك الله وجعلك نورًا لغيرك!"),
   },
 };
-const TINT = { gold: "#9c6a10", purple: "#6a4fb0", blue: "#23709f", green: "#27794c", orange: "#b9532a" };
+export const TINT = { gold: "#9c6a10", purple: "#6a4fb0", blue: "#23709f", green: "#27794c", orange: "#b9532a", teal: "#1f7676" };
 const tint = (unit) => TINT[unit.tint] || TINT.gold;
 
 // The course files name Apple's SF Symbols; these are the closest drawings in the site's icon set.
@@ -73,11 +73,11 @@ const doneIn = (unit, p) => unit.lessons.filter((l) => p.lessons.includes(l.key)
 const earned = (units, p) => units.every((u) => doneIn(u, p) === u.lessons.length && (p.stars[u.id] || 0) >= 2);
 /** Three stars for a perfect score, two from 75%, one from half. */
 export const starsFor = (score, total) => !total ? 0 : score === total ? 3 : score * 4 >= total * 3 ? 2 : score * 2 >= total ? 1 : 0;
-const shuffled = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+export const shuffled = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 // ---------- Verse / hadith ----------
 /** { arabic, isQuran, hafs, meaning, source } for a lesson's evidence, in the chosen Quran script. */
-function evidence(lesson, ar, hafs) {
+export function evidence(lesson, ar, hafs) {
   const pick = (v) => ar ? arDigits(v.ar) : v.en;
   if (lesson.verse) {
     const [s, range] = lesson.verse.ref.split(":"), [a, b = a] = range.split("-").map(Number), info = SURAHS[s - 1];
@@ -95,7 +95,7 @@ function evidence(lesson, ar, hafs) {
 }
 // AlQuran Cloud text of the kids' verses, for the "device font" choice.
 let plainHafs = null;
-async function deviceVerse(lesson) {
+export async function deviceVerse(lesson) {
   if (!lesson.verse || lesson.verse.words) return;
   const { mushafData, stripBasmala } = await import("./quran.js");
   const data = await mushafData();
@@ -104,7 +104,7 @@ async function deviceVerse(lesson) {
 
 // ---------- Page frame ----------
 /** A course page: `draw(k)` returns its HTML in the current language; the switch redraws without losing state. */
-function page(course, { title, back, draw, bind }) {
+export function page(course, { title, back, draw, bind }) {
   return {
     title: course.name.en, html: `<div class="learn" data-course="${course.id}"></div>`,
     mount(root) {
@@ -127,9 +127,9 @@ function page(course, { title, back, draw, bind }) {
     },
   };
 }
-const starRow = (n, k) => `<span class="stars" role="img" aria-label="${k(`${n} of 3 stars`, `${n} من 3 نجوم`)}">${[0, 1, 2].map((i) => `<i class="${i < n ? "on" : ""}">${icon("fav")}</i>`).join("")}</span>`;
-const bar = (value, total) => `<span class="bar"><i style="width:${total ? (value / total) * 100 : 0}%"></i></span>`;
-const langOf = (course) => { const ar = arabicOn(course); return [(en, a) => ar ? arDigits(a ?? en) : String(en), ar]; };
+export const starRow = (n, k) => `<span class="stars" role="img" aria-label="${k(`${n} of 3 stars`, `${n} من 3 نجوم`)}">${[0, 1, 2].map((i) => `<i class="${i < n ? "on" : ""}">${icon("fav")}</i>`).join("")}</span>`;
+export const bar = (value, total) => `<span class="bar"><i style="width:${total ? (value / total) * 100 : 0}%"></i></span>`;
+export const langOf = (course) => { const ar = arabicOn(course); return [(en, a) => ar ? arDigits(a ?? en) : String(en), ar]; };
 
 // ---------- Home ----------
 async function homeView(course) {
@@ -364,7 +364,7 @@ async function iconImage(name, color) {
   return img;
 }
 /** Lesson, result, section or certificate as a 1080 px wide picture with the MASEED mark; its height follows the text. */
-async function drawCard({ ar, color, icon: ic, heading, caption, title, stars, listTitle, points = [], quote, footnote, dua }) {
+export async function drawCard({ ar, color, icon: ic, heading, caption, title, stars, listTitle, points = [], quote, footnote, dua }) {
   const W = 1080, PAD = 72, measure = document.createElement("canvas").getContext("2d");
   const [glyph, mark] = await Promise.all([iconImage(ic, "#fff"), (async () => { const m = new Image(); m.src = "assets/brand-mark.png"; await m.decode().catch(() => {}); return m; })()]);
   const lines = (text, font, max, rtl) => {
@@ -416,7 +416,7 @@ async function drawCard({ ar, color, icon: ic, heading, caption, title, stars, l
   g.fillStyle = "#fff"; g.font = "700 26px Georgia, serif"; g.fillText("M A S E E D", W / 2 - 84, H - FOOT + 138);
   return canvas;
 }
-async function shareCard(options) { shareCanvas(await drawCard(options), "maseed.png"); }
+export async function shareCard(options) { shareCanvas(await drawCard(options), "maseed.png"); }
 
 /** Two big tiles for the Knowledge page. */
 export function courseTiles() {

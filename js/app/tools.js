@@ -16,7 +16,7 @@ export async function moreView() {
     ["#/ruqyah", "Ruqyah", "الرقية", "kaaba", "#6a4fb0"], ["#/tasbih", "Tasbih", "التسبيح", "beads", "#e2725b"],
     ["#/names", "99 Names", "الأسماء الحسنى", "star", "#d99a2b"], ["#/hadith/nawawi", "Hadith", "الحديث", "scroll", "#4338a8"],
     ["#/guide/hajj", "Hajj & Umrah", "الحج والعمرة", "kaaba", "#a2427a"], ["#/new-muslim", "New to Islam", "مسلم جديد", "heart", "#2a8c8c"],
-    ["#/kids", "Kids", "الأطفال", "sparkle", "#d99a2b"], ["#/teens", "Muslim Teens", "الشباب المسلم", "people", "#4338a8"],
+    ["#/school", "Classes", "الدروس", "tree", "#2a8c8c"], ["#/kids", "Kids", "الأطفال", "sparkle", "#d99a2b"], ["#/teens", "Muslim Teens", "الشباب المسلم", "people", "#4338a8"],
     ["#/mosques", "Mosques", "المساجد", "map", "#3d5aa6"], ["#/live", "Live radio", "البث المباشر", "radio", "#e2725b"],
     ["#/settings", "Settings", "الإعدادات", "settings", "#6f6a8a"], ["#/about", "About", "عن المسيد", "info", "#6f6a8a"],
   ];
