@@ -1,4 +1,5 @@
 // Quran: surah/juz/bookmark home, translated reader with recitation, word by word, tafsir, compare and hifz mode, and the Mushaf.
+import { loadHafs, ayahEnd, canvasQuranFont, textSheet } from "./script.js";
 import { C, SURAHS, store, t, isAr, esc, icon, head, getJSON, toast, modal, player, copyText, shareImage, nf, render, $, $$ } from "./core.js";
 
 const JUZ = ["1:1", "2:142", "2:253", "3:93", "4:24", "4:148", "5:82", "6:111", "7:88", "8:41", "9:93", "11:6", "12:53", "15:1", "17:1",
@@ -12,6 +13,7 @@ const surahName = (n) => SURAHS[n - 1];
 const pad3 = (n) => String(n).padStart(3, "0");
 export const ayahAudio = (s, a) => `https://verses.quran.com/Alafasy/mp3/${pad3(s)}${pad3(a)}.mp3`;
 
+const BASMALA = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ";
 /** Page number for a verse, from the 604 mushaf page starts. */
 export function pageOf(s, a) {
   const starts = C.mushafPages; let page = 1;
@@ -106,7 +108,8 @@ export async function surahView({ n, page, ayah }) {
   const edition = store.get("translation", isAr() ? "ar.muyassar" : "en.sahih");
   const body = await getJSON(`https://api.alquran.cloud/v1/surah/${s}/editions/quran-uthmani,${edition}`);
   const [arabic, trans] = body.data;
-  const ayahs = arabic.ayahs.map((a, i) => ({ n: a.numberInSurah, ar: stripBasmala(s, a.numberInSurah, a.text), tr: trans.ayahs[i]?.text || "", page: a.page }));
+  const hafs = await loadHafs(), cls = hafs ? " hafs" : "", basm = hafs?.get("1:1").text || BASMALA;
+  const ayahs = arabic.ayahs.map((a, i) => ({ n: a.numberInSurah, ar: hafs?.get(`${s}:${a.numberInSurah}`)?.text || stripBasmala(s, a.numberInSurah, a.text), tr: trans.ayahs[i]?.text || "", page: a.page }));
   const pages = [...new Set(ayahs.map((a) => a.page))];
   const pageNo = Number(page) && pages.includes(Number(page)) ? Number(page) : (ayah ? ayahs.find((a) => a.n === Number(ayah))?.page : pages[0]) || pages[0];
   const shown = ayahs.filter((a) => a.page === pageNo);
@@ -127,6 +130,7 @@ export async function surahView({ n, page, ayah }) {
       <button class="btn coral sm" data-play-surah>${icon("play")}${esc(t("Play surah"))}</button>
       <select data-edition style="width:auto;flex:1;min-width:150px" aria-label="${esc(t("Translation"))}">${TRANSLATIONS.map(([id, name]) => `<option value="${id}" ${id === edition ? "selected" : ""}>${esc(name)}</option>`).join("")}</select>
       <button class="iconbtn ${hifz.on ? "on" : ""}" data-hifz title="${esc(t("Memorise"))}" aria-label="${esc(t("Memorise"))}">${icon("beads")}</button>
+      <button class="iconbtn" data-style title="${esc(t("Mushaf style"))}" aria-label="${esc(t("Mushaf style"))}">Aa</button>
       <a class="iconbtn" href="#/mushaf/${pageNo}" title="Mushaf" aria-label="Mushaf">${icon("book")}</a>
     </div>
     ${hifz.on ? `<div class="card" style="margin-bottom:12px"><div class="grid" style="--min:220px">
@@ -134,9 +138,9 @@ export async function surahView({ n, page, ayah }) {
       <div class="field"><label>${esc(t("Repeat each ayah"))}</label><select data-rep>${[1, 2, 3, 5, 7, 10].map((x) => `<option ${x === hifz.repeat ? "selected" : ""}>${x}</option>`).join("")}</select></div>
     </div><p class="small muted" style="margin:8px 0 0">${esc(isAr() ? "في وضع الحفظ تُتلى كل آية بصوت العفاسي وتتكرر بالعدد المختار. انقر الكلمة المخفية لرؤيتها." : "In memorise mode each ayah is recited by Alafasy and repeated the chosen number of times. Tap a hidden word to peek.")}</p></div>` : ""}
     <div class="card" data-page style="touch-action:pan-y">
-      ${pi === 0 && s !== 1 && s !== 9 ? `<div class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>` : ""}
+      ${pi === 0 && s !== 1 && s !== 9 ? `<div class="bismillah${cls}">${basm}</div>` : ""}
       ${shown.map((a) => `<div class="ayah" id="a${a.n}" data-ayah="${a.n}">
-        <div class="arabic">${hifz.on ? masked(a.ar, a.n) : esc(a.ar)} <span class="end-mark">﴿${nf(a.n)}﴾</span></div>
+        <div class="arabic${cls}">${hifz.on ? masked(a.ar, a.n) : esc(a.ar)} <span class="end-mark">${ayahEnd(a.n, !!hafs)}</span></div>
         <div class="trans ${edition.startsWith("ar") ? "ar" : ""}">${esc(a.tr)}</div>
         <div class="tools">
           <span class="badge indigo">${nf(s)}:${nf(a.n)}</span>
@@ -190,6 +194,7 @@ export async function surahView({ n, page, ayah }) {
         if (b.dataset.peek !== undefined) { b.classList.toggle("masked"); return; }
         if (b.hasAttribute("data-play-surah")) return playSurah(1);
         if (b.dataset.from) return playSurah(Number(b.dataset.from));
+        if (b.hasAttribute("data-style")) return textSheet(render);
         if (b.hasAttribute("data-hifz")) { store.set("hifz", { ...hifz, on: !hifz.on }); render(); return; }
         const a = ayahs.find((x) => x.n === Number(b.dataset.mark || b.dataset.wbw || b.dataset.tafsir || b.dataset.compare || b.dataset.copy || b.dataset.img));
         if (!a) return;
@@ -199,7 +204,7 @@ export async function surahView({ n, page, ayah }) {
           b.classList.toggle("on", !has); toast(t(has ? "Removed" : "Saved"));
         }
         if (b.dataset.copy) copyText(`${a.ar}\n\n${a.tr}\n\n— Quran ${s}:${a.n}`);
-        if (b.dataset.img) shareImage({ arabic: a.ar, english: edition.startsWith("ar") ? "" : a.tr, source: `Quran · ${meta.englishName} ${s}:${a.n}` });
+        if (b.dataset.img) shareImage({ arabic: a.ar, arabicFont: canvasQuranFont(52, !!hafs), english: edition.startsWith("ar") ? "" : a.tr, source: `Quran · ${meta.englishName} ${s}:${a.n}` });
         if (b.dataset.wbw) wordByWord(s, a.n);
         if (b.dataset.tafsir) tafsir(s, a.n);
         if (b.dataset.compare) compare(s, a.n);
@@ -216,7 +221,7 @@ export async function surahView({ n, page, ayah }) {
     },
   };
 }
-function stripBasmala(s, n, text) {
+export function stripBasmala(s, n, text) {
   const clean = text.replace(/^\uFEFF/, "");
   if (n !== 1 || s === 1 || s === 9) return clean;
   const words = clean.split(" ");
@@ -276,40 +281,46 @@ async function compare(s, a) {
 }
 
 // ---------- Mushaf ----------
-let quranText = null;
+const quranText = {};
 /** Whole Uthmani text, once (cached for offline), grouped by page. */
 export async function mushafData() {
-  if (quranText) return quranText;
+  const hafs = await loadHafs(), key = hafs ? "hafs" : "cloud";
+  if (quranText[key]) return quranText[key];
+  if (hafs) {
+    const pages = Array.from({ length: 605 }, () => []), surahs = Array.from({ length: 114 }, (_, i) => ({ number: i + 1, ayahs: [] }));
+    for (const a of hafs.values()) { pages[a.page].push({ s: a.s, n: a.n, text: a.text, juz: a.juz }); surahs[a.s - 1].ayahs.push({ numberInSurah: a.n, text: a.text }); }
+    return (quranText[key] = { pages, surahs, hafs: true });
+  }
   const body = await getJSON("https://api.alquran.cloud/v1/quran/quran-uthmani");
   const pages = Array.from({ length: 605 }, () => []);
   for (const surah of body.data.surahs) for (const a of surah.ayahs) pages[a.page].push({ s: surah.number, n: a.numberInSurah, text: a.text, juz: a.juz });
-  quranText = { pages, surahs: body.data.surahs };
-  return quranText;
+  return (quranText[key] = { pages, surahs: body.data.surahs, hafs: false });
 }
 export async function mushafView({ page }) {
   const p = Math.min(604, Math.max(1, Number(page) || 1));
   const data = await mushafData();
-  const ayahs = data.pages[p];
+  const ayahs = data.pages[p], basm = data.hafs ? data.surahs[0].ayahs[0].text : BASMALA;
   store.set("mushafPage", p);
   const first = ayahs[0];
   const surahsOnPage = [...new Set(ayahs.map((a) => a.s))];
   let body = "";
   for (const a of ayahs) {
     if (a.n === 1) {
-      body += `</div><div class="banner">سُورَةُ ${esc(surahName(a.s).name.replace(/^سُورَةُ\s*/, ""))}</div>${a.s !== 1 && a.s !== 9 ? `<div class="basm">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>` : ""}<div class="text">`;
+      body += `</div><div class="banner">سُورَةُ ${esc(surahName(a.s).name.replace(/^سُورَةُ\s*/, ""))}</div>${a.s !== 1 && a.s !== 9 ? `<div class="basm">${basm}</div>` : ""}<div class="text">`;
     }
-    body += `<span class="a" data-a="${a.s}:${a.n}">${esc(stripBasmala(a.s, a.n, a.text))}</span> <span class="num">﴿${nf(a.n)}﴾</span> `;
+    body += `<span class="a" data-a="${a.s}:${a.n}">${esc(data.hafs ? a.text : stripBasmala(a.s, a.n, a.text))}</span> <span class="num">${ayahEnd(a.n, data.hafs)}</span> `;
   }
   const html = `
     <div class="row wrap" style="justify-content:space-between;margin-bottom:12px">
       <a class="back" href="#/quran" style="margin:0">${icon("chevron-left", "flip")}${esc(t("Quran"))}</a>
       <div class="row">
         <button class="iconbtn play" data-play-page aria-label="${esc(t("Play"))}">${icon("play")}</button>
+        <button class="iconbtn" data-style title="${esc(t("Mushaf style"))}" aria-label="${esc(t("Mushaf style"))}">Aa</button>
         <button class="iconbtn" data-size="-2" aria-label="A-">${icon("minus")}</button><button class="iconbtn" data-size="2" aria-label="A+">${icon("plus")}</button>
         <button class="iconbtn" data-jump aria-label="${esc(t("Page"))}">${icon("list")}</button>
       </div>
     </div>
-    <article class="paper" data-paper lang="ar">
+    <article class="paper${data.hafs ? " hafs-page" : ""}" data-paper lang="ar">
       <div class="head"><span>${esc(surahsOnPage.map((s) => surahName(s).name.replace(/^سُورَةُ\s*/, "")).join(" · "))}</span><span>الجزء ${nf(first.juz)}</span></div>
       <div class="text">${body}</div>
       <div class="foot"><span>${nf(p)}</span></div>
@@ -340,6 +351,7 @@ export async function mushafView({ page }) {
           for (let pg = p; pg <= Math.min(604, p + 20); pg++) for (const a of data.pages[pg]) items.push({ url: ayahAudio(a.s, a.n), title: `${surahName(a.s).englishName} ${a.s}:${a.n}`, sub: "Mishary Alafasy", group: "mushaf", key: `${a.s}:${a.n}`, page: pg });
           player.play(items);
         }
+        if (e.target.closest("[data-style]")) return textSheet(render);
         const size = e.target.closest("[data-size]");
         if (size) { const v = Math.min(44, Math.max(20, store.get("quranSize", 30) + Number(size.dataset.size))); store.set("quranSize", v); document.documentElement.style.setProperty("--quran-size", `${v}px`); }
         if (e.target.closest("[data-jump]")) {

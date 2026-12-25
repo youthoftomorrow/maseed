@@ -4,12 +4,13 @@ import { prayerView, qiblaView, startAdhanWatcher } from "./prayer.js";
 import { quranHome, surahView, mushafView } from "./quran.js";
 import { duasHome, duaCategory, duaDetail, hisnHome, hisnChapter, ruqyahView, tasbihView } from "./duas.js";
 import { knowledgeHome, articleView, prophetsView, treeView, companionsView, guideView, newMuslimView, hadithList, hadithView, namesView } from "./knowledge.js";
+import { learnRoutes } from "./learn.js";
 import { moreView, trackerView, calendarView, ramadanView, khatmahView, zakatView, mosquesView, liveView, settingsView, aboutView } from "./tools.js";
 
 const TABS = [["#/prayer", "Prayer", "mosque"], ["#/quran", "Quran", "book"], ["#/duas", "Duas", "hands"], ["#/knowledge", "Knowledge", "star"], ["#/more", "More", "grid"]];
 const RAIL = [
   [null, "Worship"], ["#/qibla", "Qibla", "compass"], ["#/tracker", "Tracker", "tracker"], ["#/tasbih", "Tasbih", "beads"], ["#/calendar", "Calendar", "calendar"], ["#/ramadan", "Ramadan", "moon"],
-  [null, "Learn"], ["#/hisn", "Hisn al-Muslim", "shield"], ["#/ruqyah", "Ruqyah", "kaaba"], ["#/hadith/nawawi", "Hadith", "scroll"], ["#/names", "Names of Allah", "star"], ["#/new-muslim", "New to Islam", "heart"],
+  [null, "Learn"], ["#/kids", "Kids", "sparkle"], ["#/teens", "Muslim Teens", "people"], ["#/hisn", "Hisn al-Muslim", "shield"], ["#/ruqyah", "Ruqyah", "kaaba"], ["#/hadith/nawawi", "Hadith", "scroll"], ["#/names", "Names of Allah", "star"], ["#/new-muslim", "New to Islam", "heart"],
   [null, "Tools"], ["#/khatmah", "Khatmah", "book"], ["#/zakat", "Zakat", "calc"], ["#/mosques", "Mosques", "map"], ["#/live", "Live radio", "radio"],
 ];
 
@@ -71,6 +72,7 @@ function routes() {
   route("/knowledge", knowledgeHome); route("/article/:id", articleView); route("/prophets", prophetsView); route("/tree", treeView);
   route("/companions", companionsView); route("/guide/:id", guideView); route("/new-muslim", newMuslimView);
   route("/hadith", hadithList); route("/hadith/:coll", hadithList); route("/hadith/:coll/:id", hadithView); route("/names", namesView);
+  learnRoutes(route);
   route("/more", moreView); route("/tracker", trackerView); route("/calendar", calendarView); route("/ramadan", ramadanView);
   route("/khatmah", khatmahView); route("/zakat", zakatView); route("/mosques", mosquesView); route("/live", liveView);
   route("/settings", settingsView); route("/about", aboutView);

@@ -1,5 +1,6 @@
 // Duas (Rabbana, Ramadan, 19 topics, feelings, favourites), Hisn al-Muslim with recordings, Ruqyah and the Tasbih.
 import { C, store, t, isAr, esc, icon, head, getJSON, toast, player, copyText, shareText, shareImage, nf, dayOfYearSeed, $, $$ } from "./core.js";
+import { ayahEnd } from "./script.js";
 import { mushafData, ayahAudio } from "./quran.js";
 
 const CAT_ICON = { rabbana: "hands", morningEvening: "sunrise", prayer: "mosque", mosque: "mosque", sleep: "moon", home: "map", meals: "heart",
@@ -192,7 +193,7 @@ export async function ruqyahView() {
     <h2 class="sec">${esc(isAr() ? "آيات الرقية" : "Verses")}</h2>
     ${R.passages.map((p, i) => `<article class="dua"><div class="title"><div class="grow">${esc(p.title)} <span class="ar muted">${esc(p.ar)}</span><div class="small muted">Quran ${p.surah}:${p.from}${p.to > p.from ? `–${p.to}` : ""}</div></div>
       <button class="iconbtn sm play" data-passage="${i}" aria-label="${esc(t("Play"))}">${icon("play")}</button></div>
-      ${verses(p).length ? `<div class="arabic quran" style="font-size:26px">${verses(p).map((a) => `${esc(a.text)} <span class="end-mark">﴿${nf(a.numberInSurah)}﴾</span>`).join(" ")}</div>` : ""}</article>`).join("")}
+      ${verses(p).length ? `<div class="arabic quran${data.hafs ? " hafs" : ""}" style="font-size:26px">${verses(p).map((a) => `${esc(a.text)} <span class="end-mark">${ayahEnd(a.numberInSurah, data.hafs)}</span>`).join(" ")}</div>` : ""}</article>`).join("")}
     <h2 class="sec">${esc(isAr() ? "أدعية من السنة" : "Duas from the Sunnah")}</h2>
     <div data-duas>${R.duas.map((d) => duaCard(d)).join("")}</div>
     <h2 class="sec">${esc(t("Hisn al-Muslim"))}</h2>

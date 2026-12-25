@@ -52,7 +52,7 @@ const webAr = {
   "Open in the app": "افتح في التطبيق", "Get the app": "حمّل التطبيق", "Start compass": "شغّل البوصلة",
   "Turn until the arrow points up": "استدر حتى يشير السهم إلى الأعلى", "You are facing the Qibla": "أنت متجه إلى القبلة",
   "from true north": "من الشمال الحقيقي", "Distance to the Kaaba": "المسافة إلى الكعبة", "km": "كم",
-  "Reset": "تصفير", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة",
+  "Reset": "تصفير", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة", "Kids": "الأطفال", "Muslim Teens": "الشباب المسلم", "Mushaf style": "شكل المصحف", "Kids & teens": "الأطفال والشباب",
 };
 export const lang = () => document.documentElement.lang === "ar" ? "ar" : "en";
 export const isAr = () => lang() === "ar";
@@ -136,6 +136,23 @@ const P = {
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>', tracker: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   scroll: '<path d="M7 3.5h11a2.5 2.5 0 0 1 0 5H17v10a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 18.5V17h10"/><path d="M7 3.5A2.5 2.5 0 0 0 4.5 6v11M17 8.5H7"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>', download: '<path d="M12 3v12M7.5 10.5L12 15l4.5-4.5M5 20h14"/>',
+  fav: '<path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.2 6.1L12 16.9l-5.5 3 1.2-6.1-4.5-4.2 6.1-.8z" fill="currentColor"/>',
+  trophy: '<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.5H3.5V7A3.5 3.5 0 0 0 7 10.5M17 5.5h3.5V7a3.5 3.5 0 0 1-3.5 3.5M12 14v3.5M8 20.5h8M9.5 17.5h5v3h-5z"/>',
+  medal: '<circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21.5l5-2.5 5 2.5-1.5-8M10 9l1.5 1.5L14.5 7.5"/>',
+  image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4 3 2.5 3.5-4 5 5"/>',
+  question: '<circle cx="12" cy="12" r="9"/><path d="M9.3 9.5a2.8 2.8 0 1 1 4 2.6c-.9.5-1.3 1-1.3 2M12 17.2h.01"/>',
+  chat: '<path d="M4 5.5h16v10.5H11l-4.5 4v-4H4zM8 9.5h8M8 12.5h5"/>', sparkle: '<path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8zM18.5 3.5v4M16.5 5.5h4M19 17v3.5M17.2 18.8h3.6"/>',
+  target: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/>', person: '<circle cx="12" cy="7" r="3.5"/><path d="M5 20.5a7 7 0 0 1 14 0"/>',
+  home: '<path d="M4 11l8-7 8 7v9.5h-5.5V15h-5v5.5H4z"/>', phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
+  headphones: '<path d="M4.5 15v-3a7.5 7.5 0 0 1 15 0v3M4.5 14H8v6H4.5zM16 14h3.5v6H16z"/>', drop: '<path d="M12 3s-6.5 7-6.5 11.5a6.5 6.5 0 0 0 13 0C18.5 10 12 3 12 3z"/>',
+  flame: '<path d="M12 21a6.5 6.5 0 0 1-6.5-6.5c0-4 3.5-5 4.5-11 3.5 2 4 5 4 7 1-.4 1.6-1.4 1.7-2.5 1.8 1.7 2.8 4 2.8 6.5A6.5 6.5 0 0 1 12 21z"/>', leaf: '<path d="M5 19C4 10 9 4.5 20 4.5 20 14.5 14.5 20 7 18M5 21c1-5 4-8.500 8-10.500"/>',
+  paw: '<circle cx="6" cy="11" r="1.800"/><circle cx="10" cy="7" r="1.800"/><circle cx="14.500" cy="7" r="1.800"/><circle cx="18.300" cy="11" r="1.800"/><path d="M12.200 12c-2.500 0-4.700 3-4.700 5.200 0 3 3 1.800 4.700 1.800s4.700 1.200 4.700-1.800c0-2.200-2.200-5.200-4.700-5.200z"/>',
+  bird: '<path d="M3 13c4 0 5-6 10-6 1-2.500 5-2.500 5.500.5L21 9l-2.500 1c0 5-3.500 8-8 8-3.500 0-6-1.500-7.500-5zM11 18v3M14 17.500V21M16 7.500h.01"/>', mountain: '<path d="M2.500 19.500L9 7l4 7 2.500-4 6 9.500z"/>',
+  fork: '<path d="M7 3v18M4.500 3v5a2.500 2.500 0 0 0 5 0V3M17 21V3c-2.500 1.500-3.500 4.500-3.500 8.500H17"/>', gift: '<path d="M4 9h16v4H4zM5.500 13v7.500h13V13M12 9v11.500M12 9C9 9 7 7.500 7.500 5.500S11 4 12 9c1-5 4-5.500 4.500-3.500S15 9 12 9z"/>',
+  cap: '<path d="M2.500 9.500L12 5l9.500 4.500L12 14zM6.500 11.500V16c3 2.500 8 2.500 11 0v-4.500M21.500 9.500V15"/>', scales: '<path d="M12 3.500v17M7.500 20.500h9M4 7h16M6 7l-3 7h6zM18 7l-3 7h6z"/>',
+  door: '<path d="M5 21V3.500h10V21M15 5.500h4V21M3 21h18M12 12.500h.01"/>', bed: '<path d="M3 19V6M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.800"/>', bag: '<path d="M5 8h14l1 12.500H4zM8.500 8V7a3.500 3.500 0 0 1 7 0v1"/>',
+  dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01"/>', columns: '<path d="M3 9l9-5.500L21 9zM5.500 9v9M10 9v9M14 9v9M18.500 9v9M3 20.500h18"/>',
+  layers: '<path d="M12 3.500l9 4.500-9 4.500L3 8zM3 12l9 4.500 9-4.500M3 16l9 4.500 9-4.500"/>', ban: '<circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/>', one: '<circle cx="12" cy="12" r="8.500"/><path d="M10.500 9.500L12.500 8v8"/>',
 };
 export function icon(name, cls = "") { return `<svg class="icon ${cls}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || ""}</svg>`; }
 
@@ -202,7 +219,7 @@ export async function shareText(title, text) {
 }
 
 /** Share card with the MASEED mark: Arabic, meaning and source on a dusk gradient. */
-export async function shareImage({ arabic, english, source }) {
+export async function shareImage({ arabic, english, source, arabicFont }) {
   const W = 1080, H = 1350, c = document.createElement("canvas");
   c.width = W; c.height = H;
   const g = c.getContext("2d");
@@ -220,7 +237,7 @@ export async function shareImage({ arabic, english, source }) {
     return y + Math.min(lines.length, 12) * lineH;
   };
   let y = 220;
-  if (arabic) y = wrap(arabic, '52px "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif', W - 200, 92, y, "#fff", true) + 40;
+  if (arabic) y = wrap(arabic, arabicFont || '52px "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif', W - 200, 92, y, "#fff", true) + 40;
   if (english) y = wrap(english, '34px -apple-system, "Segoe UI", Roboto, sans-serif', W - 220, 50, y, "rgba(255,255,255,.9)", false) + 20;
   if (source) wrap(source, '28px -apple-system, "Segoe UI", Roboto, sans-serif', W - 240, 40, y + 10, "#f2c066", false);
   const mark = new Image(); mark.src = "assets/brand-mark.png";
@@ -228,10 +245,14 @@ export async function shareImage({ arabic, english, source }) {
   if (mark.width) g.drawImage(mark, W / 2 - 50, H - 250, 100, 100);
   g.direction = "rtl"; g.font = '44px "Amiri", "Geeza Pro", serif'; g.fillStyle = "#f2c066"; g.fillText("المسيد", W / 2, H - 110);
   g.direction = "ltr"; g.font = '700 24px Georgia, serif'; g.fillStyle = "#fff"; g.fillText("M A S E E D", W / 2, H - 72);
+  return shareCanvas(c, "maseed.png");
+}
+/** Opens the share sheet with the picture where the browser can, otherwise downloads it. */
+export async function shareCanvas(c, name) {
   const blob = await new Promise((resolve) => c.toBlob(resolve, "image/png"));
-  const file = new File([blob], "maseed.png", { type: "image/png" });
+  const file = new File([blob], name, { type: "image/png" });
   if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], title: "MASEED" }); return; } catch { return; } }
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "maseed.png"; a.click();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); toast(t("Saved"));
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
 
@@ -322,7 +343,7 @@ function markNav(path) {
   const section = "/" + (path.split("/")[1] || "prayer");
   const map = { "/surah": "/quran", "/mushaf": "/quran", "/dua": "/duas", "/hisn": "/duas", "/ruqyah": "/duas", "/tasbih": "/duas",
     "/article": "/knowledge", "/prophets": "/knowledge", "/tree": "/knowledge", "/companions": "/knowledge", "/guide": "/knowledge",
-    "/new-muslim": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
+    "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
   const tab = map[section] || section;
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${tab}` || a.getAttribute("href") === `#${section}`));
   $$("[data-nav][aria-current]").forEach((a) => a.setAttribute("aria-current", "page"));

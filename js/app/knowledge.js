@@ -1,6 +1,7 @@
 // Knowledge hub: pillars, Islam & Sunnah, prophets (Muhammad ﷺ first) and their family tree, caliphs and companions,
 // step-by-step guides with Tawaf/Sa'i counters, New to Islam, hadith collections and the 99 Names.
 import { C, SURAHS, store, t, isAr, esc, icon, head, player, copyText, shareImage, nf, dayOfYearSeed, modal, $, $$ } from "./core.js";
+import { courseTiles } from "./learn.js";
 import { duaCard, bindDuaCards, duaOfTheDay } from "./duas.js";
 
 const allArticles = () => [...C.pillars, ...C.islamSunnah, ...C.prophets, ...C.khulafa, ...C.companions];
@@ -28,6 +29,8 @@ export async function knowledgeHome() {
       <div><h2 class="sec" style="margin-top:0">${esc(t("Hadith of the day"))}</h2>
         <a class="quote" href="#/hadith/hadith/${h.id}" style="display:block;color:inherit;text-decoration:none"><div class="arabic">${esc(h.ar)}</div><p>${esc(h.en)}</p><div class="small muted">${esc(h.narrator)} · ${esc(h.source)}</div></a></div>
     </div>
+    <h2 class="sec">${esc(t("Kids & teens"))} <span class="ar">الأطفال والشباب</span></h2>
+    ${courseTiles()}
     <h2 class="sec">${esc(isAr() ? "أركان الإسلام الخمسة" : "5 Pillars of Islam")}</h2>
     <div class="grid" style="--min:180px">${C.pillars.map((a, i) => articleTile(a, i)).join("")}</div>
     <h2 class="sec">${esc(t("Guides"))} <span class="ar">الأدلة</span></h2>

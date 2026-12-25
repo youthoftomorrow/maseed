@@ -1,5 +1,6 @@
 // Worship tools: prayer tracker (streaks, qada, fasts), Hijri calendar, Ramadan, Khatmah planner, Zakat, nearby mosques,
 // live Quran radio, settings, about, and the More grid.
+import { SCRIPTS, quranScript } from "./script.js";
 import { C, store, t, isAr, esc, icon, head, getJSON, toast, player, nf, hijri, dayKey, fmtTime, fmtDate, setLang, applyTheme, $, $$ } from "./core.js";
 import { location_, schedule, locate, locationForm, bindLocationForm, startAdhanWatcher, VOICES, methodName, methodId } from "./prayer.js";
 import { reciter, reciterStrip, bindReciterStrip } from "./quran.js";
@@ -15,6 +16,7 @@ export async function moreView() {
     ["#/ruqyah", "Ruqyah", "الرقية", "kaaba", "#6a4fb0"], ["#/tasbih", "Tasbih", "التسبيح", "beads", "#e2725b"],
     ["#/names", "99 Names", "الأسماء الحسنى", "star", "#d99a2b"], ["#/hadith/nawawi", "Hadith", "الحديث", "scroll", "#4338a8"],
     ["#/guide/hajj", "Hajj & Umrah", "الحج والعمرة", "kaaba", "#a2427a"], ["#/new-muslim", "New to Islam", "مسلم جديد", "heart", "#2a8c8c"],
+    ["#/kids", "Kids", "الأطفال", "sparkle", "#d99a2b"], ["#/teens", "Muslim Teens", "الشباب المسلم", "people", "#4338a8"],
     ["#/mosques", "Mosques", "المساجد", "map", "#3d5aa6"], ["#/live", "Live radio", "البث المباشر", "radio", "#e2725b"],
     ["#/settings", "Settings", "الإعدادات", "settings", "#6f6a8a"], ["#/about", "About", "عن المسيد", "info", "#6f6a8a"],
   ];
@@ -286,6 +288,7 @@ export async function settingsView() {
       <div class="log-row"><b>${esc(t("Language"))}</b><div class="seg" data-lang><button data-v="en" class="${!isAr() ? "on" : ""}">English</button><button data-v="ar" class="${isAr() ? "on" : ""}">العربية</button></div></div>
       <div class="log-row"><b>${esc(t("Theme"))}</b><div class="seg" data-theme-seg>${["auto", "light", "dark"].map((v) => `<button data-v="${v}" class="${store.get("theme", "auto") === v ? "on" : ""}">${esc(t(v[0].toUpperCase() + v.slice(1)))}</button>`).join("")}</div></div>
       <div class="log-row"><b>${esc(t("Text size"))} (${esc(t("Quran"))})</b><input type="range" min="20" max="44" step="2" value="${store.get("quranSize", 30)}" data-size style="width:160px;accent-color:var(--coral)"></div>
+      <div class="log-row"><b>${esc(t("Mushaf style"))}</b><div class="seg" data-script-seg>${SCRIPTS.map(([v, en, ar]) => `<button data-v="${v}" class="${quranScript() === v ? "on" : ""}">${esc(isAr() ? ar : en)}</button>`).join("")}</div></div>
       <div class="log-row"><b>${esc(t("Hijri date adjustment"))}</b><select data-offset style="width:auto">${[-2, -1, 0, 1, 2].map((v) => `<option value="${v}" ${Number(store.get("hijriOffset", 0)) === v ? "selected" : ""}>${v > 0 ? "+" : ""}${nf(v)}</option>`).join("")}</select></div>
     </div>
     <h2 class="sec">${esc(t("Prayer"))}</h2>
@@ -302,6 +305,7 @@ export async function settingsView() {
     bindReciterStrip(root);
     $("[data-lang]", root).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { setLang(b.dataset.v); location.reload(); } });
     $("[data-theme-seg]", root).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; store.set("theme", b.dataset.v); applyTheme(); $$("[data-theme-seg] button", root).forEach((x) => x.classList.toggle("on", x === b)); });
+    $("[data-script-seg]", root).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; store.set("quranScript", b.dataset.v); $$("[data-script-seg] button", root).forEach((x) => x.classList.toggle("on", x === b)); });
     $("[data-size]", root).addEventListener("input", (e) => { store.set("quranSize", Number(e.target.value)); applyTheme(); });
     $("[data-offset]", root).addEventListener("change", (e) => { store.set("hijriOffset", Number(e.target.value)); toast(isAr() ? hijri().ar : hijri().en); });
     $("[data-notify]", root).addEventListener("click", async () => { if ("Notification" in window) { await Notification.requestPermission(); location.reload(); } });
@@ -325,6 +329,7 @@ export async function aboutView() {
     <div class="card small"><ul style="margin:0;padding-inline-start:18px;line-height:1.9">
       <li>Prayer times: AlAdhan API · City search: Open-Meteo · Places: OpenStreetMap (Nominatim, Overpass)</li>
       <li>Quran text and translations: AlQuran Cloud (Tanzil) · Word by word, tafsir, recitations: Quran.com</li>
+      <li>Madinah Mushaf font and text: King Fahd Complex for the Printing of the Holy Quran</li>
       <li>Reciters' audio: Quran.com and mp3quran.net · Live radio: mp3quran.net</li>
       <li>Hisn al-Muslim text and recordings: hisnmuslim.com</li>
       <li>Adhan recordings (Wikimedia Commons): Beautiful Adhan (CC0), Madinah (CC BY 3.0), Sabah Fakhri (public domain), Aaqib Azeez (CC0), Traditional Adhan (CC BY-SA 4.0)</li>

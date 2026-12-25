@@ -19,6 +19,8 @@ in the "Dusk & Saffron" palette: sand paper, indigo ink, coral and saffron, with
 | `quran.js` | Surahs / Juz / Bookmarks, 10 reciters (switch keeps the ayah), reader paged by mushaf page with 5 translations, word by word, tafsir (Ibn Kathir, Muyassar, Sa'di), translation compare, memorise mode (hide words, repeat each ayah), the 604-page Mushaf (swipe like a printed mushaf, recitation follows the page) |
 | `duas.js` | 122 duas (Rabbana, Ramadan, 19 topics, feelings, favourites) with real recordings, Hisn al-Muslim (132 chapters, same repairs as the apps), Ruqyah, Tasbih |
 | `knowledge.js` | Pillars, Islam & Sunnah, 25 prophets with Muhammad ﷺ first, family tree, caliphs and companions, the ten promised Paradise, Hajj/Umrah/Wudu/Salah/Janazah guides (Tawaf and Sa'i counters, Ihram checklist), New to Islam, Nawawi 40 / Qudsi / hadith collection, 99 Names with recordings |
+| `learn.js` | Islam for Kids (11 units, 48 lessons) and Muslim Teens (5 units, 25 lessons): own EN/AR switch, search, quizzes, stars, certificate, daily plan, lessons and results shared as pictures. Data: `data/kids_curriculum.json`, `data/teens_curriculum.json` |
+| `script.js` | Quran script: Madinah Mushaf (`assets/fonts/KFGQPCHafsV30.ttf`, unmodified, with its own text `data/quran_hafs.txt`) or the device font with the AlQuran Cloud text; never mix font and text |
 | `tools.js` | Prayer tracker (streaks, qada, fasts), Hijri calendar with events and sunnah fasts, Ramadan suhoor/iftar, Khatmah planner, Zakat calculator, nearby mosques (OpenStreetMap), live Quran radio, settings, about |
 | `core.js` | Storage, English/Arabic (reuses the app's `Localizable.xcstrings` translations in `data/ar.json`), cached fetch, audio player, router, share image with the MASEED mark |
 
@@ -28,6 +30,8 @@ Content (`data/content.json`) is exported from the iOS app so both show exactly 
 ```bash
 TEST_RUNNER_MASEED_EXPORT=$PWD/website/data/content.json xcodebuild -project Noor.xcodeproj -scheme Noor -destination 'platform=iOS Simulator,name=iPhone 17' test -only-testing:NoorTests/WebContentExport
 ```
+
+The courses, Hafs text and Hafs font come straight from the iOS app: run `design/courses/sync.sh` after rebuilding them.
 
 Browsers can only play the Adhan while the page is open; the apps use system alarms for that.
 
