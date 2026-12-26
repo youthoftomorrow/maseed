@@ -647,3 +647,18 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .trace.terms { display: grid; justify-content: stretch; gap: 10px; text-align: start; } .trace.terms > div { min-height: 84px; border-bottom: 1px dashed #998; } .trace.terms span { font-size: 26px; color: inherit; -webkit-text-stroke: 0; }
 @media print { .deep:not([open]) > p { display: block; } }
 .stack > *, .learn-box > * { min-width: 0; } .assess, .explain, .learn-box { overflow-wrap: anywhere; }
+
+/* Printed lessons: what a tap reveals on screen is shown on paper */
+.print-panel { display: grid; gap: 10px; margin-bottom: 18px; } .print-panel .chips-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.print-option { display: flex; gap: 10px; align-items: center; min-height: 32px; cursor: pointer; } .print-option input { width: 20px; height: 20px; flex: none; accent-color: var(--primary); }
+.handout + .handout { margin-top: 34px; padding-top: 24px; border-top: 2px dashed var(--line); } .handout-title { font-size: 26px !important; margin: 10px 0 14px !important; }
+.handout .flip-card { cursor: default; } .handout .flip-card .write-line { width: 100%; } .handout .answers { margin-top: 14px; padding: 12px 16px; border-radius: 12px; border: 1px dashed var(--c); }
+.handout .learn-box ul:not(.list-box ul), .handout .learn-box ol { padding-inline-start: 22px; } .handout .learn-box:not(.list-box) li { display: list-item; margin: 5px 0; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .learn:has(.handout) > .learn-title { display: none; }
+  .handout + .handout { break-before: page; margin: 0; padding: 0; border: 0; } .handout .stack { display: block; } .handout .stack > * { margin-bottom: 12px; }
+  .handout .story-card, .handout .flip-cards, .handout .answers { break-inside: avoid; } .handout h3, .handout h4 { break-after: avoid; } .handout .story { font-size: 16px; }
+  .flip-card .behind[hidden] { display: block !important; } /* printing the lesson page itself also shows the meanings */
+  .learn details::details-content { content-visibility: visible; display: block; height: auto; }
+}

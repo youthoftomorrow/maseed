@@ -147,6 +147,7 @@ function programme(cfg) {
           ${d.project ? projectBox(d, k) : ""}
           <a class="hero-card row grand" style="margin-top:22px" href="#/${base}/${n}/quiz/exam">${icon("trophy")}<span class="grow"><b>${k("Final exam", "الاختبار النهائي")}</b><p>${k(`${d.exam.length} questions. Answers are shown at the end.`, `${d.exam.length} سؤالًا، وتظهر الإجابات في النهاية.`)}</p></span>${p.exam ? `<b>${k(`${p.exam}%`, `${p.exam}٪`)}</b>` : ""}</a>
           ${graduated(d, p) ? `<a class="btn coral wide" href="#/${base}/${n}/certificate">${icon("medal")}${k("See my certificate", "شاهد شهادتي")}</a>` : `<p class="small muted row">${icon("medal")}<span>${k(`Finish every lesson and score ${PASS}% or more in the exam to earn your certificate.`, `أكمل كل الدروس واحصل على ${PASS}٪ أو أكثر في الاختبار لتنال شهادتك.`)}</span></p>`}
+          <a class="unit-row" style="--c:#c2603f;margin-top:8px" href="#/${base}/${n}/print/all/all"><span class="ico">${icon("scroll")}</span><span class="grow"><b>${k("Print the lessons", "طباعة الدروس")}</b><small>${k("With the card meanings and answers shown", "مع إظهار معاني البطاقات والإجابات")}</small></span>${icon("chevron-right", "flip")}</a>
           <a class="unit-row" style="--c:#2a8c8c;margin-top:8px" href="#/${base}/${n}/teacher"><span class="ico">${icon("cap")}</span><span class="grow"><b>${k("Teachers' room", "غرفة المعلم")}</b><small>${k("Handbook, lesson plans, worksheets, exam paper", "الدليل، وخطط الدروس، وأوراق العمل، وورقة الاختبار")}</small></span>${icon("chevron-right", "flip")}</a>`;
       },
     });
@@ -199,7 +200,8 @@ function programme(cfg) {
   const modelAnswers = (x, k, ar) => `<h4>${k("Question 1", "السؤال الأول")}</h4><ol>${x.fill.map((f) => `<li>${blank(f, ar, true)}</li>`).join("")}</ol>
     <h4>${k("Question 2", "السؤال الثاني")}</h4><ol>${x.tf.map((q) => `<li>${q.answer ? "✓" : "✗"} ${g(k, q.text)}</li>`).join("")}</ol>
     <h4>${k("Question 3", "السؤال الثالث")}</h4><ol><li>${g(k, x.define.text)}</li><li>${g(k, x.ask.answer)}</li>${x.lists.map((l) => `<li>${l.items.map((i) => g(k, i)).join(k("; ", "؛ "))}</li>`).join("")}</ol>`;
-  function explainBox(lesson, k, ar, quote, c) {
+  /** `answers`: null shows them behind a button, true prints them, false leaves them out. */
+  function explainBox(lesson, k, ar, quote, c, answers = null) {
     const x = lesson.explain; if (!x) return "";
     let i = 0; const no = () => { i++; return `<span class="no">${ar ? AR_DIGITS(i) : i}</span>`; };
     return `<section class="explain" style="--c:${c}">
@@ -207,7 +209,7 @@ function programme(cfg) {
       <h3>${no()}${g(k, x.ask.question)}</h3><p>${g(k, x.ask.answer)}</p>${lesson.text ? "" : quote(k, ar)}
       ${x.lists.map((l) => `<h3>${no()}${g(k, l.title)}</h3><ul>${l.items.map((t) => `<li>${g(k, t)}</li>`).join("")}</ul>`).join("")}
       <h3>${no()}${k("Assessment", "التقويم")}</h3><div class="assess">${assessment(x, k, ar)}
-        <details><summary>${k("Show model answers", "أظهر الإجابات النموذجية")}</summary>${modelAnswers(x, k, ar)}</details></div>
+        ${answers === null ? `<details><summary>${k("Show model answers", "أظهر الإجابات النموذجية")}</summary>${modelAnswers(x, k, ar)}</details>` : answers ? `<div class="answers"><b>${k("Model answers", "الإجابات النموذجية")}</b>${modelAnswers(x, k, ar)}</div>` : ""}</div>
       <p class="sum"><b>${k("Lesson summary", "خلاصة الدرس")}:</b> ${g(k, x.sum)}</p></section>`;
   }
 
@@ -236,6 +238,7 @@ function programme(cfg) {
             ${box("chat", older(d) ? k("Discuss", "ناقشوا") : k("Talk about it", "تحاوروا"), `<p>${g(k, lesson.talk)}</p>`, TINT.blue)}</div>
           <div class="learn-actions"><a class="btn coral wide" href="${next}" data-done>${last ? k("Done! Start the quiz", "أنهيت! ابدأ الاختبار") : k("Done! Next lesson", "أنهيت! الدرس التالي")}</a>
             ${index > 0 ? `<a class="btn ghost" href="#/${base}/${n}/lesson/${unit.id}/${index}">${icon("chevron-left", "flip")}${k("Previous", "السابق")}</a>` : ""}
+            <a class="btn ghost" href="#/${base}/${n}/print/${unit.id}/${index + 1}">${icon("book")}${k("Print the lesson", "طباعة الدرس")}</a>
             <a class="btn ghost" href="#/${base}/${n}/sheet/${unit.id}/${index + 1}">${icon("scroll")}${k("Worksheet", "ورقة العمل")}</a>
             <a class="btn ghost" href="#/${base}/${n}/plan/${unit.id}/${index + 1}">${icon("cap")}${k("Lesson plan", "خطة الدرس")}</a>
             <button class="btn ghost" data-share>${icon("image")}${k("Share as image", "مشاركة كصورة")}</button></div>`;
@@ -368,7 +371,7 @@ function programme(cfg) {
   // ---------- Teachers' room ----------
   const printButton = (k) => `<button class="btn coral no-print" data-print>${icon("scroll")}${k("Print or save as PDF", "طباعة أو حفظ PDF")}</button>`;
   const bindPrint = (root) => root.addEventListener("click", (e) => { if (e.target.closest("[data-print]")) window.print(); });
-  const table = (heads, rows) => `<div class="table-scroll"><table class="plan-table"><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const table = (heads, rows) => `<div class="table-scroll"><table class="plan-table">${heads.length ? `<thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead>` : ""}<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 
   /** Two lessons a week; each unit's quiz is given with its last lesson, then a review week and an exam week. */
   function weeks(d) {
@@ -443,6 +446,56 @@ function programme(cfg) {
       }, bind: bindPrint,
     });
   }
+  /** The game on paper: solved, or as a task to fill in. */
+  function gameOnPaper(gm, k, solved, index) {
+    const line = (a, b) => `<li>${a} <b class="filled">${b}</b></li>`, prompt = gm.prompt ? `<p>${g(k, gm.prompt)}</p>` : "";
+    if (gm.type === "tf") return `<ul>${gm.items.map((x) => solved ? line(g(k, x.text), x.answer ? "✓" : "✗") : `<li>${g(k, x.text)} <span class="mark-gap">(&emsp;)</span></li>`).join("")}</ul>`;
+    if (gm.type === "sort") return solved ? gm.bins.map((b, i) => `<p style="margin:8px 0 0"><b>${g(k, b)}</b></p><ul>${gm.items.filter((x) => x.bin === i).map((x) => `<li>${g(k, x.text)}</li>`).join("")}</ul>`).join("")
+      : `<p class="word-bank">${turned(gm.items, index).map((x) => `<span>${g(k, x.text)}</span>`).join("")}</p><div class="baskets">${gm.bins.map((b) => `<div><b>${g(k, b)}</b></div>`).join("")}</div>`;
+    if (gm.type === "order") return prompt + (solved ? `<ol>${gm.items.map((x) => `<li>${g(k, x)}</li>`).join("")}</ol>` : jumbled(gm.items).map((x) => `<p class="sheet-row"><span class="tickbox"></span>${g(k, x)}</p>`).join(""));
+    return prompt + (solved ? table([], gm.items.map((x) => [g(k, x.a), g(k, x.b)])) : `<div class="join">${gm.items.map((x, i) => `<div><span>${g(k, x.a)} ●</span><span>● ${g(k, turned(gm.items, 0)[i].b)}</span></div>`).join("")}</div>`);
+  }
+  /** The lesson as a handout. What a tap reveals on screen is printed openly: card meanings, model answers, the solved game. */
+  function handout({ d, unit, lesson, index }, k, ar, quote, show) {
+    const c = tint(unit);
+    return `<article class="handout" style="--c:${c}"><div class="sheet-head"><img src="assets/icon-512.png" alt=""><span>${k(`${SCHOOL.name.en} · Level ${d.n} · ${unit.title.en} · Lesson ${index + 1}`, `${SCHOOL.name.ar} · المستوى ${d.n} · ${unit.title.ar} · الدرس ${index + 1}`)}</span></div>
+      <h2 class="handout-title">${g(k, lesson.title)}</h2><div class="stack">${list(k("Today I will", "سأتعلم اليوم أن"), lesson.goals, "target", TINT.blue, k)}
+      ${explainBox(lesson, k, ar, quote, c, show.answers)}
+      <section class="story-card"><h2>${older(d) ? k("The scene", "المشهد") : k("Story time", "وقت القصة")}</h2><p class="story">${g(k, lesson.story)}</p></section>
+      <section><h2>${older(d) ? k("Key terms", "مصطلحات الدرس") : k("Word cards", "بطاقات الكلمات")}</h2><div class="flip-cards">${lesson.words.map((w) => `<div class="flip-card" aria-expanded="${show.cards}"><span class="front" lang="ar" dir="rtl">${esc(w.ar)}</span>${show.cards ? `<span class="behind">${ar ? "" : `<b>${esc(w.en)}</b>`}<small>${g(k, w.hint)}</small></span>` : `<i class="write-line"></i>`}</div>`).join("")}</div></section>
+      ${lettersBox(lesson, k)}${list(k("Remember", "تذكّر"), lesson.points, "fav", c, k)}${lesson.explain && !lesson.text ? "" : quote(k, ar)}
+      ${box("dice", older(d) ? k("Test your understanding", "اختبر فهمك") : k("Play and learn", "العب وتعلّم"), gameOnPaper(lesson.game, k, show.answers, index), TINT.purple)}
+      ${lesson.deep ? box("search", k("Think deeper", "فكّر أعمق"), `<p><b>${g(k, lesson.deep.question)}</b></p>${show.answers ? `<p>${g(k, lesson.deep.answer)}</p>` : `<i class="write-line"></i><i class="write-line"></i>`}`, TINT.teal) : ""}
+      ${box("hands", older(d) ? k("Put it into practice", "من العلم إلى العمل") : k("Do it!", "طبّق!"), `<p>${g(k, lesson.activity)}</p>`, TINT.orange)}
+      ${box("chat", older(d) ? k("Discuss", "ناقشوا") : k("Talk about it", "تحاوروا"), `<p>${g(k, lesson.talk)}</p>`, TINT.blue)}</div></article>`;
+  }
+  /** One lesson, its unit or the whole level; `print/all/all` opens with the whole level chosen. */
+  async function printView(params) {
+    const { n } = params, d = await level(n), whole = params.unit === "all";
+    if (!d) return away();
+    const unit = whole ? d.units[0] : d.units.find((u) => u.id === params.unit), at = whole ? 0 : Number(params.i) - 1;
+    if (!unit?.lessons[at]) return away();
+    const show = { cards: true, answers: true }, quotes = new Map();
+    let scope = whole ? "level" : "lesson";
+    const chosen = () => (scope === "level" ? d.units : [unit]).flatMap((u) => u.lessons.map((lesson, index) => ({ d, unit: u, lesson, index }))).filter((x) => scope !== "lesson" || x.lesson === unit.lessons[at]);
+    const prepare = () => Promise.all(chosen().filter((x) => !quotes.has(x.lesson)).map(async (x) => quotes.set(x.lesson, await quoteFor(x.lesson))));
+    await prepare();
+    return page(SCHOOL, {
+      title: (k) => scope === "lesson" ? k("Print the lesson", "طباعة الدرس") : k("Print the lessons", "طباعة الدروس"), back: whole ? `#/${base}/${n}` : `#/${base}/${n}/lesson/${unit.id}/${at + 1}`,
+      draw(k, ar) {
+        const scopes = [...(whole ? [] : [["lesson", k("This lesson", "هذا الدرس")], ["unit", k("The whole unit", "الوحدة كاملة")]]), ["level", k("The whole level", "المستوى كاملًا")]];
+        const option = (key, label) => `<label class="print-option"><input type="checkbox" data-show="${key}" ${show[key] ? "checked" : ""}><span>${label}</span></label>`;
+        return `<div class="card no-print print-panel"><b>${k("What should be printed?", "ماذا تريد أن تطبع؟")}</b><div class="chips-row">${scopes.map(([id, label]) => `<button class="chip ${scope === id ? "on" : ""}" data-scope="${id}" aria-pressed="${scope === id}">${label}</button>`).join("")}</div>
+          <b>${k("Show what appears on tapping", "إظهار ما يظهر عند الضغط")}</b>${option("cards", k("Meanings of the cards", "معاني البطاقات"))}${option("answers", k("Model answers and the solved game", "الإجابات النموذجية وحل النشاط"))}
+          <div>${printButton(k)}</div></div>${chosen().map((x) => handout(x, k, ar, quotes.get(x.lesson), show)).join("")}`;
+      },
+      bind(root, paint) {
+        bindPrint(root);
+        root.addEventListener("click", async (e) => { const b = e.target.closest("[data-scope]"); if (!b) return; scope = b.dataset.scope; await prepare(); paint(); $(`[data-scope="${scope}"]`, root)?.focus({ preventScroll: true }); });
+        root.addEventListener("change", (e) => { const key = e.target.dataset.show; if (!key) return; show[key] = e.target.checked; paint(); $(`[data-show="${key}"]`, root).focus({ preventScroll: true }); });
+      },
+    });
+  }
   async function paperView({ n }, key = false) {
     const d = await level(n);
     if (!d) return away();
@@ -480,7 +533,7 @@ function programme(cfg) {
   }
   function routes(route) {
     route(`/${base}`, homeView); route(`/${base}/:n`, levelView); route(`/${base}/:n/lesson/:unit/:i`, lessonView); route(`/${base}/:n/quiz/:unit`, quizView);
-    route(`/${base}/:n/certificate`, certificateView); route(`/${base}/:n/teacher`, teacherView); route(`/${base}/:n/plan/:unit/:i`, planView); route(`/${base}/:n/sheet/:unit/:i`, sheetView);
+    route(`/${base}/:n/certificate`, certificateView); route(`/${base}/:n/teacher`, teacherView); route(`/${base}/:n/plan/:unit/:i`, planView); route(`/${base}/:n/sheet/:unit/:i`, sheetView); route(`/${base}/:n/print/:unit/:i`, printView);
     route(`/${base}/:n/paper`, (p) => paperView(p)); route(`/${base}/:n/key`, (p) => paperView(p, true)); route(`/${base}/:n/practical`, practicalView);
   }
   addEventListener("hashchange", hush);
