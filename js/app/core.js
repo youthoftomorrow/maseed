@@ -343,7 +343,7 @@ function markNav(path) {
   const section = "/" + (path.split("/")[1] || "prayer");
   const map = { "/surah": "/quran", "/mushaf": "/quran", "/dua": "/duas", "/hisn": "/duas", "/ruqyah": "/duas", "/tasbih": "/duas",
     "/article": "/knowledge", "/prophets": "/knowledge", "/tree": "/knowledge", "/companions": "/knowledge", "/guide": "/knowledge",
-    "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/school": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
+    "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/school": "/knowledge", "/quran-classes": "/knowledge", "/arabic-classes": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
   const tab = map[section] || section;
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${tab}` || a.getAttribute("href") === `#${section}`));
   $$("[data-nav][aria-current]").forEach((a) => a.setAttribute("aria-current", "page"));
