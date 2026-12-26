@@ -225,6 +225,7 @@ function programme(cfg) {
       title: (k) => k(lesson.title.en, lesson.title.ar), back: `#/${base}/${n}`,
       draw(k, ar) {
         return `<div class="lesson-sub" style="--c:${c}"><span class="ico">${icon(lesson.icon)}</span>${k(`Level ${d.n} · ${unit.title.en} · Lesson ${index + 1} of ${unit.lessons.length}`, `المستوى ${d.n} · ${unit.title.ar} · الدرس ${index + 1} من ${unit.lessons.length}`)}</div>
+          <a class="btn coral no-print" style="margin-top:12px" href="#/${base}/${n}/print/${unit.id}/${index + 1}">${icon("scroll")}${k("Print this lesson", "طباعة هذا الدرس")}</a>
           <div class="stack" style="margin-top:14px">${list(k("Today I will", "سأتعلم اليوم أن"), lesson.goals, "target", TINT.blue, k)}
             ${explainBox(lesson, k, ar, quote, c)}
             <section class="story-card" style="--c:${c}"><h2>${older(d) ? k("The scene", "المشهد") : k("Story time", "وقت القصة")}</h2><p class="story">${g(k, lesson.story)}</p></section>
