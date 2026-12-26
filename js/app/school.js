@@ -188,6 +188,29 @@ function programme(cfg) {
   const list = (title, items, ic, color, k) => `<section class="learn-box list-box" style="--c:${color}"><div><h2>${title}</h2><ul>${items.map((x) => `<li>${icon(ic)}<span>${g(k, x)}</span></li>`).join("")}</ul></div></section>`;
   const box = (ic, title, html, color) => `<section class="learn-box" style="--c:${color}">${icon(ic)}<div class="grow"><h2>${title}</h2>${html}</div></section>`;
 
+  // ---------- The explanation before the story: definition, key question with its evidence, lists, assessment, summary ----------
+  const AR_DIGITS = (x) => String(x).replace(/\d/g, (c) => "٠١٢٣٤٥٦٧٨٩"[c]);
+  const blank = (f, ar, answer) => { const [a, b, c] = f[ar ? "ar" : "en"]; return `${esc(a)}${answer ? `<b class="filled">${esc(b)}</b>` : `<span class="blank">${".".repeat(14)}</span>`}${esc(c)}`; };
+  const written = (x, k) => [k(`Define: ${x.define.term.en}.`, `عرّف: ${x.define.term.ar}.`), g(k, x.ask.question), ...x.lists.map((l) => k(`Give three points: ${l.title.en}.`, `اذكر ثلاث نقاط: ${l.title.ar}.`))].map((s) => s.replace(/([?؟])\.$/, "$1")).map((s, i) => i === 1 ? s : esc(s));
+  /** The assessment as printed or shown: `lines` adds writing lines. */
+  const assessment = (x, k, ar, lines = false) => `<h4>${k("Question 1: Complete.", "السؤال الأول: أكمل:")}</h4><ol>${x.fill.map((f) => `<li>${blank(f, ar)}</li>`).join("")}</ol>
+    <h4>${k("Question 2: Write ✓ or ✗.", "السؤال الثاني: ضع علامة (✓) أو (✗):")}</h4><ol>${x.tf.map((q) => `<li>${g(k, q.text)} <span class="mark-gap">(&emsp;)</span></li>`).join("")}</ol>
+    <h4>${k("Question 3: Answer.", "السؤال الثالث: أجب:")}</h4><ol>${written(x, k).map((q) => `<li>${q}${lines ? `<i class="write-line"></i><i class="write-line"></i>` : ""}</li>`).join("")}</ol>`;
+  const modelAnswers = (x, k, ar) => `<h4>${k("Question 1", "السؤال الأول")}</h4><ol>${x.fill.map((f) => `<li>${blank(f, ar, true)}</li>`).join("")}</ol>
+    <h4>${k("Question 2", "السؤال الثاني")}</h4><ol>${x.tf.map((q) => `<li>${q.answer ? "✓" : "✗"} ${g(k, q.text)}</li>`).join("")}</ol>
+    <h4>${k("Question 3", "السؤال الثالث")}</h4><ol><li>${g(k, x.define.text)}</li><li>${g(k, x.ask.answer)}</li>${x.lists.map((l) => `<li>${l.items.map((i) => g(k, i)).join(k("; ", "؛ "))}</li>`).join("")}</ol>`;
+  function explainBox(lesson, k, ar, quote, c) {
+    const x = lesson.explain; if (!x) return "";
+    let i = 0; const no = () => { i++; return `<span class="no">${ar ? AR_DIGITS(i) : i}</span>`; };
+    return `<section class="explain" style="--c:${c}">
+      <h3>${no()}${k(`What do we mean by: ${x.define.term.en}?`, `تعريف: ${x.define.term.ar}`)}</h3><p>${g(k, x.define.text)}</p>
+      <h3>${no()}${g(k, x.ask.question)}</h3><p>${g(k, x.ask.answer)}</p>${lesson.text ? "" : quote(k, ar)}
+      ${x.lists.map((l) => `<h3>${no()}${g(k, l.title)}</h3><ul>${l.items.map((t) => `<li>${g(k, t)}</li>`).join("")}</ul>`).join("")}
+      <h3>${no()}${k("Assessment", "التقويم")}</h3><div class="assess">${assessment(x, k, ar)}
+        <details><summary>${k("Show model answers", "أظهر الإجابات النموذجية")}</summary>${modelAnswers(x, k, ar)}</details></div>
+      <p class="sum"><b>${k("Lesson summary", "خلاصة الدرس")}:</b> ${g(k, x.sum)}</p></section>`;
+  }
+
   const projectBox = (d, k) => `<section class="learn-box" style="--c:${TINT.orange};margin-top:22px">${icon("sparkle")}<div class="grow"><h2>${k("Level project", "مشروع المستوى")}: ${g(k, d.project.title)}</h2><ol class="project">${d.project.steps.map((s) => `<li>${g(k, s)}</li>`).join("")}</ol></div></section>`;
 
   async function lessonView(params) {
@@ -201,11 +224,12 @@ function programme(cfg) {
       draw(k, ar) {
         return `<div class="lesson-sub" style="--c:${c}"><span class="ico">${icon(lesson.icon)}</span>${k(`Level ${d.n} · ${unit.title.en} · Lesson ${index + 1} of ${unit.lessons.length}`, `المستوى ${d.n} · ${unit.title.ar} · الدرس ${index + 1} من ${unit.lessons.length}`)}</div>
           <div class="stack" style="margin-top:14px">${list(k("Today I will", "سأتعلم اليوم أن"), lesson.goals, "target", TINT.blue, k)}
+            ${explainBox(lesson, k, ar, quote, c)}
             <section class="story-card" style="--c:${c}"><h2>${older(d) ? k("The scene", "المشهد") : k("Story time", "وقت القصة")}</h2><p class="story">${g(k, lesson.story)}</p></section>
             <section><h2>${older(d) ? k("Key terms", "مصطلحات الدرس") : k("Word cards", "بطاقات الكلمات")}</h2><p class="small muted" style="margin:0 0 8px">${k("Tap a card to turn it over.", "اضغط على البطاقة لتقلبها.")}</p>
               <div class="flip-cards">${lesson.words.map((w, i) => `<button class="flip-card" data-word="${i}" aria-expanded="false" style="--c:${c}"><span class="front" lang="ar" dir="rtl">${esc(w.ar)}</span><span class="behind" hidden>${ar ? "" : `<b>${esc(w.en)}</b>`}<small>${g(k, w.hint)}</small></span></button>`).join("")}</div></section>
             ${lettersBox(lesson, k)}${list(k("Remember", "تذكّر"), lesson.points, "fav", c, k)}
-            ${quote(k, ar)}
+            ${lesson.explain && !lesson.text ? "" : quote(k, ar)}
             <section class="learn-box" style="--c:${TINT.purple}">${icon("dice")}<div class="grow"><h2>${older(d) ? k("Test your understanding", "اختبر فهمك") : k("Play and learn", "العب وتعلّم")}</h2><div data-game>${gameHTML(game, k)}</div></div></section>
             ${lesson.deep ? `<details class="learn-box deep" style="--c:${TINT.teal}"><summary>${icon("search")}<span class="grow"><small>${k("Think deeper", "فكّر أعمق")}</small><b>${g(k, lesson.deep.question)}</b></span>${icon("chevron-right", "flip")}</summary><p>${g(k, lesson.deep.answer)}</p></details>` : ""}
             ${box("hands", older(d) ? k("Put it into practice", "من العلم إلى العمل") : k("Do it!", "طبّق!"), `<p>${g(k, lesson.activity)}</p>`, TINT.orange)}
@@ -389,6 +413,7 @@ function programme(cfg) {
         <div class="stack" style="margin-top:16px">${list(k("Key ideas", "الأفكار الأساسية"), lesson.points, "fav", tint(unit), k)}${quote(k, ar)}
           ${box("info", k("Take care", "انتبه"), `<p>${g(k, p.watch)}</p>`, "#c2453d")}${box("people", k(`For ${older(d) ? "students" : "children"} who need more help`, "لمن يحتاج إلى مساعدة"), `<p>${g(k, p.support)}</p>`, TINT.green)}
           ${box("sparkle", k(`For ${older(d) ? "students" : "children"} who are ready for more`, "لمن يستطيع المزيد"), `<p>${g(k, p.stretch)}</p>`, TINT.purple)}${box("chat", k("Question to talk about", "سؤال للحوار"), `<p>${g(k, lesson.talk)}</p>`, TINT.blue)}${lesson.deep ? box("search", k("Think deeper: a question students ask", "فكّر أعمق: سؤال يطرحه الطلاب"), `<p><b>${g(k, lesson.deep.question)}</b></p><p>${g(k, lesson.deep.answer)}</p>`, TINT.teal) : ""}
+          ${lesson.explain ? box("check", k("Assessment: model answers", "التقويم: الإجابات النموذجية"), `<div class="assess">${modelAnswers(lesson.explain, k, ar)}</div>`, TINT.green) : ""}
           ${box("home", k("Message for home", "رسالة إلى البيت"), `<p>${g(k, p.home)}</p>`, TINT.gold)}</div>
         <div class="learn-actions no-print">${at > 0 ? `<a class="btn ghost" href="${link(all[at - 1])}">${icon("chevron-left", "flip")}${k("Previous plan", "الخطة السابقة")}</a>` : ""}${at < all.length - 1 ? `<a class="btn ghost" href="${link(all[at + 1])}">${k("Next plan", "الخطة التالية")}${icon("chevron-right", "flip")}</a>` : ""}</div>`,
       bind: bindPrint,
@@ -414,7 +439,7 @@ function programme(cfg) {
           : `<h2>${k(1)}. ${k("Draw lines to join the pairs", "صِل بين كل اثنين بخط")}</h2><div class="join">${gm.items.map((x, i) => `<div><span>${g(k, x.a)} ●</span><span>● ${g(k, turned(gm.items, 0)[i].b)}</span></div>`).join("")}</div>`;
         return `<div class="learn-actions no-print" style="margin:0 0 14px">${printButton(k)}</div><div class="sheet"><div class="sheet-head"><img src="assets/icon-512.png" alt=""><span>${k(`${SCHOOL.name.en} · Level ${d.n} · ${unit.title.en}`, `${SCHOOL.name.ar} · المستوى ${d.n} · ${unit.title.ar}`)}</span></div>${nameLine(k)}${task}
           <h2>${k(2)}. ${older(d) ? k("Explain each term in your own words", "اشرح كل مصطلح بكلماتك") : k("Colour the words, then say them", "لوّن الكلمات ثم انطقها")}</h2><div class="trace ${older(d) ? "terms" : ""}">${(lesson.letters || []).map((x) => `<div><span lang="ar" dir="rtl">${[...new Set(formsOf(x))].join(" ")}</span></div>`).join("")}${lesson.words.map((w) => `<div><span lang="ar" dir="rtl">${esc(w.ar)}</span>${ar ? "" : `<small>${esc(w.en)}</small>`}</div>`).join("")}</div>
-          <h2>${k(3)}. ${older(d) ? k("Write your view and support it", "اكتب رأيك وادعمه بدليل") : k("Draw or write", "ارسم أو اكتب")}</h2><p>${g(k, lesson.talk)}</p><div class="draw-box"></div></div>`;
+          <h2>${k(3)}. ${older(d) ? k("Write your view and support it", "اكتب رأيك وادعمه بدليل") : k("Draw or write", "ارسم أو اكتب")}</h2><p>${g(k, lesson.talk)}</p><div class="draw-box"></div>${lesson.explain ? `<div class="sheet-assess"><h2>${k(4)}. ${k("Assessment", "التقويم")}</h2>${assessment(lesson.explain, k, ar, true)}</div>` : ""}</div>`;
       }, bind: bindPrint,
     });
   }

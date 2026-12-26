@@ -585,6 +585,14 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .unit-band .icon { width: 28px; height: 28px; flex: none; } .unit-band b, .unit-band small { display: block; }
 .unit-block .stack > * + *, .game-match .stack > * + * { margin-top: 0; }
 .sheet-head img { border-radius: 8px; }
+.explain { padding: 20px 22px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--c); }
+.explain h3 { display: flex; align-items: center; gap: 10px; margin: 22px 0 6px; font-size: 1.12rem; } .explain h3:first-child { margin-top: 0; }
+.explain .no { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--c); color: #fff; font-size: 15px; font-weight: 700; }
+.explain p { margin: 0 0 8px; line-height: 1.75; } .explain ul { margin: 0; padding-inline-start: 24px; } .explain ul li { margin: 6px 0; } .explain ul li::marker { color: var(--c); }
+.explain .keyverse { margin: 12px 0; } .explain .sum { margin: 20px 0 0; padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--c) 13%, transparent); }
+.assess h4, .sheet-assess h4 { margin: 14px 0 4px; } .assess ol, .sheet-assess ol { margin: 0; padding-inline-start: 26px; } .assess li, .sheet-assess li { margin: 7px 0; }
+.assess summary { cursor: pointer; font-weight: 700; padding: 10px 0; margin-top: 8px; } .blank { letter-spacing: 1px; opacity: .6; } .mark-gap { white-space: nowrap; }
+.write-line { display: block; height: 28px; border-bottom: 1px dotted currentColor; opacity: .5; } .sheet-assess { break-before: page; }
 .story-card { padding: 18px 20px; border-radius: var(--radius); background: linear-gradient(135deg, var(--saffron-soft), var(--coral-soft)); }
 .story-card h2 { margin: 0 0 6px; } .story-card .story { margin: 0; }
 .subjects { justify-content: center; margin: 16px 0 4px; } .listen { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin-top: 12px; }
@@ -638,3 +646,4 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .deep p { margin: 12px 0 0; } .project { margin: 0; padding-inline-start: 20px; } .learn-box .project li { display: list-item; margin: 6px 0; }
 .trace.terms { display: grid; justify-content: stretch; gap: 10px; text-align: start; } .trace.terms > div { min-height: 84px; border-bottom: 1px dashed #998; } .trace.terms span { font-size: 26px; color: inherit; -webkit-text-stroke: 0; }
 @media print { .deep:not([open]) > p { display: block; } }
+.stack > *, .learn-box > * { min-width: 0; } .assess, .explain, .learn-box { overflow-wrap: anywhere; }
