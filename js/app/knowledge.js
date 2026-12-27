@@ -3,6 +3,7 @@
 import { C, SURAHS, store, t, isAr, esc, icon, head, player, copyText, shareImage, nf, dayOfYearSeed, modal, $, $$ } from "./core.js";
 import { courseTiles } from "./learn.js";
 import { schoolCard } from "./school.js";
+import { circlesCard } from "./circles.js";
 import { duaCard, bindDuaCards, duaOfTheDay } from "./duas.js";
 
 const allArticles = () => [...C.pillars, ...C.islamSunnah, ...C.prophets, ...C.khulafa, ...C.companions];
@@ -33,6 +34,7 @@ export async function knowledgeHome() {
     <h2 class="sec">${esc(t("Kids & teens"))} <span class="ar">الأطفال والشباب</span></h2>
     ${schoolCard()}
     ${courseTiles()}
+    ${circlesCard()}
     <h2 class="sec">${esc(isAr() ? "أركان الإسلام الخمسة" : "5 Pillars of Islam")}</h2>
     <div class="grid" style="--min:180px">${C.pillars.map((a, i) => articleTile(a, i)).join("")}</div>
     <h2 class="sec">${esc(t("Guides"))} <span class="ar">الأدلة</span></h2>

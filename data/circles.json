@@ -1,0 +1,4027 @@
+{
+ "plan": [
+  {
+   "id": "welcome",
+   "minutes": 5,
+   "title": {
+    "en": "Welcome and Quran",
+    "ar": "الترحيب والقرآن"
+   }
+  },
+  {
+   "id": "icebreaker",
+   "minutes": 10,
+   "title": {
+    "en": "Icebreaker",
+    "ar": "كسر الجليد"
+   }
+  },
+  {
+   "id": "story",
+   "minutes": 10,
+   "title": {
+    "en": "The story",
+    "ar": "القصة"
+   }
+  },
+  {
+   "id": "talk",
+   "minutes": 25,
+   "title": {
+    "en": "The talk",
+    "ar": "المحاضرة الحوارية"
+   }
+  },
+  {
+   "id": "break",
+   "minutes": 10,
+   "title": {
+    "en": "Break",
+    "ar": "الاستراحة"
+   }
+  },
+  {
+   "id": "discussion",
+   "minutes": 20,
+   "title": {
+    "en": "Group discussion",
+    "ar": "النقاش في المجموعات"
+   }
+  },
+  {
+   "id": "activity",
+   "minutes": 20,
+   "title": {
+    "en": "Activity",
+    "ar": "النشاط"
+   }
+  },
+  {
+   "id": "situations",
+   "minutes": 12,
+   "title": {
+    "en": "What would you do?",
+    "ar": "ماذا ستفعل؟"
+   }
+  },
+  {
+   "id": "close",
+   "minutes": 8,
+   "title": {
+    "en": "One step and dua",
+    "ar": "خطوة ودعاء"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "en": "Before the meeting",
+    "ar": "قبل اللقاء"
+   },
+   "items": [
+    {
+     "en": "Read the whole session and the related lessons. Tell the story in your own words.",
+     "ar": "اقرأ اللقاء كاملًا والدروس المرتبطة به، واحكِ القصة بأسلوبك."
+    },
+    {
+     "en": "Eight to fifteen people in one circle works best. With more, split into groups of five or six for the discussion.",
+     "ar": "أفضل عدد للحلقة من ثمانية إلى خمسة عشر. فإن زادوا فقسّمهم في النقاش إلى مجموعات من خمسة أو ستة."
+    },
+    {
+     "en": "Have two responsible adults present, follow your organization's child-protection rules, and tell parents the topic.",
+     "ar": "ليحضر بالغان مسؤولان، والتزم قواعد حماية القاصرين في مؤسستك، وأخبر أولياء الأمور بالموضوع."
+    },
+    {
+     "en": "Check the prayer times. If a prayer falls within the two hours, use the break for it and pray together.",
+     "ar": "راجع مواقيت الصلاة، فإن دخل وقت صلاة خلال الساعتين فاجعل الاستراحة لها وصلّوا جماعة."
+    },
+    {
+     "en": "Have a scholar you trust review the religious content before you teach it.",
+     "ar": "اعرض المحتوى الشرعي على عالم تثق به قبل تقديمه."
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Our circle agreement",
+    "ar": "ميثاق حلقتنا"
+   },
+   "items": [
+    {
+     "en": "What is said here stays here, unless someone is in danger.",
+     "ar": "ما يقال هنا يبقى هنا، إلا إن كان أحد في خطر."
+    },
+    {
+     "en": "Anyone may say \"pass\".",
+     "ar": "لكل واحد أن يقول: «أتجاوز»."
+    },
+    {
+     "en": "One person speaks; the rest listen.",
+     "ar": "يتكلم واحد ويستمع الباقون."
+    },
+    {
+     "en": "We speak from our own experience and name nobody.",
+     "ar": "نتحدث عن تجاربنا ولا نسمي أحدًا."
+    },
+    {
+     "en": "We disagree with ideas and honor people.",
+     "ar": "نخالف الأفكار ونحترم الأشخاص."
+    },
+    {
+     "en": "Phones rest until we need them.",
+     "ar": "الهواتف جانبًا حتى نحتاج إليها."
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "While you lead",
+    "ar": "أثناء إدارة الحلقة"
+   },
+   "items": [
+    {
+     "en": "The stories are about Sudanese Muslim families living in America. Add your own from Sudan, and mix Sudanese Arabic and English freely.",
+     "ar": "القصص عن أسر سودانية مسلمة تعيش في أمريكا. أضف إليها قصصًا من السودان من عندك، وتحدث بالعامية السودانية والإنجليزية كما يناسب الحضور."
+    },
+    {
+     "en": "Speak less than half of the time. Ask, wait seven seconds, then ask someone who has not spoken.",
+     "ar": "لا تتكلم أكثر من نصف الوقت. اسأل، وانتظر سبع ثوانٍ، ثم ادعُ من لم يتكلم."
+    },
+    {
+     "en": "In the talk, ask the opening question first, hear two answers, then explain in your own words and read the evidence.",
+     "ar": "في المحاضرة ابدأ بالسؤال، واستمع إلى إجابتين، ثم اشرح بأسلوبك واقرأ الدليل."
+    },
+    {
+     "en": "Say \"tell me more\" before you correct. Thank people for hard questions.",
+     "ar": "قل «حدثني أكثر» قبل أن تصحح، واشكر من يطرح الأسئلة الصعبة."
+    },
+    {
+     "en": "If you do not know, say \"I don't know, I will ask a scholar\", write it down, and bring the answer next time.",
+     "ar": "إن لم تعلم فقل: «لا أعلم، سأسأل عالمًا»، واكتب السؤال وأحضر جوابه في اللقاء القادم."
+    },
+    {
+     "en": "If time is short, use two parts of the talk and two discussion questions. Keep the activity and the dua.",
+     "ar": "إن ضاق الوقت فاكتفِ بجزأين من المحاضرة وسؤالين للنقاش، وأبقِ النشاط والدعاء."
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "If someone tells you something serious",
+    "ar": "إن أخبرك أحد بأمر خطير"
+   },
+   "items": [
+    {
+     "en": "Listen calmly, thank them, and do not promise to keep it secret.",
+     "ar": "استمع بهدوء، واشكره، ولا تعده بالكتمان."
+    },
+    {
+     "en": "If there is danger, abuse or talk of suicide, do not leave them alone. Call the emergency or crisis number and follow the law on reporting.",
+     "ar": "إن كان هناك خطر أو اعتداء أو حديث عن إنهاء الحياة فلا تتركه وحده، واتصل برقم الطوارئ أو المساندة، والتزم القانون في التبليغ."
+    },
+    {
+     "en": "In the United States and Canada, 988 answers calls and texts at any hour. Write your own local numbers here before you begin.",
+     "ar": "في الولايات المتحدة وكندا يستقبل الرقم 988 المكالمات والرسائل في أي ساعة. واكتب هنا أرقام بلدك قبل أن تبدأ."
+    },
+    {
+     "en": "You are a caring leader, not a therapist or a mufti. Connecting them with the right person is success.",
+     "ar": "أنت قائد يهتم، ولست معالجًا ولا مفتيًا. ونجاحك أن توصلهم إلى الشخص المناسب."
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Ways to use the ten sessions",
+    "ar": "طرق للاستفادة من اللقاءات العشرة"
+   },
+   "items": [
+    {
+     "en": "Weekly circle: one session a week for ten weeks.",
+     "ar": "حلقة أسبوعية: لقاء كل أسبوع مدة عشرة أسابيع."
+    },
+    {
+     "en": "Weekend camp: five sessions in two days, with sports between them.",
+     "ar": "مخيم نهاية الأسبوع: خمسة لقاءات في يومين تتخللها الرياضة."
+    },
+    {
+     "en": "Single evening: choose the topic your young people ask for most. Every session stands on its own.",
+     "ar": "أمسية واحدة: اختر الموضوع الذي يسأل عنه الشباب أكثر، فكل لقاء مستقل بنفسه."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": "identity",
+   "icon": "person",
+   "tint": "gold",
+   "title": {
+    "en": "Who Am I?",
+    "ar": "من أنا؟"
+   },
+   "subtitle": {
+    "en": "Faith, culture and belonging",
+    "ar": "الإيمان والثقافة والانتماء"
+   },
+   "goals": [
+    {
+     "en": "Say in one sentence what Islam means to who I am.",
+     "ar": "أن أعبّر في جملة واحدة عن مكانة الإسلام في هويتي."
+    },
+    {
+     "en": "Tell apart what I may gladly share with my society and what I should not give up.",
+     "ar": "أن أميّز بين ما أشارك فيه مجتمعي بسرور وما لا أتنازل عنه."
+    },
+    {
+     "en": "Practice explaining one part of my faith calmly.",
+     "ar": "أن أتدرب على شرح جانب من ديني بهدوء."
+    }
+   ],
+   "materials": [
+    {
+     "en": "A large sheet of paper and colored pens for each group",
+     "ar": "ورقة كبيرة وأقلام ملونة لكل مجموعة"
+    },
+    {
+     "en": "Sticky notes or small slips of paper",
+     "ar": "أوراق لاصقة أو قصاصات صغيرة"
+    },
+    {
+     "en": "A copy of the Quran",
+     "ar": "مصحف"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Everyone writes three words that describe them on three slips: for example \"sister\", \"Sudanese\", \"goalie\".",
+      "ar": "يكتب كل مشارك ثلاث كلمات تصفه في ثلاث قصاصات، مثل: «أخت»، «سوداني»، «حارس مرمى»."
+     },
+     {
+      "en": "Walk around and find someone who shares one of your words. Ask them: \"What does it mean to you?\"",
+      "ar": "تجوّلوا وابحثوا عمن يشارككم إحدى الكلمات، واسألوه: «ماذا تعني لك هذه الكلمة؟»"
+     },
+     {
+      "en": "Back in the circle, ask: which label would be hardest to lose? Nobody has to answer aloud.",
+      "ar": "عودوا إلى الحلقة واسألوا: أي كلمة يصعب عليك أن تفقدها؟ ولا يُلزم أحد بالإجابة بصوت مسموع."
+     }
+    ],
+    "title": {
+     "en": "Three labels",
+     "ar": "ثلاث بطاقات"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "Why did a small mistake grow into three years of silence?",
+      "ar": "لماذا تحوّل خطأ صغير إلى صمت ثلاث سنوات؟"
+     },
+     {
+      "en": "What could Hana do this week, and what might it cost her?",
+      "ar": "ماذا يمكن لهناء أن تفعل هذا الأسبوع؟ وماذا قد يكلفها ذلك؟"
+     }
+    ],
+    "text": {
+     "en": "Hana has two names. At home she is Hana. At school she lets everyone call her Hannah, because on the first day a teacher said it wrong and she was too shy to correct it. That was three years ago. This spring the school held a culture night and asked for volunteers. Her grandmother's toub, the blue one she had worn to every wedding in Omdurman, was hanging in the closet. Her best friend said, \"I didn't know you had a culture!\" Hana laughed, but that night she could not sleep. Who had her friend been friends with for three years?",
+     "ar": "لهناء اسمان. هي في البيت هناء، أما في المدرسة فينطق الجميع اسمها نطقًا آخر، لأن معلمًا أخطأ فيه في اليوم الأول فاستحيت أن تصححه. مضت على ذلك ثلاث سنوات. وفي هذا الربيع أقامت المدرسة أمسية للثقافات وطلبت متطوعين، وكان توب حبوبتها الأزرق، الذي لبسته في كل أعراس أم درمان، معلقًا في الخزانة. قالت صديقتها المقربة: «لم أكن أعلم أن لك ثقافة!» ضحكت هناء، لكنها لم تنم تلك الليلة. مَن التي صادقتها زميلتها ثلاث سنوات؟"
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Islam is the root; my other belongings are the branches.",
+      "ar": "الإسلام هو الجذر، وسائر انتماءاتي أغصان."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "14:24",
+        "meaning": {
+         "en": "A good word is like a good tree: its root is firm and its branches reach the sky.",
+         "ar": "الإيمان الثابت في القلب يثمر عملًا صالحًا."
+        },
+        "words": [
+         6,
+         15
+        ],
+        "arabic": "كَلِمَةًۭ طَيِّبَةًۭ كَشَجَرَةٍۢ طَيِّبَةٍ أَصْلُهَا ثَابِتٌۭ وَفَرْعُهَا فِى ٱلسَّمَآءِ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "If you had to draw yourself as a tree, what would you write on the root?",
+      "ar": "لو رسمت نفسك شجرة، فماذا ستكتب على الجذر؟"
+     },
+     "explain": {
+      "en": "A person is never only one thing. You may be a daughter, a student, a Sudanese, an American and a runner, all before breakfast. Islam does not ask you to cut these branches. It asks what feeds them. When faith is the root, it decides how you play, speak and succeed. When something else becomes the root, such as being liked, every wind will move you. Allah compares a good word to a good tree: steady below, generous above. Think of the old neem tree in a Sudanese courtyard: everyone rests in its shade because its roots go deep.",
+      "ar": "لا يكون الإنسان شيئًا واحدًا فقط. فقد تكونين ابنة وطالبة وسودانية وأمريكية وعدّاءة في وقت واحد. والإسلام لا يطلب منك قطع هذه الأغصان، بل يسأل: ما الذي يغذيها؟ إذا كان الإيمان هو الجذر وجّه لعبك وكلامك ونجاحك. وإذا صار الجذر شيئًا آخر، كإعجاب الناس، حرّكتك كل ريح. وقد شبّه الله الكلمة الطيبة بشجرة طيبة: ثابتة الأصل، كثيرة العطاء. وتذكّروا شجرة النيم في حوش البيت السوداني: يستظل بها الجميع لأن جذورها عميقة."
+     }
+    },
+    {
+     "message": {
+      "en": "Allah made our differences on purpose.",
+      "ar": "اختلافنا من حكمة الله."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "30:22",
+        "meaning": {
+         "en": "Among His signs are the creation of the heavens and the earth, and the variety of your languages and colors.",
+         "ar": "تنوع اللغات والألوان من آيات الله."
+        },
+        "words": [
+         0,
+         8
+        ],
+        "arabic": "وَمِنْ ءَايَٰتِهِۦ خَلْقُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفُ أَلْسِنَتِكُمْ وَأَلْوَٰنِكُمْ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "What is one Sudanese custom in your family that you are proud of, and one that you would like to change?",
+      "ar": "ما العادة السودانية التي تفتخر بها في أسرتك؟ وما العادة التي تود تغييرها؟"
+     },
+     "explain": {
+      "en": "Your language, your skin and your habooba's recipes are signs of Allah, not accidents to hide. Culture is like luggage: most of it is useful, some of it is beautiful, and some of it should be left behind. Keep the nafeer, when the whole neighborhood comes to help one family. Keep the Ramadan mats spread in the street so that no traveler breaks the fast alone. Leave behind what goes against Allah's teaching, such as looking down on another tribe or a darker skin. So we ask of every custom, Sudanese or American: is it good? Does it break anything Allah has commanded?",
+      "ar": "لغتك ولونك ووصفات حبوبتك آيات من آيات الله، وليست أمورًا تُخفى. والثقافة تشبه حقيبة السفر: أكثرها نافع، وبعضها جميل، وبعضها ينبغي تركه. فاحتفظوا بالنفير، حين يجتمع أهل الحي لمساعدة أسرة واحدة. واحتفظوا ببروش رمضان المفروشة في الشارع حتى لا يفطر عابر سبيل وحده. واتركوا ما يخالف تعليم الله، كاحتقار قبيلة أخرى أو لون أغمق. فنسأل عن كل عادة، سودانية أو أمريكية: أهي خير؟ أتخالف أمر الله؟"
+     }
+    },
+    {
+     "message": {
+      "en": "I can be confident without being arrogant.",
+      "ar": "أستطيع أن أكون واثقًا دون تكبر."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "41:33",
+        "meaning": {
+         "en": "Who speaks better than one who calls to Allah, does good and says, \"I am one of the Muslims\"?",
+         "ar": "الاعتزاز بالإسلام يجمع بين القول الحسن والعمل الصالح."
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What is the difference between \"I am proud to be Muslim\" and \"I am better than you\"?",
+      "ar": "ما الفرق بين «أعتز بأنني مسلم» و«أنا أفضل منك»؟"
+     },
+     "explain": {
+      "en": "When the first Muslims fled to Abyssinia, they stood before a king who could have sent them back. Ja'far ibn Abi Talib did not hide his faith and did not insult anyone else's. He described what Islam had changed in their lives: honesty, mercy, care for neighbors. Then he answered the hard question truthfully. That is confidence: clear about yourself, courteous to others. You do not need to know every answer. \"I'm not sure, let me find out\" is a confident sentence.",
+      "ar": "لما هاجر المسلمون الأوائل إلى الحبشة وقفوا أمام ملك يستطيع أن يردّهم. فلم يُخفِ جعفر بن أبي طالب دينه، ولم يُهن دين أحد، بل وصف ما غيّره الإسلام في حياتهم: الصدق والرحمة وحسن الجوار. ثم أجاب عن السؤال الصعب بصدق. هذه هي الثقة: وضوح في الهوية وأدب مع الناس. ولا يلزمك أن تعرف كل جواب، فقولك «لست متأكدًا، سأبحث وأخبرك» كلام واثق."
+     }
+    },
+    {
+     "message": {
+      "en": "A good Muslim is good news for the neighborhood.",
+      "ar": "المسلم الصالح خير لجيرانه ومجتمعه."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ جَارَهُ",
+        "meaning": {
+         "en": "Whoever believes in Allah and the Last Day should honor their neighbor.",
+         "ar": "إكرام الجار من الإيمان."
+        },
+        "source": {
+         "en": "Al-Bukhari 6019; Muslim 47",
+         "ar": "البخاري ٦٠١٩؛ مسلم ٤٧"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "If your family moved away tomorrow, what would your neighbors miss?",
+      "ar": "لو انتقلت أسرتك غدًا، فماذا سيفتقد جيرانكم؟"
+     },
+     "explain": {
+      "en": "Some people say you must choose between your faith and your country. Our faith itself teaches us to keep promises, respect just laws, help neighbors and speak against wrong. In Sudan a plate of food often travels between houses, and it does not come back empty. Bring that custom here. You can love Sudan and love the place where you live now, and still disagree with some of what happens in both, as honest citizens do. Volunteer, vote when you are old enough and allowed to, join the team, clean the park. Faith that serves people is noticed.",
+      "ar": "يقول بعضهم إن عليك أن تختار بين دينك وبلدك. لكن ديننا نفسه يعلمنا الوفاء بالعهد واحترام القوانين العادلة ومساعدة الجار وإنكار الظلم. وفي السودان كثيرًا ما ينتقل صحن الطعام بين البيوت ولا يعود فارغًا، فانقلوا هذه العادة إلى هنا. ويمكنك أن تحب السودان وأن تحب المكان الذي تعيش فيه الآن، وأن تختلف مع بعض ما يجري فيهما كما يفعل المواطن الصادق. تطوّع، وشارك في الفريق، ونظّف الحديقة، وانتخب حين تبلغ السن ويحق لك ذلك. فالإيمان الذي يخدم الناس يراه الناس."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "When is it hardest to show that you are Muslim: at school, online, at work or in sports? Why there?",
+      "ar": "متى يصعب عليك إظهار إسلامك: في المدرسة أم الإنترنت أم العمل أم الرياضة؟ ولماذا؟"
+     },
+     "hint": {
+      "en": "Listen for the fear behind the answer: being mocked, being alone, being asked something they cannot answer.",
+      "ar": "انتبهوا إلى الخوف الكامن خلف الإجابة: السخرية، أو الوحدة، أو سؤال لا يعرفون جوابه."
+     }
+    },
+    {
+     "question": {
+      "en": "Is changing how you behave with different people always being fake?",
+      "ar": "هل تغيير تصرفك باختلاف الناس نفاق دائمًا؟"
+     },
+     "hint": {
+      "en": "Good manners change with the setting; honesty and prayer do not. Help them find that line.",
+      "ar": "الأدب يتغير بتغير المقام، أما الصدق والصلاة فلا يتغيران. ساعدوهم على رؤية هذا الحد."
+     }
+    },
+    {
+     "question": {
+      "en": "What do people who say \"be yourself\" usually mean, and what would you add to it?",
+      "ar": "ماذا يقصد الناس عادة بقولهم «كن نفسك»؟ وماذا تضيف إليه؟"
+     },
+     "hint": {
+      "en": "We are created with good in us and with desires to train. Being my best self takes effort.",
+      "ar": "خُلقنا وفينا خير، ولنا رغبات تحتاج إلى تهذيب. وأن أكون أفضل ما أستطيع يحتاج إلى جهد."
+     }
+    },
+    {
+     "question": {
+      "en": "What does Sudanese culture do better than the culture around you, and the other way around?",
+      "ar": "ما الذي تحسنه الثقافة السودانية أكثر من الثقافة من حولك؟ وما الذي تحسنه الثقافة من حولك أكثر؟"
+     },
+     "hint": {
+      "en": "Look for fairness in both directions. No group owns all good manners.",
+      "ar": "ابحثوا عن الإنصاف في الاتجاهين، فلا تملك جماعة كل الأخلاق الحسنة."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "In groups of three or four, draw a large tree on the sheet: roots, trunk and branches.",
+      "ar": "في مجموعات من ثلاثة أو أربعة، ارسموا شجرة كبيرة: جذورًا وساقًا وأغصانًا."
+     },
+     {
+      "en": "On the roots write what holds you up: beliefs, a verse you love, people who raised you.",
+      "ar": "اكتبوا على الجذور ما يثبّتكم: عقائد، وآية تحبونها، وأشخاصًا ربّوكم."
+     },
+     {
+      "en": "On the branches write your belongings: languages, places, hobbies, teams.",
+      "ar": "اكتبوا على الأغصان انتماءاتكم: لغات وأماكن وهوايات وفرقًا."
+     },
+     {
+      "en": "Around the tree write the \"winds\" that shake you, then link each wind to a root that helps.",
+      "ar": "اكتبوا حول الشجرة «الرياح» التي تهزكم، ثم صلوا كل ريح بجذر يعينكم عليها."
+     },
+     {
+      "en": "Hang the trees on the wall. Walk around and leave one kind sticky note on another group's tree.",
+      "ar": "علّقوا الأشجار على الجدار، وتجوّلوا، واتركوا كلمة طيبة على شجرة مجموعة أخرى."
+     }
+    ],
+    "title": {
+     "en": "The identity tree",
+     "ar": "شجرة الهوية"
+    },
+    "close": {
+     "en": "Which wind appeared on almost every tree? What does that tell us about feeling alone in it?",
+     "ar": "أي ريح ظهرت على أكثر الأشجار؟ وماذا يخبرنا ذلك عن شعورنا بأننا وحدنا؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Your teacher asks you to explain to the whole class \"why Muslims do that\". You were not ready.",
+      "ar": "طلبت منك المعلمة أن تشرح أمام الصف «لماذا يفعل المسلمون ذلك»، ولم تكن مستعدًا."
+     },
+     "response": {
+      "en": "You may answer for yourself, keep it short, or say: \"I'd like to prepare and tell you tomorrow.\" You are not the spokesperson for every Muslim.",
+      "ar": "لك أن تجيب عن نفسك باختصار، أو تقول: «أود أن أحضّر الجواب وأخبركم غدًا». فلست متحدثًا باسم كل المسلمين."
+     }
+    },
+    {
+     "text": {
+      "en": "A cousin in Sudan laughs at your Arabic and says you are \"too American\". The same week a classmate says you are \"too foreign\".",
+      "ar": "ضحك ابن عمك في السودان من لهجتك العربية وقال إنك «أمريكي أكثر من اللازم»، وفي الأسبوع نفسه قال زميلك إنك «أجنبي أكثر من اللازم»."
+     },
+     "response": {
+      "en": "Both are judging the branches. Smile, say what you value, and remember that nearness to Allah is measured by taqwa, not accent.",
+      "ar": "كلاهما يحكم على الأغصان. ابتسم، وقل ما تعتز به، وتذكر أن القرب من الله بالتقوى لا باللهجة."
+     }
+    },
+    {
+     "text": {
+      "en": "The final match falls at the time of the Friday prayer.",
+      "ar": "المباراة النهائية في وقت صلاة الجمعة."
+     },
+     "response": {
+      "en": "Friday prayer is a duty for the men and older boys who are able to attend. Speak to the coach early, not on the day; offer a solution; ask your imam if something cannot be moved.",
+      "ar": "الجمعة واجبة على الرجال والبالغين القادرين. كلّم المدرب مبكرًا لا في يوم المباراة، واقترح حلًّا، واسأل إمامك إن تعذر تغيير الموعد."
+     }
+    },
+    {
+     "text": {
+      "en": "A girl who has just arrived from Sudan joins your school. She knows nobody, her English is new, and she wears her scarf differently from your group.",
+      "ar": "انضمت إلى مدرستك طالبة وصلت حديثًا من السودان. لا تعرف أحدًا، وما زالت تتعلم الإنجليزية، وتلبس طرحتها بطريقة مختلفة عن مجموعتكم."
+     },
+     "response": {
+      "en": "Go first: greet her, learn her name properly, save her a seat. Belonging is something we give.",
+      "ar": "بادروا: سلّموا عليها، وتعلموا نطق اسمها، واحجزوا لها مكانًا. فالانتماء شيء نمنحه لغيرنا."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Teach someone the right way to say my name.",
+     "ar": "أعلّم شخصًا النطق الصحيح لاسمي."
+    },
+    {
+     "en": "Pray one prayer on time at school or work.",
+     "ar": "أصلي صلاة في وقتها في المدرسة أو العمل."
+    },
+    {
+     "en": "Do one useful thing for a neighbor.",
+     "ar": "أقدم خدمة نافعة لجار."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "faith",
+     "n": 1,
+     "title": {
+      "en": "Being Muslim in the West",
+      "ar": "مسلم في مجتمع غربي"
+     }
+    },
+    {
+     "unit": "faith",
+     "n": 4,
+     "title": {
+      "en": "What does freedom mean?",
+      "ar": "ما معنى الحرية؟"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "49:13",
+     "meaning": {
+      "en": "We made you into peoples and tribes so that you may come to know one another.",
+      "ar": "التنوع بين الناس سبب للتعارف لا للتفاخر."
+     },
+     "words": [
+      7,
+      11
+     ],
+     "arabic": "وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟"
+    }
+   },
+   "care": {
+    "en": "Some participants were born in Sudan and some have never seen it. Some speak Arabic easily and some are embarrassed that they cannot. Never rank anyone by accent, tribe or how \"Sudanese\" they are.",
+    "ar": "بعض المشاركين وُلد في السودان وبعضهم لم يره قط. وبعضهم يتكلم العربية بسهولة وبعضهم يخجل لأنه لا يحسنها. لا تفاضلوا بين أحد بلهجته أو قبيلته أو مقدار «سودانيته»."
+   },
+   "challenge": {
+    "en": "Ask an older relative: \"What was life like in Sudan when you were my age, and what was hard?\" Bring one sentence from the answer next time.",
+    "ar": "اسأل قريبًا كبيرًا: «كيف كانت حياتك في السودان وأنت في مثل سني؟ وما الذي كان صعبًا؟» وأحضر جملة من جوابه في اللقاء القادم."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+     "meaning": {
+      "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+      "ar": "نسأل الله الثبات على دينه."
+     },
+     "source": {
+      "en": "At-Tirmidhi 2140",
+      "ar": "الترمذي ٢١٤٠"
+     }
+    }
+   }
+  },
+  {
+   "id": "closeness",
+   "icon": "hands",
+   "tint": "green",
+   "title": {
+    "en": "Closer to Allah",
+    "ar": "أقرب إلى الله"
+   },
+   "subtitle": {
+    "en": "Prayer, questions and coming back",
+    "ar": "الصلاة والأسئلة والعودة"
+   },
+   "goals": [
+    {
+     "en": "Name what really makes prayer hard for me and one thing that would help.",
+     "ar": "أن أحدد ما يصعّب عليّ الصلاة فعلًا وشيئًا واحدًا يعينني."
+    },
+    {
+     "en": "Know how to treat a question or a doubt about faith.",
+     "ar": "أن أعرف كيف أتعامل مع سؤال أو شك في الدين."
+    },
+    {
+     "en": "Believe that coming back to Allah is always possible.",
+     "ar": "أن أوقن أن العودة إلى الله ممكنة دائمًا."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Paper and pens",
+     "ar": "أوراق وأقلام"
+    },
+    {
+     "en": "A closed box for unsigned questions",
+     "ar": "صندوق مغلق للأسئلة دون أسماء"
+    },
+    {
+     "en": "A prayer schedule for your city",
+     "ar": "مواقيت الصلاة في مدينتكم"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Mark an imaginary line across the room: one end is \"never\", the other is \"always\".",
+      "ar": "تخيلوا خطًا يمتد عبر القاعة: طرفه الأول «أبدًا» والآخر «دائمًا»."
+     },
+     {
+      "en": "Read light statements first: \"I finish my breakfast\", \"I reply to messages at once\", \"I lose my keys\". People stand where they fit.",
+      "ar": "اقرؤوا عبارات خفيفة أولًا: «أكمل فطوري»، «أرد على الرسائل فورًا»، «أضيّع مفاتيحي». ويقف كل واحد حيث يناسبه."
+     },
+     {
+      "en": "End with: \"I rush the things that matter most to me.\" Then sit down. Do not ask anyone about their own prayer in public.",
+      "ar": "اختموا بعبارة: «أستعجل في أهم الأمور لديّ». ثم اجلسوا. ولا تسألوا أحدًا عن صلاته أمام الناس."
+     }
+    ],
+    "title": {
+     "en": "The honest line",
+     "ar": "الخط الصادق"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "Which was heavier for Idris: missing prayers, or the story he told himself about it?",
+      "ar": "أيهما كان أثقل على إدريس: ترك الصلاة أم ما حدّث به نفسه بعد ذلك؟"
+     },
+     {
+      "en": "Why did the grandfather's words work better than a lecture?",
+      "ar": "لماذا كان كلام الجد أنفع من الموعظة الطويلة؟"
+     }
+    ],
+    "text": {
+     "en": "Idris kept his prayers all through Ramadan. In the second week after Eid he slept through one Fajr, then three, then he stopped setting the alarm. When his mother asked, he said, \"Yes, I prayed,\" and his stomach turned. By winter he had a thought that frightened him: maybe I am just not a religious person. One evening he drove his grandfather to the mosque and waited outside in the car. The old man had learned the Quran on a wooden board in a khalwa beside the Nile. He leaned on the window and said, \"I have been starting again for sixty years. Come in, it is cold.\"",
+     "ar": "حافظ إدريس على صلاته طوال رمضان. وفي الأسبوع الثاني بعد العيد نام عن الفجر مرة، ثم ثلاثًا، ثم توقف عن ضبط المنبه. ولما سألته أمه قال: «نعم، صليت»، وانقبض صدره. وحين جاء الشتاء خطرت له فكرة أخافته: لعلي لست متدينًا أصلًا. وفي إحدى الأمسيات أوصل جده إلى المسجد وبقي ينتظر في السيارة. وكان الجد قد حفظ القرآن على لوح خشبي في خلوة على ضفة النيل. فاتكأ على النافذة وقال: «أنا أبدأ من جديد منذ ستين سنة. ادخل، فالجو بارد»."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Prayer is rest, not only a task.",
+      "ar": "الصلاة راحة وليست واجبًا فقط."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "وَجُعِلَتْ قُرَّةُ عَيْنِي فِي الصَّلَاةِ",
+        "meaning": {
+         "en": "The coolness of my eyes has been placed in prayer.",
+         "ar": "الصلاة كانت راحة النبي ﷺ وسروره."
+        },
+        "source": {
+         "en": "An-Nasa'i 3940",
+         "ar": "النسائي ٣٩٤٠"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "When do you feel truly rested? What is present in that moment?",
+      "ar": "متى تشعر براحة حقيقية؟ وما الذي يكون حاضرًا في تلك اللحظة؟"
+     },
+     "explain": {
+      "en": "We often treat Salah like a bill to be paid. The Prophet ﷺ called it the coolness of his eyes, an Arabic way of saying deep joy. That joy usually comes slowly. Learn the meaning of what you say, beginning with al-Fatihah. Put the phone in another room. Arrive one minute early. Say one line in sajdah in your own language outside the obligatory prayer. You will not feel something every time, and that is normal; nobody enjoys every meal, yet we still need to eat.",
+      "ar": "كثيرًا ما نعامل الصلاة كأنها فاتورة ندفعها. وقد وصفها النبي ﷺ بأنها قرة عينه، أي سروره العميق. وهذا السرور يأتي غالبًا بالتدريج: تعلّم معنى ما تقوله بدءًا بالفاتحة، وضع الهاتف في غرفة أخرى، واحضر قبل الوقت بدقيقة، وأطل دعاءك في السجود. ولن تشعر بالخشوع في كل مرة، وهذا طبيعي؛ فنحن لا نستمتع بكل وجبة، ومع ذلك نحتاج إلى الطعام."
+     }
+    },
+    {
+     "message": {
+      "en": "Small and steady beats big and brief.",
+      "ar": "القليل الدائم خير من الكثير المنقطع."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ",
+        "meaning": {
+         "en": "The deeds most loved by Allah are the most regular, even if they are few.",
+         "ar": "المداومة على القليل محبوبة عند الله."
+        },
+        "source": {
+         "en": "Sahih Muslim 783",
+         "ar": "صحيح مسلم ٧٨٣"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What did you once start with great energy and drop after two weeks? What happened?",
+      "ar": "ما الشيء الذي بدأته بحماس وتركته بعد أسبوعين؟ وماذا حدث؟"
+     },
+     "explain": {
+      "en": "The five prayers are not optional, so we protect them first. But the way back to all five is built from habits. Choose the prayer you miss most and fix that one with a plan: a time, a place, a person. If you slept through it, pray when you wake. If you missed it, make it up and do not let one gap become a week. Add extras later. Allah loves the deed that continues, even when it is little, and a plan you can keep on your worst day is a good plan.",
+      "ar": "الصلوات الخمس فريضة، فنحميها أولًا. لكن العودة إليها كلها تُبنى بالعادات. اختر الصلاة التي تفوتك أكثر وضع لها خطة: وقتًا ومكانًا وصديقًا يعينك. فإن نمت عنها فصلّها إذا استيقظت، وإن فاتتك فاقضها، ولا تجعل الانقطاع يومًا يصير أسبوعًا. ثم زد النوافل لاحقًا. فالله يحب العمل الدائم وإن قل، والخطة التي تستطيع التزامها في أسوأ أيامك خطة جيدة."
+     }
+    },
+    {
+     "message": {
+      "en": "A question is a door, not a crime.",
+      "ar": "السؤال باب إلى العلم وليس جريمة."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "ذَاكَ صَرِيحُ الْإِيمَانِ",
+        "meaning": {
+         "en": "That is clear faith.",
+         "ar": "كراهية الوسوسة علامة إيمان."
+        },
+        "source": {
+         "en": "Sahih Muslim 132",
+         "ar": "صحيح مسلم ١٣٢"
+        }
+       }
+      },
+      {
+       "verse": {
+        "ref": "16:43",
+        "meaning": {
+         "en": "Ask the people of knowledge if you do not know.",
+         "ar": "من لا يعلم يسأل أهل العلم."
+        },
+        "words": [
+         8,
+         15
+        ],
+        "arabic": "فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "Which question about Islam have you been afraid to ask? Write it on a slip without your name and put it in the box.",
+      "ar": "ما السؤال عن الإسلام الذي خشيت أن تطرحه؟ اكتبه في ورقة دون اسمك وضعه في الصندوق."
+     },
+     "explain": {
+      "en": "Some companions told the Prophet ﷺ that thoughts came to them which they found too terrible to say. He did not scold them. He told them that this very discomfort was clear faith. So a passing doubt does not make you a disbeliever. Treat it like a stone in your shoe: stop, look and deal with it, without letting a stranger's video be your only doctor. Write the question exactly, ask a person of knowledge, give yourself time, and keep praying while you search.",
+      "ar": "أخبر بعض الصحابة النبي ﷺ بأن خواطر تأتيهم يستعظمون أن ينطقوا بها، فلم يوبخهم، بل أخبرهم أن استعظامهم هذا صريح الإيمان. فالخاطر العابر لا يجعلك كافرًا. عامله كحصاة في حذائك: قف وانظر وعالجها، ولا تجعل مقطعًا لشخص مجهول طبيبك الوحيد. اكتب سؤالك بدقة، واسأل أهل العلم، وامنح نفسك وقتًا، ولا تترك الصلاة وأنت تبحث."
+     }
+    },
+    {
+     "message": {
+      "en": "The way back is always open.",
+      "ar": "طريق العودة مفتوح دائمًا."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "كُلُّ ابْنِ آدَمَ خَطَّاءٌ وَخَيْرُ الْخَطَّائِينَ التَّوَّابُونَ",
+        "meaning": {
+         "en": "Every child of Adam makes mistakes, and the best of those who do are the ones who repent.",
+         "ar": "الخطأ من طبيعة البشر، والتوبة تصلحه."
+        },
+        "source": {
+         "en": "At-Tirmidhi 2499",
+         "ar": "الترمذي ٢٤٩٩"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Why do people avoid someone after they have let them down? Do we do that with Allah?",
+      "ar": "لماذا نبتعد عن شخص خذلناه؟ وهل نفعل ذلك في علاقتنا بالله؟"
+     },
+     "explain": {
+      "en": "After a sin, two whispers come. The first says, \"It is nothing.\" The second says, \"It is too late.\" Both are lies, and both have the same aim: to keep you away. Tawbah is simple and serious: stop, regret it, decide not to return, and give people back their rights. If you fall again, repent again. You need not confess your sins to this circle or to anyone who has no need to know; Allah covered you, so stay covered. What you need is the next prayer.",
+      "ar": "بعد الذنب تأتي وسوستان. تقول الأولى: «الأمر هيّن»، وتقول الثانية: «فات الأوان». وكلتاهما كذب، وهدفهما واحد: إبعادك. والتوبة سهلة وجادة: أن تترك الذنب، وتندم، وتعزم ألا تعود، وترد الحقوق إلى أهلها. فإن وقعت مرة أخرى فتب مرة أخرى. ولست ملزمًا بأن تعترف بذنوبك أمام الحلقة أو أمام من لا شأن له؛ فقد سترك الله فاستتر بستره. وما تحتاج إليه الآن هو الصلاة القادمة."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "What gets in the way of prayer most: time, place, friends, sleep or feeling nothing?",
+      "ar": "ما أكثر ما يعوق الصلاة: الوقت أم المكان أم الأصدقاء أم النوم أم غياب الشعور؟"
+     },
+     "hint": {
+      "en": "Each cause needs a different remedy. Match problems to practical answers instead of saying \"try harder\".",
+      "ar": "لكل سبب علاج مختلف. اربطوا كل مشكلة بحل عملي بدل قول «اجتهد أكثر»."
+     }
+    },
+    {
+     "question": {
+      "en": "Is it hypocrisy to pray when your heart feels empty?",
+      "ar": "هل الصلاة مع فراغ القلب نفاق؟"
+     },
+     "hint": {
+      "en": "No. Coming when you do not feel like it is loyalty. Feelings follow practice.",
+      "ar": "لا، فالحضور دون رغبة وفاء، والمشاعر تتبع الممارسة."
+     }
+    },
+    {
+     "question": {
+      "en": "How can you tell a real question from an argument someone only wants to win?",
+      "ar": "كيف نميّز السؤال الصادق من الجدال الذي يريد صاحبه الغلبة فقط؟"
+     },
+     "hint": {
+      "en": "A real question can accept an answer, and it can wait for one.",
+      "ar": "السؤال الصادق يقبل الجواب، ويصبر حتى يجده."
+     }
+    },
+    {
+     "question": {
+      "en": "If a friend has stopped praying, what helps and what pushes them further away?",
+      "ar": "إذا ترك صديقك الصلاة، فما الذي ينفعه؟ وما الذي يبعده أكثر؟"
+     },
+     "hint": {
+      "en": "Invitation, company and dua help. Shaming, gossip and \"you people\" push away.",
+      "ar": "تنفعه الدعوة والصحبة والدعاء، ويبعده التعيير والغيبة وكلام التعالي."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Pairs choose the prayer that is hardest for people their age.",
+      "ar": "يختار كل اثنين الصلاة الأصعب على من هم في سنهم."
+     },
+     {
+      "en": "List three real obstacles, for example \"last lesson ends after Dhuhr has begun\".",
+      "ar": "يكتبان ثلاثة عوائق واقعية، مثل: «تنتهي الحصة الأخيرة بعد دخول وقت الظهر»."
+     },
+     {
+      "en": "For each obstacle write one answer with a place, a time and a person.",
+      "ar": "يكتبان لكل عائق حلًّا فيه مكان ووقت وشخص."
+     },
+     {
+      "en": "Swap with another pair. They look for the weak point and improve it.",
+      "ar": "يتبادل كل زوجين الخطط، ويبحث كل منهما عن نقطة الضعف ويقوّيها."
+     },
+     {
+      "en": "Read the three strongest ideas aloud and copy them onto one group poster.",
+      "ar": "تُقرأ أقوى ثلاث أفكار، وتُنقل إلى لوحة واحدة للمجموعة."
+     }
+    ],
+    "title": {
+     "en": "Rescue plan for one prayer",
+     "ar": "خطة إنقاذ لصلاة واحدة"
+    },
+    "close": {
+     "en": "Which idea cost nothing? Who could you ask to be your prayer partner this week?",
+     "ar": "أي فكرة لا تكلف شيئًا؟ ومن يمكن أن يكون رفيقك في الصلاة هذا الأسبوع؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "You are at a mall with friends and Asr is about to end.",
+      "ar": "أنت في مركز تسوق مع أصدقائك، ووقت العصر يوشك أن ينتهي."
+     },
+     "response": {
+      "en": "Say it plainly: \"Give me five minutes.\" A quiet corner is enough. Someone else may be waiting for you to go first.",
+      "ar": "قلها ببساطة: «امنحوني خمس دقائق». ويكفيك ركن هادئ، وربما كان غيرك ينتظر من يبادر."
+     }
+    },
+    {
+     "text": {
+      "en": "A video says a hadith proves Islam is false. You feel a knot in your stomach.",
+      "ar": "شاهدت مقطعًا يزعم أن حديثًا يثبت بطلان الإسلام، فشعرت بانقباض."
+     },
+     "response": {
+      "en": "Write down the claim and its source, stop watching the next ten videos, and take it to someone trained. Most such clips cut out the context.",
+      "ar": "اكتب الدعوى ومصدرها، وتوقف عن مشاهدة المقاطع التالية، واعرضها على متخصص. فأكثر هذه المقاطع يحذف السياق."
+     }
+    },
+    {
+     "text": {
+      "en": "Your friend says, \"I've done too much. Allah doesn't want me.\"",
+      "ar": "قال لك صديقك: «فعلت الكثير من الذنوب، والله لا يريدني»."
+     },
+     "response": {
+      "en": "Do not ask what they did. Remind them of Allah's mercy, invite them to the next prayer and sit beside them. If they speak of hurting themselves, get an adult at once.",
+      "ar": "لا تسأله عما فعل. ذكّره برحمة الله، وادعه إلى الصلاة القادمة واجلس بجانبه. وإن تحدث عن إيذاء نفسه فأخبر شخصًا بالغًا فورًا."
+     }
+    },
+    {
+     "text": {
+      "en": "Your parents ask, \"Did you pray?\" You did not.",
+      "ar": "سألك والداك: «هل صليت؟» ولم تكن قد صليت."
+     },
+     "response": {
+      "en": "Tell the truth and move: \"Not yet, I'm going now.\" A lie adds a second weight to the first.",
+      "ar": "قل الحقيقة وتحرك: «ليس بعد، سأصلي الآن». فالكذب يضيف حملًا ثانيًا إلى الأول."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Protect one prayer every day this week.",
+     "ar": "أحافظ على صلاة بعينها كل يوم هذا الأسبوع."
+    },
+    {
+     "en": "Learn the meaning of one thing I say in prayer.",
+     "ar": "أتعلم معنى شيء واحد أقوله في صلاتي."
+    },
+    {
+     "en": "Ask one real question to a person of knowledge.",
+     "ar": "أسأل عالمًا سؤالًا يشغلني حقًا."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "faith",
+     "n": 2,
+     "title": {
+      "en": "Staying close to Allah and Salah",
+      "ar": "الصلة بالله والصلاة"
+     }
+    },
+    {
+     "unit": "faith",
+     "n": 3,
+     "title": {
+      "en": "Knowing your religion",
+      "ar": "معرفة ديني"
+     }
+    },
+    {
+     "unit": "faith",
+     "n": 6,
+     "title": {
+      "en": "Never lose hope",
+      "ar": "لا تيأس من رحمة الله"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "2:186",
+     "meaning": {
+      "en": "When My servants ask you about Me, I am near.",
+      "ar": "الله قريب ممن يدعوه."
+     },
+     "words": [
+      0,
+      6
+     ],
+     "arabic": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ"
+    }
+   },
+   "care": {
+    "en": "Do not ask who prays and who does not. Read the unsigned questions yourself first. Answer only what you know, and take the rest to a scholar before the next meeting.",
+    "ar": "لا تسألوا من يصلي ومن لا يصلي. اقرؤوا الأسئلة المجهولة بأنفسكم أولًا، وأجيبوا عما تعلمون فقط، واعرضوا الباقي على عالم قبل اللقاء القادم."
+   },
+   "challenge": {
+    "en": "Send your prayer partner one word each day: \"done\". No lectures, no excuses, only company.",
+    "ar": "أرسل إلى رفيقك في الصلاة كل يوم كلمة واحدة: «صليت». بلا مواعظ ولا أعذار، بل صحبة فقط."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+     "meaning": {
+      "en": "O Allah, help me to remember You, to thank You and to worship You well.",
+      "ar": "نسأل الله العون على ذكره وشكره وعبادته."
+     },
+     "source": {
+      "en": "Abu Dawud 1522",
+      "ar": "أبو داود ١٥٢٢"
+     }
+    }
+   }
+  },
+  {
+   "id": "friends",
+   "icon": "people",
+   "tint": "blue",
+   "title": {
+    "en": "Friends and Pressure",
+    "ar": "الأصدقاء والضغط"
+   },
+   "subtitle": {
+    "en": "Choosing company, saying no, stopping bullying",
+    "ar": "اختيار الصحبة، وقول «لا»، ووقف التنمر"
+   },
+   "goals": [
+    {
+     "en": "Describe the friend I want to have and the friend I want to be.",
+     "ar": "أن أصف الصديق الذي أريده والصديق الذي أريد أن أكونه."
+    },
+    {
+     "en": "Practice three ways to say no.",
+     "ar": "أن أتدرب على ثلاث طرق لقول «لا»."
+    },
+    {
+     "en": "Know what to do when someone is being bullied.",
+     "ar": "أن أعرف ماذا أفعل عندما يتعرض أحد للتنمر."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Scenario cards, printed and cut",
+     "ar": "بطاقات المواقف مطبوعة ومقصوصة"
+    },
+    {
+     "en": "Paper and pens",
+     "ar": "أوراق وأقلام"
+    },
+    {
+     "en": "A ball of wool or string",
+     "ar": "كرة خيط أو صوف"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Stand in a circle. The first person holds the end of the wool and names something a good friend once did for them.",
+      "ar": "قفوا في دائرة. يمسك الأول طرف الخيط ويذكر شيئًا جميلًا فعله صديق له."
+     },
+     {
+      "en": "They pass the ball across the circle. The next person does the same, until everyone holds the thread.",
+      "ar": "يرمي الكرة إلى شخص مقابل، فيفعل مثله، حتى يمسك الجميع بالخيط."
+     },
+     {
+      "en": "One person lets go. Everyone feels it. Ask: who holds your thread at school?",
+      "ar": "يترك أحدهم الخيط، فيشعر به الجميع. ثم اسألوا: من يمسك خيطك في المدرسة؟"
+     }
+    ],
+    "title": {
+     "en": "The web of thanks",
+     "ar": "شبكة الشكر"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "Who had power in this story, and when could it have been stopped?",
+      "ar": "من كان يملك التأثير في هذه القصة؟ ومتى كان يمكن إيقاف الأمر؟"
+     },
+     {
+      "en": "What would a real apology from Kareem look like?",
+      "ar": "كيف يكون اعتذار كريم صادقًا؟"
+     }
+    ],
+    "text": {
+     "en": "The group chat was called \"The Six\". They had all grown up in the same Sudanese community. After the Eid prayer someone posted a photo of Bilal asleep on the bus in his white jalabiya with his mouth open. Forty laughing faces followed. Kareem, who had taken the photo, felt funny for about an hour. On Friday Bilal's seat was empty. On Monday Bilal sat alone and said he was fine. Kareem deleted the photo, but it had already reached other chats, even his cousins in Sudan. In the hallway one of The Six said, \"It was only a joke. Who's next?\" Everyone looked at their shoes.",
+     "ar": "كان اسم مجموعة المحادثة «الستة»، وقد نشأوا جميعًا في جالية سودانية واحدة. وبعد صلاة العيد نُشرت صورة لبلال نائمًا في الحافلة بجلابيته البيضاء وفمه مفتوح، فتبعها أربعون وجهًا ضاحكًا. وظل كريم الذي التقط الصورة يشعر بأنه ظريف نحو ساعة. وفي يوم الجمعة كان مقعد بلال فارغًا. وفي يوم الاثنين جلس بلال وحده وقال إنه بخير. حذف كريم الصورة، لكنها كانت قد وصلت إلى مجموعات أخرى، وحتى إلى أبناء عمه في السودان. وفي الممر قال أحد الستة: «كانت مزحة. من التالي؟» فنظر الجميع إلى أحذيتهم."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "My friends are writing part of my story.",
+      "ar": "أصدقائي يكتبون جزءًا من قصتي."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ",
+        "meaning": {
+         "en": "A good companion and a bad one are like the carrier of musk and the one who blows the blacksmith's fire.",
+         "ar": "الصاحب يترك أثره فيك، خيرًا أو شرًا."
+        },
+        "source": {
+         "en": "Al-Bukhari 5534; Muslim 2628",
+         "ar": "البخاري ٥٥٣٤؛ مسلم ٢٦٢٨"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Think of a friend. After an hour with them, are you usually better, the same or worse?",
+      "ar": "فكّر في صديق: هل تكون بعد ساعة معه أفضل أم كما كنت أم أسوأ؟"
+     },
+     "explain": {
+      "en": "The Prophet ﷺ compared a good companion to someone carrying musk: he may give you some, you may buy some, or at least you go home smelling good. A bad companion is like someone blowing a blacksmith's fire: sparks burn your clothes, or you carry the smoke. Notice that neither one gives a speech. Friends change us quietly, through jokes, habits and what they find normal. So choose your inner circle with care, and be kind to everyone outside it.",
+      "ar": "شبّه النبي ﷺ الجليس الصالح بحامل المسك: قد يعطيك منه، أو تشتري منه، أو تعود على الأقل برائحة طيبة. وشبّه الجليس السوء بنافخ الكير: يحرق ثيابك شرره، أو تحمل دخانه. ولاحظوا أن كليهما لا يلقي خطبة. فالأصدقاء يغيروننا بهدوء، بالمزاح والعادات وما يرونه طبيعيًا. فاختر أقرب الناس إليك بعناية، وأحسن إلى سائر الناس."
+     }
+    },
+    {
+     "message": {
+      "en": "I can say no and keep my dignity.",
+      "ar": "أستطيع أن أقول «لا» وأحفظ كرامتي."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "18:14",
+        "meaning": {
+         "en": "We made their hearts firm when they stood up.",
+         "ar": "من ثبت لله ثبته الله."
+        },
+        "words": [
+         0,
+         5
+        ],
+        "arabic": "وَرَبَطْنَا عَلَىٰ قُلُوبِهِمْ إِذْ قَامُوا۟"
+       }
+      }
+     ],
+     "ask": {
+      "en": "What makes \"no\" so hard: the words, the faces, or what happens afterwards?",
+      "ar": "ما الذي يجعل كلمة «لا» صعبة: الكلمة نفسها أم نظرات الناس أم ما يحدث بعدها؟"
+     },
+     "explain": {
+      "en": "The young people of the Cave stood up together in a society that had turned from Allah, and Allah made their hearts firm. Notice the order: they stood, and strength came. You can prepare your \"no\" before you need it. Short: \"No thanks, not for me.\" With a swap: \"Not that, but let's go and eat.\" With a way out: \"I have to be home, see you.\" You owe nobody a debate. And if one friend stands beside you, it becomes far easier, so be that friend.",
+      "ar": "وقف فتية الكهف معًا في مجتمع أعرض عن الله، فربط الله على قلوبهم. ولاحظوا أنهم وقفوا فجاءهم التثبيت. ويمكنك أن تحضّر كلمة «لا» قبل أن تحتاج إليها. مختصرة: «لا، شكرًا، لا يناسبني». ومع بديل: «ليس هذا، لنذهب ونأكل». ومع مخرج: «يجب أن أعود إلى البيت، أراكم لاحقًا». ولست مدينًا لأحد بجدال. وإذا وقف معك صديق واحد صار الأمر أسهل كثيرًا، فكن أنت ذلك الصديق."
+     }
+    },
+    {
+     "message": {
+      "en": "Mocking people is wrong, even when everyone laughs.",
+      "ar": "السخرية من الناس ظلم وإن ضحك الجميع."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "49:11",
+        "meaning": {
+         "en": "Believers, let no people mock another; they may be better than them.",
+         "ar": "قد يكون من نسخر منه خيرًا منا عند الله."
+        },
+        "words": [
+         0,
+         13
+        ],
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌۭ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًۭا مِّنْهُمْ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "How can we tell a joke between friends from bullying?",
+      "ar": "كيف نميّز المزاح بين الأصدقاء من التنمر؟"
+     },
+     "explain": {
+      "en": "Try three tests. Is the person laughing too, honestly? Could they stop it if they wanted to? Would you say it with their mother in the room? If any answer is no, it is not a joke. Bullying is repeated or uses power: numbers, size, age or a private photo. It includes names, silence, leaving people out and posting. Allah forbids it and gives a reason that should humble us: the one you mock may be better than you.",
+      "ar": "جرّبوا ثلاثة أسئلة: هل يضحك الشخص نفسه حقًا؟ هل يستطيع إيقاف الأمر لو أراد؟ وهل كنت ستقوله أمام أمه؟ فإن كان أحد الأجوبة «لا» فليس مزاحًا. والتنمر يتكرر أو يعتمد على القوة: العدد أو الحجم أو السن أو صورة خاصة. ومنه الألقاب والمقاطعة والإقصاء والنشر. وقد نهى الله عنه، وذكر سببًا يدعونا إلى التواضع: لعل من تسخر منه خير منك."
+     }
+    },
+    {
+     "message": {
+      "en": "Watching is also a choice.",
+      "ar": "المشاهدة في صمت اختيار أيضًا."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "انْصُرْ أَخَاكَ ظَالِمًا أَوْ مَظْلُومًا",
+        "meaning": {
+         "en": "Help your brother, whether he is doing wrong or being wronged.",
+         "ar": "نصر الظالم يكون بمنعه من الظلم."
+        },
+        "source": {
+         "en": "Al-Bukhari 2443",
+         "ar": "البخاري ٢٤٤٣"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Why does a crowd so often do nothing?",
+      "ar": "لماذا لا يفعل الجمع من الناس شيئًا في كثير من الأحيان؟"
+     },
+     "explain": {
+      "en": "The Prophet ﷺ told us to help our brother whether he is wronged or doing wrong. People asked how to help the wrongdoer. He explained: by stopping him. So stopping a friend is a way of loving him. You have choices besides fighting. Distract: \"Come on, we're late.\" Delegate: fetch a teacher. Document: keep evidence, without sharing it. Care: sit with the person afterwards. Even refusing to laugh takes away the reward the bully wants.",
+      "ar": "أمرنا النبي ﷺ أن ننصر أخانا ظالمًا أو مظلومًا. فسألوه كيف ننصر الظالم، فبيّن أن نمنعه من الظلم. فإيقاف صديقك عن الخطأ من محبتك له. ولديك خيارات غير الشجار: اصرف الانتباه: «هيا، تأخرنا». واستعن بغيرك: نادِ معلمًا. واحفظ الدليل دون أن تنشره. وواسِ: اجلس مع المتضرر بعد ذلك. بل إن امتناعك عن الضحك يحرم المتنمر مما يريده."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "Should you leave a friend who does wrong, or stay to help them?",
+      "ar": "هل تترك صديقًا يقع في الخطأ أم تبقى لتعينه؟"
+     },
+     "hint": {
+      "en": "Ask who is pulling whom. You can stay kind and still step back from the inner circle.",
+      "ar": "اسألوا: من يجذب من؟ ويمكنك أن تبقى لطيفًا وأن تبتعد عن القرب الشديد."
+     }
+    },
+    {
+     "question": {
+      "en": "Can you have close friends who are not Muslim? What makes such a friendship healthy?",
+      "ar": "هل يمكن أن يكون لك أصدقاء من غير المسلمين؟ وما الذي يجعل هذه الصداقة سليمة؟"
+     },
+     "hint": {
+      "en": "Fairness and kindness are due to everyone. Healthy friendship respects your prayer and your limits, and you respect theirs.",
+      "ar": "العدل والإحسان حق للجميع. والصداقة السليمة تحترم صلاتك وحدودك، وتحترم أنت حدودهم."
+     }
+    },
+    {
+     "question": {
+      "en": "Is being alone sometimes better than being in the group?",
+      "ar": "هل تكون الوحدة أحيانًا خيرًا من المجموعة؟"
+     },
+     "hint": {
+      "en": "Yes, for a time, but we look for better company; nobody is meant to stay alone.",
+      "ar": "نعم، لفترة، لكننا نبحث عن صحبة أفضل، فلا ينبغي أن يبقى أحد وحيدًا."
+     }
+    },
+    {
+     "question": {
+      "en": "Who gets left out at our own Sudanese gatherings and in our mosque?",
+      "ar": "من الذي يُترك وحده في مناسباتنا السودانية وفي مسجدنا؟"
+     },
+     "hint": {
+      "en": "Let them name groups, not individuals. End with one thing this circle could do.",
+      "ar": "اطلبوا منهم ذكر فئات لا أشخاص، واختموا بشيء يمكن للحلقة أن تفعله."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Groups of four take one scenario card and prepare a ninety-second scene that ends badly.",
+      "ar": "تأخذ كل مجموعة من أربعة بطاقة موقف، وتعد مشهدًا مدته تسعون ثانية ينتهي نهاية سيئة."
+     },
+     {
+      "en": "Perform it. No real names and no copying real people from school.",
+      "ar": "يُعرض المشهد دون أسماء حقيقية ودون تقليد أشخاص من المدرسة."
+     },
+     {
+      "en": "Play it again. This time anyone in the audience may call \"Stop!\", take a character's place and try another way.",
+      "ar": "يُعاد المشهد، ولأي مشاهد أن يقول «قف!» ويأخذ مكان إحدى الشخصيات ويجرب طريقة أخرى."
+     },
+     {
+      "en": "After each scene, name the sentence that changed the direction. Write it on the board.",
+      "ar": "بعد كل مشهد حددوا الجملة التي غيّرت مساره واكتبوها على اللوح."
+     },
+     {
+      "en": "Everyone copies the one sentence they could really imagine saying.",
+      "ar": "ينقل كل مشارك الجملة التي يتخيل أنه سيقولها فعلًا."
+     }
+    ],
+    "title": {
+     "en": "Pressure theater",
+     "ar": "مسرح الضغط"
+    },
+    "close": {
+     "en": "Did the best sentence need courage, humor or company?",
+     "ar": "هل احتاجت أفضل جملة إلى شجاعة أم خفة ظل أم صحبة؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Your friends plan to skip the last lesson. \"Come on, everybody does it.\"",
+      "ar": "خطط أصدقاؤك للتغيب عن الحصة الأخيرة وقالوا: «هيا، الجميع يفعل ذلك»."
+     },
+     "response": {
+      "en": "\"I'm staying. Tell me about it later.\" Short, light, finished. Trust with parents and teachers is hard to earn twice.",
+      "ar": "«سأبقى، أخبروني لاحقًا». مختصرة وخفيفة ومنتهية. فثقة الوالدين والمعلمين يصعب كسبها مرتين."
+     }
+    },
+    {
+     "text": {
+      "en": "Someone shares an embarrassing screenshot of a girl from your class in the group chat.",
+      "ar": "نشر أحدهم في المجموعة لقطة محرجة لزميلة في صفكم."
+     },
+     "response": {
+      "en": "Do not forward it. Write: \"Delete this, please, it's not okay.\" Tell a trusted adult if it is private or sexual, and check that she is not alone.",
+      "ar": "لا تُعد إرسالها. اكتب: «احذفها من فضلك، هذا لا يصح». وأخبر بالغًا تثق به إن كانت خاصة أو مخلّة، واطمئنوا أنها ليست وحدها."
+     }
+    },
+    {
+     "text": {
+      "en": "For a year you have been calling a boy a nickname about how dark his skin is. Today you saw him wiping his eyes.",
+      "ar": "تنادي زميلك منذ سنة بلقب عن سواد بشرته، واليوم رأيته يمسح دموعه."
+     },
+     "response": {
+      "en": "Go to him alone: \"I'm sorry. I was wrong. I'll use your name, and I'll tell the others to stop.\" Then really do it.",
+      "ar": "اذهب إليه وحده وقل: «أعتذر، كنت مخطئًا. سأناديك باسمك، وسأطلب من الآخرين التوقف». ثم افعل ذلك حقًا."
+     }
+    },
+    {
+     "text": {
+      "en": "You are the one being bullied, and you are ashamed to tell anyone.",
+      "ar": "أنت من يتعرض للتنمر، وتستحي أن تخبر أحدًا."
+     },
+     "response": {
+      "en": "It is not your fault, and telling is not weakness. Keep the evidence, tell one adult today, and keep telling until someone acts.",
+      "ar": "ليس الذنب ذنبك، والإخبار ليس ضعفًا. احفظ الأدلة، وأخبر شخصًا بالغًا اليوم، واستمر في الإخبار حتى يتحرك أحد."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Sit with someone who usually sits alone.",
+     "ar": "أجلس مع من يجلس وحده عادة."
+    },
+    {
+     "en": "Leave or mute one chat that makes me worse.",
+     "ar": "أغادر محادثة تجعلني أسوأ أو أكتم إشعاراتها."
+    },
+    {
+     "en": "Apologize to someone I mocked.",
+     "ar": "أعتذر إلى شخص سخرت منه."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "friends",
+     "n": 1,
+     "title": {
+      "en": "Peer pressure",
+      "ar": "ضغط الأصدقاء"
+     }
+    },
+    {
+     "unit": "friends",
+     "n": 5,
+     "title": {
+      "en": "Bullying and bad language",
+      "ar": "التنمر وسوء الخلق"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "43:67",
+     "meaning": {
+      "en": "Close friends will be enemies to one another on that Day, except those mindful of Allah.",
+      "ar": "الصداقة التي تقوم على التقوى هي التي تبقى."
+     }
+    }
+   },
+   "care": {
+    "en": "A target and a bully may both be in the room. Keep examples general and speak privately to anyone who becomes very quiet.",
+    "ar": "قد يكون المتنمر والمتضرر كلاهما في القاعة. اجعلوا الأمثلة عامة، وتحدثوا على انفراد مع من يشتد صمته."
+   },
+   "challenge": {
+    "en": "Write the names of the five people you spend most time with. Beside each, write one good thing you give them.",
+    "ar": "اكتب أسماء خمسة أشخاص تقضي معهم أكثر وقتك، وبجانب كل اسم خيرًا تقدمه له."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اهْدِنِي لأَحْسَنِ الأَخْلَاقِ لَا يَهْدِي لأَحْسَنِهَا إِلَّا أَنْتَ",
+     "meaning": {
+      "en": "(O Allah,) guide me to the best character; none guides to the best of it but You.",
+      "ar": "نسأل الله أحسن الأخلاق."
+     },
+     "source": {
+      "en": "Sahih Muslim 771",
+      "ar": "صحيح مسلم ٧٧١"
+     }
+    }
+   }
+  },
+  {
+   "id": "screens",
+   "icon": "phone",
+   "tint": "purple",
+   "title": {
+    "en": "Life on a Screen",
+    "ar": "الحياة على الشاشة"
+   },
+   "subtitle": {
+    "en": "Attention, what I watch and what I share",
+    "ar": "الانتباه وما أشاهده وما أنشره"
+   },
+   "goals": [
+    {
+     "en": "See clearly where my hours go.",
+     "ar": "أن أرى بوضوح أين تذهب ساعاتي."
+    },
+    {
+     "en": "Check a claim before I share it.",
+     "ar": "أن أتحقق من الخبر قبل نشره."
+    },
+    {
+     "en": "Make one change to my phone that protects my heart.",
+     "ar": "أن أغيّر شيئًا في هاتفي يحمي قلبي."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Phones, used only for the activity",
+     "ar": "الهواتف، للنشاط فقط"
+    },
+    {
+     "en": "A basket to collect phones at the start",
+     "ar": "سلة لجمع الهواتف في البداية"
+    },
+    {
+     "en": "Paper and pens",
+     "ar": "أوراق وأقلام"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "On a slip, everyone guesses how many hours they spent on their phone yesterday.",
+      "ar": "يخمن كل مشارك في ورقة عدد الساعات التي قضاها على هاتفه أمس."
+     },
+     {
+      "en": "Those who wish check the real number in their settings. Share only the difference: \"I was out by two hours.\"",
+      "ar": "يتأكد من يرغب من الرقم الحقيقي في إعدادات هاتفه، ويذكر الفرق فقط: «أخطأت بساعتين»."
+     },
+     {
+      "en": "Multiply one hour a day by 365. That is about fifteen full days a year. What could be learned in fifteen days?",
+      "ar": "اضربوا ساعة في اليوم في 365، فالناتج نحو خمسة عشر يومًا كاملًا في السنة. فماذا يمكن أن نتعلم في خمسة عشر يومًا؟"
+     }
+    ],
+    "title": {
+     "en": "Guess your number",
+     "ar": "خمّن رقمك"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "At which moment did Layla lose control of the evening?",
+      "ar": "في أي لحظة فقدت ليلى السيطرة على أمسيتها؟"
+     },
+     {
+      "en": "Who was harmed by the video she shared?",
+      "ar": "من الذي تضرر من المقطع الذي نشرته؟"
+     }
+    ],
+    "text": {
+     "en": "Layla opened her phone at nine to check the time of the math test. A video of a cat. A girl with a perfect kitchen. A man shouting over pictures of a flood: \"Khartoum, right now!\" She pressed \"share\" to the family group without finishing it. A girl with perfect skin. An argument between two preachers. At 11:40 she put the phone down with a strange tired sadness, and realized that she still did not know the time of the test. In the morning a message was waiting from her aunt in Port Sudan: \"That flood video is five years old, and it isn't even from Sudan. Your grandmother saw it and cried all night. Did you check?\"",
+     "ar": "فتحت ليلى هاتفها في التاسعة لتعرف موعد اختبار الرياضيات. فظهر مقطع لقطة، ثم فتاة في مطبخ مثالي، ثم رجل يصرخ فوق صور فيضان: «الخرطوم الآن!» فضغطت «مشاركة» إلى مجموعة العائلة قبل أن تكمله. ثم فتاة ببشرة مثالية، ثم جدال بين داعيتين. وفي الحادية عشرة وأربعين دقيقة وضعت الهاتف وهي تشعر بحزن متعب غريب، وانتبهت أنها ما زالت لا تعرف موعد الاختبار. وفي الصباح وجدت رسالة من خالتها في بورتسودان: «مقطع الفيضان عمره خمس سنوات، وليس من السودان أصلًا. رأته حبوبتك فبكت طوال الليل. هل تحققتِ؟»"
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "My attention is a trust.",
+      "ar": "انتباهي أمانة."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ الصِّحَّةُ وَالْفَرَاغُ",
+        "meaning": {
+         "en": "Two blessings many people lose out on: health and free time.",
+         "ar": "الصحة والوقت نعمتان يضيعهما كثير من الناس."
+        },
+        "source": {
+         "en": "Al-Bukhari 6412",
+         "ar": "البخاري ٦٤١٢"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "If someone took two hours from you every day, what would you say to them?",
+      "ar": "لو أخذ أحدهم من يومك ساعتين كل يوم، فماذا ستقول له؟"
+     },
+     "explain": {
+      "en": "Many apps are free because your attention is what is sold. They are designed so that there is no natural end: no last page, no closing bell. So willpower alone often loses, and that is not because you are weak. Change the room instead of fighting it: charge the phone outside the bedroom, turn off all notifications except from people, remove one app for a week. The Prophet ﷺ said many people lose out on two blessings, health and free time. You are rich in both right now.",
+      "ar": "كثير من التطبيقات مجاني لأن انتباهك هو السلعة. وقد صُممت بلا نهاية طبيعية، فلا صفحة أخيرة ولا جرس ختام. لذلك تخسر الإرادة وحدها كثيرًا، وليس ذلك لأنك ضعيف. فغيّر ما حولك بدل مصارعته: اشحن الهاتف خارج غرفة النوم، وأوقف الإشعارات إلا من الناس، واحذف تطبيقًا لأسبوع. وقد أخبر النبي ﷺ أن كثيرًا من الناس يخسرون نعمتين: الصحة والفراغ. وأنت الآن غني بهما."
+     }
+    },
+    {
+     "message": {
+      "en": "What I look at reaches my heart.",
+      "ar": "ما أنظر إليه يصل إلى قلبي."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "24:30",
+        "meaning": {
+         "en": "Tell the believing men to lower their gaze. The next verse says the same to believing women.",
+         "ar": "الأمر بغض البصر للرجال، وفي الآية التالية للنساء."
+        },
+        "words": [
+         0,
+         5
+        ],
+        "arabic": "قُل لِّلْمُؤْمِنِينَ يَغُضُّوا۟ مِنْ أَبْصَٰرِهِمْ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "Which kind of video leaves you feeling smaller?",
+      "ar": "أي نوع من المقاطع يجعلك تشعر بأنك أقل من غيرك؟"
+     },
+     "explain": {
+      "en": "Allah tells believing men, and then believing women, to lower their gaze. That is protection, not punishment. Pornography is haram, and it also teaches lies about bodies, love and consent. Many people your age have met it, some by accident, and some feel trapped. If that is you, you are not filthy or finished: close the door with a filter, do not keep the phone in bed, make tawbah each time, and tell one trusted adult or counselor, because secrecy feeds the habit. Lowering the gaze also includes endless comparing with edited lives.",
+      "ar": "أمر الله المؤمنين ثم المؤمنات بغض البصر، وهو حماية لا عقوبة. والمواد الإباحية محرمة، وهي أيضًا تعلّم أكاذيب عن الجسد والحب والرضا. وقد صادفها كثير ممن هم في سنكم، وبعضهم دون قصد، وبعضهم يشعر بأنه عالق. فإن كنت كذلك فلست قذرًا ولا ميؤوسًا منك: أغلق الباب ببرنامج حجب، ولا تُبقِ الهاتف في الفراش، وتب كل مرة، وأخبر بالغًا تثق به أو مرشدًا، فالسرية تغذي العادة. ومن غض البصر أيضًا ترك المقارنة الدائمة بحياة معدّلة بالصور."
+     }
+    },
+    {
+     "message": {
+      "en": "I check before I share.",
+      "ar": "أتحقق قبل أن أنشر."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+        "meaning": {
+         "en": "It is enough of a lie for a person to repeat everything they hear.",
+         "ar": "نقل كل ما نسمع يوقعنا في الكذب."
+        },
+        "source": {
+         "en": "Sahih Muslim 5",
+         "ar": "صحيح مسلم ٥"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Have you ever shared something that turned out to be false? How did you find out?",
+      "ar": "هل نشرت يومًا شيئًا تبيّن أنه غير صحيح؟ وكيف عرفت؟"
+     },
+     "explain": {
+      "en": "A false story needs one careless thumb. The Prophet ﷺ said it is enough of a lie for a person to repeat everything they hear. Use four questions. Who first said it? When was it recorded? Does anyone reliable confirm it? Why does it make me so angry or so pleased? Pictures and voices can now be made by computers, so \"I saw it myself\" is no longer proof. With religion, ask for the source and take rulings from trained scholars, not from the loudest voice.",
+      "ar": "الخبر الكاذب لا يحتاج إلا إلى إصبع مستعجل. وقد أخبر النبي ﷺ أنه يكفي المرء كذبًا أن يحدّث بكل ما سمع. فاسألوا أربعة أسئلة: من قاله أولًا؟ ومتى سُجل؟ وهل يؤكده مصدر موثوق؟ ولماذا يثير غضبي أو سروري إلى هذا الحد؟ وصار الحاسوب يصنع الصور والأصوات، فلم يعد قولنا «رأيته بنفسي» دليلًا. وفي أمر الدين اطلب المصدر، وخذ الأحكام من العلماء المؤهلين لا من صاحب الصوت الأعلى."
+     }
+    },
+    {
+     "message": {
+      "en": "I am one person, online and offline.",
+      "ar": "أنا شخص واحد، على الإنترنت وخارجه."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "50:18",
+        "meaning": {
+         "en": "Not a word does a person say without a watcher ready beside them.",
+         "ar": "كل كلمة محفوظة، منطوقة كانت أو مكتوبة."
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Would the people who know you recognize you from your comments?",
+      "ar": "هل يعرفك من حولك من تعليقاتك؟"
+     },
+     "explain": {
+      "en": "Behind a screen we feel invisible. We are not: not to the person who reads our words at midnight, and not to Allah. Every word is recorded, typed words too. Before posting, wait ten seconds and ask whether it is true, kind and needed. Never send a private picture of yourself to anyone, whatever they promise. If someone asks for one, or threatens you with one, it is a crime against you: do not pay, do not send more, keep the messages and tell an adult immediately.",
+      "ar": "نشعر خلف الشاشة بأننا غير مرئيين، ولسنا كذلك: لا عند من يقرأ كلامنا في منتصف الليل، ولا عند الله. وكل كلمة تُكتب، ومنها ما نكتبه بأصابعنا. فقبل النشر انتظر عشر ثوانٍ واسأل: أهو صدق؟ أهو لطيف؟ أهو نافع؟ ولا ترسل صورة خاصة لك إلى أحد مهما وعدك. وإن طلبها منك أحد أو هددك بها فهذه جريمة في حقك: لا تدفع، ولا ترسل المزيد، واحفظ الرسائل، وأخبر بالغًا فورًا."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "What does your phone give you that is truly good?",
+      "ar": "ما الخير الحقيقي الذي يقدمه لك هاتفك؟"
+     },
+     "hint": {
+      "en": "Begin with the good: family, learning, Quran. They will then be more honest about the harm.",
+      "ar": "ابدؤوا بالخير: الأسرة والتعلم والقرآن. فيكونون بعد ذلك أصدق في الحديث عن الضرر."
+     }
+    },
+    {
+     "question": {
+      "en": "Should parents be able to see their children's phones? At what age should that change?",
+      "ar": "هل ينبغي أن يطّلع الوالدان على هواتف أبنائهم؟ ومتى يتغير ذلك؟"
+     },
+     "hint": {
+      "en": "Look for a fair agreement: safety for parents, growing trust for teenagers.",
+      "ar": "ابحثوا عن اتفاق عادل: سلامة للوالدين وثقة متزايدة للأبناء."
+     }
+    },
+    {
+     "question": {
+      "en": "Why do religious arguments online spread faster than religious kindness?",
+      "ar": "لماذا تنتشر الخلافات الدينية على الإنترنت أسرع من اللطف؟"
+     },
+     "hint": {
+      "en": "Anger holds attention. Ask what they could share that would do good quietly.",
+      "ar": "الغضب يجذب الانتباه. اسألوهم عما يمكن نشره فينفع بهدوء."
+     }
+    },
+    {
+     "question": {
+      "en": "What would you lose, and what would you gain, from one day a week with no scrolling?",
+      "ar": "ماذا تخسر وماذا تكسب من يوم في الأسبوع دون تصفح؟"
+     },
+     "hint": {
+      "en": "Fear of missing out is real. Suggest doing it as a group so that nobody misses anything alone.",
+      "ar": "الخوف من فوات الأشياء حقيقي. اقترحوا أن يفعلوا ذلك معًا فلا يفوت أحدًا شيء وحده."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Before the session, the leader chooses four posts: two true, one old story shown as new, one false. Hide the answers.",
+      "ar": "قبل اللقاء يختار القائد أربعة منشورات: اثنان صحيحان، وخبر قديم يُعرض كأنه جديد، وخبر كاذب، ويخفي الأجوبة."
+     },
+     {
+      "en": "Groups get ten minutes and may use phones only to investigate.",
+      "ar": "لكل مجموعة عشر دقائق، وتُستخدم الهواتف للتحقق فقط."
+     },
+     {
+      "en": "For each post they write: first source, date, who confirms it, and their verdict.",
+      "ar": "تكتب المجموعة لكل منشور: المصدر الأول، والتاريخ، ومن يؤكده، وحكمها عليه."
+     },
+     {
+      "en": "Reveal the answers. Give a point for a right verdict and two points for good evidence.",
+      "ar": "تُكشف الأجوبة: نقطة للحكم الصحيح، ونقطتان للدليل الجيد."
+     },
+     {
+      "en": "Together write a \"check before you share\" rule for this group in one sentence.",
+      "ar": "اكتبوا معًا قاعدة للمجموعة في جملة واحدة عن التحقق قبل النشر."
+     }
+    ],
+    "title": {
+     "en": "The truth detectives",
+     "ar": "محققو الحقيقة"
+    },
+    "close": {
+     "en": "Which clue helped most? How did it feel to be fooled?",
+     "ar": "أي علامة أفادتكم أكثر؟ وكيف كان شعوركم حين خُدعتم؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "A message says: \"Send this dua to ten people or something bad will happen.\"",
+      "ar": "وصلتك رسالة تقول: «أرسل هذا الدعاء إلى عشرة أشخاص وإلا أصابك مكروه»."
+     },
+     "response": {
+      "en": "Do not forward it. Allah's religion does not work by chain messages and threats. Reply kindly to the sender with a sound dua and its source.",
+      "ar": "لا ترسلها. فدين الله لا يقوم على رسائل متسلسلة وتهديد. وردّ بلطف على المرسل بدعاء صحيح مع مصدره."
+     }
+    },
+    {
+     "text": {
+      "en": "Someone you met in a game asks you to move to a private app and keep it secret.",
+      "ar": "طلب منك شخص عرفته في لعبة أن تنتقلا إلى تطبيق خاص وأن تبقي الأمر سرًا."
+     },
+     "response": {
+      "en": "Secrecy is the warning sign. Stop, block, keep the messages, tell an adult today. You will not be in trouble for telling.",
+      "ar": "طلب السرية علامة خطر. توقف واحظره واحفظ الرسائل وأخبر بالغًا اليوم. ولن تُلام على إخبارك."
+     }
+    },
+    {
+     "text": {
+      "en": "You find a clip in which a famous preacher seems to say something terrible.",
+      "ar": "وجدت مقطعًا يبدو فيه داعية مشهور يقول كلامًا سيئًا جدًا."
+     },
+     "response": {
+      "en": "Look for the full talk before judging. If you cannot find it, say nothing. Silence is a safe verdict.",
+      "ar": "ابحث عن الكلام كاملًا قبل الحكم، فإن لم تجده فاسكت. فالسكوت حكم سليم."
+     }
+    },
+    {
+     "text": {
+      "en": "It is 1 a.m. You keep telling yourself \"one more\". Fajr is in five hours.",
+      "ar": "الساعة الواحدة ليلًا، وتقول لنفسك «مقطع واحد فقط»، والفجر بعد خمس ساعات."
+     },
+     "response": {
+      "en": "Put the phone in another room now, not after the next one. Make wudu, say the bedtime words of remembrance, sleep. Tomorrow, set the charger outside.",
+      "ar": "ضع الهاتف في غرفة أخرى الآن لا بعد المقطع التالي، وتوضأ واقرأ أذكار النوم ونم. وغدًا اجعل الشاحن خارج الغرفة."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Charge my phone outside the bedroom.",
+     "ar": "أشحن هاتفي خارج غرفة النوم."
+    },
+    {
+     "en": "Remove one app for seven days.",
+     "ar": "أحذف تطبيقًا واحدًا سبعة أيام."
+    },
+    {
+     "en": "Correct one false thing I shared.",
+     "ar": "أصحح خبرًا غير صحيح نشرته."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "friends",
+     "n": 2,
+     "title": {
+      "en": "Social media and my eyes",
+      "ar": "وسائل التواصل وغض البصر"
+     }
+    },
+    {
+     "unit": "friends",
+     "n": 3,
+     "title": {
+      "en": "Misinformation about Islam",
+      "ar": "المعلومات المضللة عن الإسلام"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "17:36",
+     "meaning": {
+      "en": "Do not follow what you have no knowledge of. Hearing, sight and heart will all be questioned.",
+      "ar": "الإنسان مسؤول عما يسمع ويرى ويعتقد."
+     }
+    }
+   },
+   "care": {
+    "en": "Pornography and online blackmail may be personal for someone here. Say aloud that nobody has to share, and tell them who they can speak to privately after the session.",
+    "ar": "قد تمس المواد الإباحية والابتزاز أحد الحاضرين. قولوا بوضوح إن أحدًا غير ملزم بالحديث، وأخبروهم بمن يمكنهم محادثته على انفراد بعد اللقاء."
+   },
+   "challenge": {
+    "en": "Choose one evening with no scrolling from Maghrib until sleep. Write down what you did instead.",
+    "ar": "اختر أمسية دون تصفح من المغرب إلى النوم، واكتب ما فعلته بدلًا منه."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا",
+     "meaning": {
+      "en": "O Allah, benefit me by what You have taught me, teach me what will benefit me, and increase me in knowledge.",
+      "ar": "نسأل الله العلم النافع."
+     },
+     "source": {
+      "en": "At-Tirmidhi 3599; Ibn Majah 251",
+      "ar": "الترمذي ٣٥٩٩؛ ابن ماجه ٢٥١"
+     }
+    }
+   }
+  },
+  {
+   "id": "habits",
+   "icon": "shield",
+   "tint": "orange",
+   "title": {
+    "en": "Habits That Trap",
+    "ar": "عادات تأسرنا"
+   },
+   "subtitle": {
+    "en": "Vaping, alcohol, drugs and betting",
+    "ar": "التدخين الإلكتروني والخمر والمخدرات والمراهنات"
+   },
+   "goals": [
+    {
+     "en": "Explain why Islam forbids what takes away the mind and wastes wealth.",
+     "ar": "أن أشرح لماذا حرّم الإسلام ما يذهب العقل ويضيع المال."
+    },
+    {
+     "en": "See through the tricks that sell these habits to young people.",
+     "ar": "أن أكشف الحيل التي تروّج هذه العادات بين الشباب."
+    },
+    {
+     "en": "Know how to ask for help, for me or for a friend.",
+     "ar": "أن أعرف كيف أطلب المساعدة لنفسي أو لصديقي."
+    }
+   ],
+   "materials": [
+    {
+     "en": "For each group: a small bag with six slips numbered 1 to 6",
+     "ar": "لكل مجموعة: كيس صغير فيه ست قصاصات مرقمة من 1 إلى 6"
+    },
+    {
+     "en": "A counting table drawn on paper",
+     "ar": "جدول للعدّ مرسوم على ورقة"
+    },
+    {
+     "en": "Local help numbers written on the board",
+     "ar": "أرقام المساعدة المحلية مكتوبة على اللوح"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Read each sentence. Stand up if you think it is true.",
+      "ar": "اقرؤوا كل جملة، ويقف من يظنها صحيحة."
+     },
+     {
+      "en": "\"Vapes have no nicotine.\" Often false: many contain a lot. \"If I win once, I am due to win again.\" False. \"Most people my age do it.\" Usually false: people guess far too high.",
+      "ar": "«السجائر الإلكترونية بلا نيكوتين»: خطأ في الغالب، فكثير منها يحوي مقدارًا كبيرًا. «إذا ربحت مرة فسأربح ثانية»: خطأ. «أكثر من في سني يفعل ذلك»: خطأ عادة، فالناس يبالغون في التقدير."
+     },
+     {
+      "en": "Ask: who earns money when we believe these sentences?",
+      "ar": "اسألوا: من يكسب المال حين نصدق هذه الجمل؟"
+     }
+    ],
+    "title": {
+     "en": "True or trick?",
+     "ar": "حقيقة أم حيلة؟"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "What did the first win really cost Samir?",
+      "ar": "ماذا كلّف الربح الأول سميرًا في الحقيقة؟"
+     },
+     {
+      "en": "If he comes to you tonight, what are your first three sentences?",
+      "ar": "لو جاءك الليلة، فما أول ثلاث جمل تقولها له؟"
+     }
+    ],
+    "text": {
+     "en": "Samir's first bet was one dollar, and he won nine. It was the easiest money of his life. He told himself he was good at reading soccer. By December he had borrowed from two friends and told each that he had lost his wallet. In January he opened his sister's drawer and took her Eid money, the bills their habooba had folded into her hand at the airport in Port Sudan. \"I'll put it back on Saturday,\" he whispered, \"after the game.\" On Saturday his team scored in the last minute, and lost. His sister was in the kitchen, making a list of what she would buy.",
+     "ar": "راهن سمير أول مرة بدولار فربح تسعة. كان أسهل مال في حياته، وأقنع نفسه بأنه بارع في قراءة المباريات. وحين جاء ديسمبر كان قد اقترض من صديقين وقال لكل منهما إنه أضاع محفظته. وفي يناير فتح درج أخته وأخذ مال عيدها، وهو المال الذي وضعته حبوبتهما في يدها في مطار بورتسودان. وهمس: «سأعيده يوم السبت بعد المباراة». وفي يوم السبت سجل فريقه في الدقيقة الأخيرة وخسر. وكانت أخته في المطبخ تكتب قائمة بما ستشتريه."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "My mind is a trust, so I do not switch it off.",
+      "ar": "عقلي أمانة، فلا أعطّله."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "كُلُّ مُسْكِرٍ خَمْرٌ وَكُلُّ مُسْكِرٍ حَرَامٌ",
+        "meaning": {
+         "en": "Every intoxicant is khamr, and every intoxicant is forbidden.",
+         "ar": "التحريم يشمل كل ما يسكر."
+        },
+        "source": {
+         "en": "Sahih Muslim 2003",
+         "ar": "صحيح مسلم ٢٠٠٣"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What do you decide with your mind that you would never hand to a stranger?",
+      "ar": "ما القرارات التي يتخذها عقلك ولا تسلّمها لغريب؟"
+     },
+     "explain": {
+      "en": "With the mind we know Allah, pray, love wisely and keep promises. That is why Islam forbids every intoxicant and not only grape wine. The rule is simple and wide: whatever intoxicates is forbidden, whether you drink it, smoke it or swallow it. A name from home does not change the rule: araqi made from dates, or bango that is smoked, is judged the same way. A small amount is forbidden too, because nobody plans to lose control; they plan to have \"just a little\". Medicine prescribed for you by a doctor is a different matter. Someone else's prescription is not.",
+      "ar": "بالعقل نعرف الله ونصلي ونحب بحكمة ونفي بالعهد. لذلك حرّم الإسلام كل مسكر لا خمر العنب وحدها. والقاعدة سهلة وواسعة: كل ما أسكر فهو حرام، شُرب أو دُخّن أو ابتُلع. والاسم البلدي لا يغير الحكم: فالعرقي المصنوع من التمر والبنقو الذي يُدخَّن لهما الحكم نفسه. والقليل منه حرام أيضًا، فلا أحد يخطط لفقدان السيطرة، بل يخطط لأخذ «القليل فقط». أما الدواء الذي وصفه لك الطبيب فأمر آخر، ودواء غيرك ليس لك."
+     }
+    },
+    {
+     "message": {
+      "en": "The game is built so that I lose.",
+      "ar": "اللعبة مصممة لأخسر."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "5:91",
+        "meaning": {
+         "en": "Satan only wants to stir up enmity and hatred between you through intoxicants and gambling.",
+         "ar": "الخمر والقمار يفسدان المحبة بين الناس."
+        },
+        "words": [
+         0,
+         11
+        ],
+        "arabic": "إِنَّمَا يُرِيدُ ٱلشَّيْطَٰنُ أَن يُوقِعَ بَيْنَكُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ فِى ٱلْخَمْرِ وَٱلْمَيْسِرِ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "If betting companies lose when you win, how do they pay for all those ads?",
+      "ar": "إذا كانت شركات المراهنات تخسر حين تربح، فمن أين تدفع ثمن كل تلك الإعلانات؟"
+     },
+     "explain": {
+      "en": "Gambling means someone gains only because someone else loses, by chance and not by work. The company sets the prices so that over time the crowd always pays. \"Almost won\" is designed to feel like winning. Watch for its younger cousins too: paid mystery boxes and betting with game items. Where money is staked on chance, it is the same trap. Allah tells us what Satan wants from it: enmity and hatred, and turning away from remembrance and prayer. Look at Samir and his sister.",
+      "ar": "القمار أن يربح شخص لأن غيره خسر، بالحظ لا بالعمل. وتضع الشركة الأسعار بحيث يدفع الجمهور دائمًا مع مرور الوقت. وقد صُمم شعور «كدت أربح» ليشبه الربح. وانتبهوا إلى أشكاله الأصغر: الصناديق العشوائية المدفوعة والمراهنة بأدوات الألعاب. فحيث يُدفع مال مقابل الحظ فالفخ واحد. وقد أخبرنا الله بما يريده الشيطان من ذلك: العداوة والبغضاء والصد عن الذكر والصلاة. وانظروا إلى سمير وأخته."
+     }
+    },
+    {
+     "message": {
+      "en": "My body has a right over me.",
+      "ar": "لجسدي حق عليّ."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "فَإِنَّ لِجَسَدِكَ عَلَيْكَ حَقًّا",
+        "meaning": {
+         "en": "Your body has a right over you.",
+         "ar": "حفظ الجسد واجب."
+        },
+        "source": {
+         "en": "Al-Bukhari 5199",
+         "ar": "البخاري ٥١٩٩"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Name one thing your body did for you today without being asked.",
+      "ar": "اذكر شيئًا فعله لك جسدك اليوم دون أن تطلبه."
+     },
+     "explain": {
+      "en": "The Prophet ﷺ told a young companion who was overdoing even good deeds that his body had a right over him. If too much worship can wrong the body, what about poison? Nicotine is highly addictive, and a brain that is still growing gets hooked faster. A sweet flavor does not make it safe; it makes it sell. Ask what the vape is doing for you: calming nerves, joining a group, killing boredom? Then find a halal answer to that same need, because the need is real even when the answer is bad.",
+      "ar": "قال النبي ﷺ لشاب من أصحابه أكثر من العبادة حتى أرهق نفسه إن لجسده عليه حقًا. فإذا كانت المبالغة في العبادة قد تظلم الجسد فكيف بالسم؟ والنيكوتين شديد الإدمان، والدماغ الذي ما زال ينمو يتعلق به أسرع. والطعم الحلو لا يجعله آمنًا بل يجعله رائجًا. فاسأل نفسك: ماذا تقدم لي هذه العادة؟ تهدئة؟ انتماء إلى مجموعة؟ قتلًا للملل؟ ثم ابحث عن جواب حلال للحاجة نفسها، فالحاجة حقيقية وإن كان الجواب سيئًا."
+     }
+    },
+    {
+     "message": {
+      "en": "Asking for help is strength.",
+      "ar": "طلب المساعدة قوة."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "لَا تَلْعَنُوهُ",
+        "meaning": {
+         "en": "Do not curse him.",
+         "ar": "لا نلعن المذنب بل نعينه على التوبة."
+        },
+        "source": {
+         "en": "Al-Bukhari 6780",
+         "ar": "البخاري ٦٧٨٠"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Why do we help someone with a broken leg but whisper about someone with an addiction?",
+      "ar": "لماذا نساعد من كُسرت ساقه ونتهامس على من وقع في الإدمان؟"
+     },
+     "explain": {
+      "en": "A man was brought to the Prophet ﷺ more than once for drinking. When someone cursed him, the Prophet ﷺ stopped it and said the man loved Allah and His Messenger. The sin was still a sin, and he still had to face its result; but he was not thrown away. Addiction changes the brain, so quitting usually needs people and a plan. Step one is telling the truth to one safe person. Step two is a doctor or a helpline. Prayer walks with you through all of it.",
+      "ar": "جيء إلى النبي ﷺ أكثر من مرة برجل شرب الخمر، فلما لعنه بعضهم نهاه النبي ﷺ وأخبر أن الرجل يحب الله ورسوله. بقي الذنب ذنبًا، وتحمّل الرجل عاقبته، لكنه لم يُنبذ. والإدمان يغيّر الدماغ، فالإقلاع يحتاج غالبًا إلى أناس وخطة. الخطوة الأولى أن تقول الحقيقة لشخص مأمون، والثانية طبيب أو خط مساعدة. والصلاة ترافقك في ذلك كله."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "Which of these is most present around people your age here? How does it arrive?",
+      "ar": "أي هذه العادات أكثر انتشارًا بين من هم في سنكم هنا؟ وكيف تصل إليهم؟"
+     },
+     "hint": {
+      "en": "Keep it general; no names. You are learning what they really meet.",
+      "ar": "اجعلوا الحديث عامًا دون أسماء، فأنتم تتعرفون إلى ما يواجهونه فعلًا."
+     }
+    },
+    {
+     "question": {
+      "en": "\"It's my body and I'm not hurting anyone.\" How would you answer?",
+      "ar": "«هذا جسدي ولا أؤذي أحدًا». كيف ترد؟"
+     },
+     "hint": {
+      "en": "The body is a trust from Allah, and families always feel the harm. Answer the idea without attacking the speaker.",
+      "ar": "الجسد أمانة من الله، والأسرة تشعر بالضرر دائمًا. ردّوا على الفكرة دون مهاجمة صاحبها."
+     }
+    },
+    {
+     "question": {
+      "en": "Is it all right to stay at a party when alcohol appears?",
+      "ar": "هل يصح البقاء في حفل إذا قُدمت فيه الخمر؟"
+     },
+     "hint": {
+      "en": "We do not sit where it is being served. Plan the exit in advance: a ride home, a message code to a parent.",
+      "ar": "لا نجلس في مجلس تُدار فيه الخمر. خططوا للخروج مسبقًا: من يعيدك إلى البيت، ورمز ترسله إلى والديك."
+     }
+    },
+    {
+     "question": {
+      "en": "What does a person need on the first day after quitting?",
+      "ar": "ماذا يحتاج الإنسان في أول يوم بعد الإقلاع؟"
+     },
+     "hint": {
+      "en": "Company, something to do with the hands, sleep, a changed route home, and patience if they slip.",
+      "ar": "صحبة، وشيء يشغل يديه، ونوم، وتغيير طريق العودة، وصبر إن زلّ."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "This is a math experiment, not a game: nobody stakes, wins or loses anything.",
+      "ar": "هذه تجربة حسابية لا لعبة: لا يراهن فيها أحد ولا يربح ولا يخسر."
+     },
+     {
+      "en": "Imagine a company that takes one coin for each draw and pays back four coins only when the number six appears.",
+      "ar": "تخيلوا شركة تأخذ قطعة نقود عن كل سحب، وتعيد أربع قطع إذا ظهر الرقم ستة فقط."
+     },
+     {
+      "en": "Draw a slip, write the number, put it back. Do it thirty times and count the sixes.",
+      "ar": "اسحبوا قصاصة واكتبوا رقمها وأعيدوها. كرروا ذلك ثلاثين مرة وعدّوا مرات ظهور الستة."
+     },
+     {
+      "en": "Work it out: thirty draws cost thirty coins, and about five sixes bring back twenty. Where do the other ten go? Add up the results of all the groups.",
+      "ar": "احسبوا: ثلاثون سحبًا تكلف ثلاثين قطعة، ونحو خمس مرات من الستة تعيد عشرين. فأين ذهبت العشر الباقية؟ ثم اجمعوا نتائج المجموعات كلها."
+     },
+     {
+      "en": "Design a poster that tells the truth the ads hide.",
+      "ar": "صمموا ملصقًا يقول الحقيقة التي تخفيها الإعلانات."
+     }
+    ],
+    "title": {
+     "en": "The house always wins",
+     "ar": "الرابح هو صاحب اللعبة"
+    },
+    "close": {
+     "en": "If a six appears early, why would a real player want to go on? What happens as the draws increase?",
+     "ar": "إذا ظهرت الستة مبكرًا فلماذا يرغب اللاعب الحقيقي في الاستمرار؟ وماذا يحدث كلما زاد السحب؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "In the school restroom someone holds out a vape: \"Just try. It's only mango.\"",
+      "ar": "في دورات المياه بالمدرسة مدّ أحدهم إليك سيجارة إلكترونية وقال: «جرّب، طعمها مانجو فقط»."
+     },
+     "response": {
+      "en": "\"No, I'm good,\" and walk. You do not need a reason. Tell someone you trust if it keeps happening.",
+      "ar": "قل: «لا، شكرًا» وامضِ. ولا يلزمك ذكر سبب. وإن تكرر ذلك فأخبر من تثق به."
+     }
+    },
+    {
+     "text": {
+      "en": "Your cousin posts his betting wins and invites you with a free five-dollar bonus.",
+      "ar": "ينشر قريبك أرباحه من المراهنات، ويدعوك بهدية خمسة دولارات مجانية."
+     },
+     "response": {
+      "en": "The bonus is the bait, and he posts wins, not losses. Decline, and ask him privately how much he has lost.",
+      "ar": "الهدية طُعم، وهو ينشر الربح لا الخسارة. اعتذر، واسأله على انفراد: كم خسرت؟"
+     }
+    },
+    {
+     "text": {
+      "en": "A friend has taken something at a party and will not wake up properly.",
+      "ar": "تناول صديقك شيئًا في حفل ولا يستيقظ كما ينبغي."
+     },
+     "response": {
+      "en": "Call the emergency number at once, turn them on their side, stay with them and tell the truth about what was taken. A life comes before any fear of trouble.",
+      "ar": "اتصل برقم الطوارئ فورًا، وأدره على جنبه، وابقَ معه، وقل الحقيقة عما تناوله. فالحياة مقدمة على الخوف من اللوم."
+     }
+    },
+    {
+     "text": {
+      "en": "You have been vaping for months. Your mother found it and is crying.",
+      "ar": "تدخن السجائر الإلكترونية منذ أشهر، وقد وجدتها أمك وهي تبكي."
+     },
+     "response": {
+      "en": "Tell the whole truth once. \"I'm sorry, I'm hooked, I need help.\" Agree on one step together, such as a doctor's visit this week.",
+      "ar": "قل الحقيقة كاملة مرة واحدة: «أعتذر، أنا مدمن عليها وأحتاج إلى مساعدة». واتفقا على خطوة، كزيارة الطبيب هذا الأسبوع."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Prepare my own \"no\" sentence and say it aloud three times.",
+     "ar": "أحضّر جملة الرفض الخاصة بي وأقولها بصوت مسموع ثلاث مرات."
+    },
+    {
+     "en": "Agree on a \"come and get me\" code with a parent.",
+     "ar": "أتفق مع أحد والديّ على رمز يعني «تعالوا خذوني»."
+    },
+    {
+     "en": "Tell one safe person the truth about a habit.",
+     "ar": "أخبر شخصًا مأمونًا بالحقيقة عن عادة لديّ."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "mind",
+     "n": 4,
+     "title": {
+      "en": "Alcohol, drugs and vaping",
+      "ar": "الخمر والمخدرات والتدخين الإلكتروني"
+     }
+    },
+    {
+     "unit": "friends",
+     "n": 4,
+     "title": {
+      "en": "Gambling and online betting",
+      "ar": "القمار والمراهنات"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "5:90",
+     "meaning": {
+      "en": "Believers, intoxicants, gambling, idols and divining arrows are evils of Satan's work, so keep away from them that you may succeed.",
+      "ar": "الخمر والميسر والأنصاب والأزلام من عمل الشيطان، والفلاح في اجتنابها."
+     }
+    }
+   },
+   "care": {
+    "en": "Someone here may live with a parent who drinks or gambles. Speak of the act, never of \"those people\". Give the helpline details to the whole room so that no one has to ask.",
+    "ar": "قد يعيش أحد الحاضرين مع والد يشرب أو يقامر. تحدثوا عن الفعل لا عن «أولئك الناس». ووزعوا أرقام المساعدة على الجميع حتى لا يضطر أحد إلى السؤال."
+   },
+   "challenge": {
+    "en": "For one week, replace one bad habit with a halal one at the same time of day. Notice what triggers it.",
+    "ar": "استبدل طوال أسبوع عادة سيئة بعادة مباحة في الوقت نفسه من اليوم، ولاحظ ما الذي يثيرها."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+     "meaning": {
+      "en": "O Allah, make what You have allowed enough for me instead of what You have forbidden, and by Your bounty free me from needing anyone but You.",
+      "ar": "نسأل الله أن يغنينا بالحلال عن الحرام."
+     },
+     "source": {
+      "en": "At-Tirmidhi 3563",
+      "ar": "الترمذي ٣٥٦٣"
+     }
+    }
+   }
+  },
+  {
+   "id": "modesty",
+   "icon": "heart",
+   "tint": "purple",
+   "title": {
+    "en": "Modesty and Relationships",
+    "ar": "الحياء والعلاقات"
+   },
+   "subtitle": {
+    "en": "Feelings, boundaries and respect",
+    "ar": "المشاعر والحدود والاحترام"
+   },
+   "goals": [
+    {
+     "en": "Explain that desire is natural and that Islam gives it a clean path.",
+     "ar": "أن أوضح أن الشهوة فطرة وأن الإسلام جعل لها طريقًا طاهرًا."
+    },
+    {
+     "en": "Describe respectful dealings between boys and girls.",
+     "ar": "أن أصف التعامل المحترم بين الفتيان والفتيات."
+    },
+    {
+     "en": "Hold to Islamic teaching and still treat every person with mercy.",
+     "ar": "أن أتمسك بتعاليم الإسلام مع الرحمة بكل إنسان."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Two leaders if possible: one man and one woman",
+     "ar": "قائدان إن أمكن: رجل وامرأة"
+    },
+    {
+     "en": "A box for unsigned questions",
+     "ar": "صندوق للأسئلة دون أسماء"
+    },
+    {
+     "en": "Paper and pens",
+     "ar": "أوراق وأقلام"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "In pairs, tell each other about a time someone treated you with real respect. No names needed.",
+      "ar": "في مجموعات من اثنين، ليحكِ كل منكما موقفًا عومل فيه باحترام حقيقي دون ذكر أسماء."
+     },
+     {
+      "en": "Each pair gives one word for how it felt. Write the words on the board.",
+      "ar": "يذكر كل اثنين كلمة واحدة تصف شعورهما، وتُكتب الكلمات على اللوح."
+     },
+     {
+      "en": "Keep the list. At the end of the session ask: which of these does a secret relationship usually lack?",
+      "ar": "احتفظوا بالقائمة، واسألوا في نهاية اللقاء: أي هذه الأمور تفتقده العلاقات السرية غالبًا؟"
+     }
+    ],
+    "title": {
+     "en": "What respect looks like",
+     "ar": "كيف يبدو الاحترام؟"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "What were the small steps, and which one changed the direction?",
+      "ar": "ما الخطوات الصغيرة التي حدثت؟ وأيها غيّر الاتجاه؟"
+     },
+     {
+      "en": "What could Adam answer that would show real respect?",
+      "ar": "بماذا يمكن أن يجيب آدم ليظهر احترامًا حقيقيًا؟"
+     }
+    ],
+    "text": {
+     "en": "Maryam and Adam worked on the same science project. First they wrote about volcanoes. Then about teachers. Then about how nobody at home understood what it was like to be Sudanese here. By the third week the messages came after midnight and began with \"Don't show this to anyone\". Maryam liked him. Their mothers drank coffee together after Friday prayer, and she noticed that she had started turning her phone face down when her own mother came in. One night she typed, \"If this were good for us, would we be hiding it?\" She looked at the sentence for a long time. Then she pressed send.",
+     "ar": "عملت مريم وآدم في مشروع علوم واحد. كتبا أولًا عن البراكين، ثم عن المعلمين، ثم عن أن أحدًا في البيت لا يفهم كيف يعيش السوداني هنا. وفي الأسبوع الثالث صارت الرسائل تأتي بعد منتصف الليل وتبدأ بعبارة «لا تُري هذا لأحد». كانت مريم تميل إليه، وكانت أمّاهما تشربان الجَبَنة معًا بعد صلاة الجمعة، ولاحظت أنها صارت تقلب هاتفها كلما دخلت أمها. وفي إحدى الليالي كتبت: «لو كان هذا خيرًا لنا، فهل كنا سنخفيه؟» نظرت إلى الجملة طويلًا، ثم أرسلتها."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Desire is natural; its direction is my choice.",
+      "ar": "الشهوة فطرة، وتوجيهها اختياري."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "24:33",
+        "meaning": {
+         "en": "Those who cannot yet marry should stay chaste until Allah gives them enough of His bounty.",
+         "ar": "العفة طريق من لم يتيسر له الزواج."
+        },
+        "words": [
+         0,
+         10
+        ],
+        "arabic": "وَلْيَسْتَعْفِفِ ٱلَّذِينَ لَا يَجِدُونَ نِكَاحًا حَتَّىٰ يُغْنِيَهُمُ ٱللَّهُ مِن فَضْلِهِۦ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "Why do you think Islam did not simply say, \"Never feel anything\"?",
+      "ar": "لماذا في رأيك لم يقل الإسلام: «لا تشعر بشيء أبدًا»؟"
+     },
+     "explain": {
+      "en": "Attraction is something Allah placed in people, and it leads many to marriage, children and mercy. Feeling it is not a sin. The question is what we feed. Islam keeps physical intimacy inside marriage, and it also closes the roads that lead away from it: being alone together, secret chats, pictures. Until marriage is possible, the Quran asks for chastity and promises Allah's bounty. Fasting, sports, good friends, sleep and a purpose bigger than yourself all help. Slipping does not make you worthless; tawbah is there.",
+      "ar": "الميل فطرة وضعها الله في الناس، ومنه يأتي الزواج والأبناء والرحمة. والشعور به ليس ذنبًا، وإنما السؤال: ماذا نغذي؟ وقد جعل الإسلام العلاقة الجسدية داخل الزواج، وأغلق الطرق المؤدية إلى غيره: الخلوة والمحادثات السرية والصور. وإلى أن يتيسر الزواج يدعونا القرآن إلى العفة ويعدنا بفضل الله. ويعين على ذلك الصوم والرياضة والصحبة الصالحة والنوم وغاية أكبر من النفس. ومن زلّ فلم يفقد قيمته، وباب التوبة مفتوح."
+     }
+    },
+    {
+     "message": {
+      "en": "Modesty is strength, for boys and for girls.",
+      "ar": "الحياء قوة، للفتيان والفتيات."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "الْحَيَاءُ لَا يَأْتِي إِلَّا بِخَيْرٍ",
+        "meaning": {
+         "en": "Modesty brings nothing but good.",
+         "ar": "الحياء كله خير."
+        },
+        "source": {
+         "en": "Al-Bukhari 6117; Muslim 37",
+         "ar": "البخاري ٦١١٧؛ مسلم ٣٧"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Who are the most modest and most confident people you know? What do they do?",
+      "ar": "من أكثر الناس حياءً وثقة ممن تعرف؟ وماذا يفعل؟"
+     },
+     "explain": {
+      "en": "Modesty is not shyness that stops you from asking a question in class. It is a sense of honor before Allah. It shows in clothing, and just as much in jokes, posts, eyes and voice. Boys are asked for it as much as girls. Hijab is an act of worship for Allah; it is not a measure we use to rank our sisters, and it never gives anyone permission to police or insult another. Some of us are still learning. We encourage, we make dua, and we begin with ourselves.",
+      "ar": "الحياء ليس خجلًا يمنعك من السؤال في الصف، بل هو شعور بالكرامة أمام الله. ويظهر في اللباس، كما يظهر في المزاح والمنشورات والنظر والصوت. وهو مطلوب من الفتيان كما هو مطلوب من الفتيات. والحجاب عبادة لله، وليس مقياسًا نرتب به أخواتنا، ولا يبيح لأحد أن يراقب غيره أو يهينه. وبعضنا ما زال يتعلم، فنشجع وندعو ونبدأ بأنفسنا."
+     }
+    },
+    {
+     "message": {
+      "en": "Boundaries protect both of us.",
+      "ar": "الحدود تحمينا جميعًا."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "28:25",
+        "meaning": {
+         "en": "One of the two women came to him, walking with modesty.",
+         "ar": "الحياء أدب في الحديث والمشي والتعامل."
+        },
+        "words": [
+         0,
+         5
+        ],
+        "arabic": "فَجَآءَتْهُ إِحْدَىٰهُمَا تَمْشِى عَلَى ٱسْتِحْيَآءٍۢ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "What is the difference between working together and growing secretly close?",
+      "ar": "ما الفرق بين العمل معًا والتقارب في السر؟"
+     },
+     "explain": {
+      "en": "At the well of Madyan, Musa helped two women whose turn never came. He asked a short question, did the work and stepped back. Later one of them came to him walking with modesty and gave a clear message. No rudeness, no games. So speak when there is a need, in places where others are present, with a purpose and a polite tone. Move project chat to a group. A good test: would I be at ease if my parents, and theirs, read this? If marriage is truly the intention, families enter by the front door, as in our Sudanese custom of golat kheir, when the elders visit and ask openly.",
+      "ar": "عند ماء مدين أعان موسى عليه السلام امرأتين تأخر دورهما. سأل سؤالًا قصيرًا، وقام بالعمل، ثم انصرف. ثم جاءته إحداهما تمشي على استحياء وبلّغته رسالة واضحة، بلا جفاء ولا عبث. فتحدثوا عند الحاجة، وحيث يوجد غيركم، ولهدف واضح وبأدب. واجعلوا حديث المشروع في مجموعة. والاختبار الجيد: هل سأكون مرتاحًا لو قرأ والداي ووالدا الطرف الآخر هذا الكلام؟ وإن كان الزواج هو المقصود حقًا فالأسرة تدخل من الباب، كما في عادتنا السودانية «قولة خير»، حين يزور الكبار ويطلبون علنًا."
+     }
+    },
+    {
+     "message": {
+      "en": "Clear teaching and a merciful heart go together.",
+      "ar": "وضوح التعاليم لا ينافي رحمة القلب."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ",
+        "meaning": {
+         "en": "Whoever does not show mercy will not be shown mercy.",
+         "ar": "الرحمة بالناس سبب لرحمة الله."
+        },
+        "source": {
+         "en": "Al-Bukhari 5997; Muslim 2318",
+         "ar": "البخاري ٥٩٩٧؛ مسلم ٢٣١٨"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Can you disagree with what someone does and still be kind to them? What does that sound like?",
+      "ar": "هل يمكنك أن تخالف ما يفعله شخص وتبقى رحيمًا به؟ كيف يبدو ذلك؟"
+     },
+     "explain": {
+      "en": "Around you there are many views about gender and sexuality. Islam teaches that marriage is between a man and a woman and that intimacy belongs only there. We say this honestly, without hatred. Islam also separates a feeling a person did not choose from an action they do choose. Someone who struggles quietly deserves privacy and support, not jokes. Mocking, threatening or hurting anyone is forbidden. If this is your own struggle, you are not outside Allah's mercy: speak to a trustworthy, knowledgeable adult.",
+      "ar": "من حولك آراء كثيرة في الجنس والهوية. والإسلام يعلمنا أن الزواج بين رجل وامرأة، وأن العلاقة الجسدية لا تكون إلا فيه. نقول ذلك بصدق ودون كراهية. ويفرق الإسلام أيضًا بين شعور لم يختره الإنسان وفعل يختاره. ومن يجاهد نفسه في صمت يستحق الستر والعون لا السخرية. والاستهزاء بالناس أو تهديدهم أو إيذاؤهم حرام. وإن كان هذا جهادك أنت فلست خارج رحمة الله: تحدث إلى بالغ أمين عنده علم."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "\"Everyone has a girlfriend or boyfriend.\" Is that true? How does the sentence work on us?",
+      "ar": "«الجميع في علاقات». هل هذا صحيح؟ وكيف تؤثر فينا هذه الجملة؟"
+     },
+     "hint": {
+      "en": "It makes a choice feel like a defect. Many people are not dating and simply do not say so.",
+      "ar": "تجعل الاختيار يبدو نقصًا. وكثير من الناس ليسوا في علاقات لكنهم لا يصرحون بذلك."
+     }
+    },
+    {
+     "question": {
+      "en": "What do movies leave out when they show love?",
+      "ar": "ما الذي تغفله الأفلام حين تصور الحب؟"
+     },
+     "hint": {
+      "en": "Commitment, families, bills, forgiveness, the morning after an argument.",
+      "ar": "الالتزام والأسرة والمصاريف والعفو وما بعد الخلاف."
+     }
+    },
+    {
+     "question": {
+      "en": "What should boys do so that girls feel safe here, and what should girls do so that boys feel respected?",
+      "ar": "ماذا على الفتيان أن يفعلوا لتشعر الفتيات بالأمان هنا؟ وماذا على الفتيات ليشعر الفتيان بالاحترام؟"
+     },
+     "hint": {
+      "en": "If the group is mixed, discuss this question in separate groups and share only the summary.",
+      "ar": "إن كانت المجموعة مختلطة فناقشوا السؤال في مجموعات منفصلة، واعرضوا الخلاصة فقط."
+     }
+    },
+    {
+     "question": {
+      "en": "How can an unmarried young person prepare to be a good husband or wife one day?",
+      "ar": "كيف يستعد الشاب أو الفتاة ليكون زوجًا صالحًا في المستقبل؟"
+     },
+     "hint": {
+      "en": "Learn to control anger, serve at home, keep promises and manage money. Start now.",
+      "ar": "بضبط الغضب وخدمة أهل البيت والوفاء بالوعد وإدارة المال، والبداية من الآن."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Draw a staircase of seven steps. At the bottom write \"a normal conversation\". At the top write \"something we regret\".",
+      "ar": "ارسموا سلّمًا من سبع درجات. اكتبوا في أسفله «حديث عادي»، وفي أعلاه «أمر نندم عليه»."
+     },
+     {
+      "en": "Fill the steps between, using the story of Maryam and Adam and your own common sense. Keep the words clean.",
+      "ar": "املؤوا الدرجات بينهما من قصة مريم وآدم ومن خبرتكم، بكلمات مهذبة."
+     },
+     {
+      "en": "On every step draw an exit door, and write what a person could say or do to leave there.",
+      "ar": "ارسموا على كل درجة باب خروج، واكتبوا ما يمكن أن يقوله الشخص أو يفعله ليخرج منه."
+     },
+     {
+      "en": "Mark the step where leaving is easiest. Compare with other groups.",
+      "ar": "حددوا الدرجة التي يسهل الخروج عندها، وقارنوا مع المجموعات الأخرى."
+     },
+     {
+      "en": "Answer two questions from the unsigned box, if the leaders have checked them.",
+      "ar": "أجيبوا عن سؤالين من الصندوق بعد أن يراجعهما القائدان."
+     }
+    ],
+    "title": {
+     "en": "The staircase",
+     "ar": "السلّم"
+    },
+    "close": {
+     "en": "Why is the lowest door the easiest? What does this teach us about the Quran's words \"do not go near\"?",
+     "ar": "لماذا كان الباب الأدنى أسهل؟ وماذا يعلمنا ذلك عن قول القرآن ﴿وَلَا تَقْرَبُوا﴾؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Someone you like sends: \"Are you awake?\" at 12:30 at night.",
+      "ar": "أرسل إليك شخص تميل إليه في الثانية عشرة والنصف ليلًا: «هل أنت مستيقظ؟»"
+     },
+     "response": {
+      "en": "You do not have to answer at night. In the morning: \"I keep my chats in the daytime, and the project in the group.\" Kind and clear.",
+      "ar": "لست ملزمًا بالرد ليلًا. وفي الصباح: «محادثاتي في النهار، والمشروع في المجموعة». بلطف ووضوح."
+     }
+    },
+    {
+     "text": {
+      "en": "Your friends rate girls or boys by their looks and ask for your number.",
+      "ar": "يعطي أصدقاؤك درجات لزملائهم على أشكالهم، ويطلبون رأيك."
+     },
+     "response": {
+      "en": "\"I don't do that. They're somebody's family.\" Then change the subject.",
+      "ar": "«لا أفعل ذلك، فلكل منهم أهل يكرمونه». ثم غيّر الموضوع."
+     }
+    },
+    {
+     "text": {
+      "en": "A sister in the group has stopped wearing hijab. People are talking.",
+      "ar": "تركت إحدى الأخوات في المجموعة الحجاب، وبدأ الناس يتكلمون."
+     },
+     "response": {
+      "en": "Stop the talk: that is backbiting. Greet her as before, keep her close, make dua. If you are truly close, listen first.",
+      "ar": "أوقفوا الكلام فهو غيبة. سلّمن عليها كما كنتن، وقرّبنها، وادعون لها. ومن كانت قريبة منها فلتستمع أولًا."
+     }
+    },
+    {
+     "text": {
+      "en": "Someone touches you or pressures you in a way that is wrong, and says, \"It's our secret.\"",
+      "ar": "لمسك شخص أو ضغط عليك بصورة خاطئة وقال: «هذا سر بيننا»."
+     },
+     "response": {
+      "en": "It is not your fault and it is not a secret you must keep. Get away, tell a trusted adult today, and if the first does not act, tell another.",
+      "ar": "ليس الذنب ذنبك، وليس سرًا يلزمك حفظه. ابتعد، وأخبر بالغًا تثق به اليوم، فإن لم يتحرك فأخبر غيره."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Move one private chat into the open or end it politely.",
+     "ar": "أجعل محادثة خاصة أمام الجميع أو أنهيها بأدب."
+    },
+    {
+     "en": "Clean up what I follow online.",
+     "ar": "أراجع الحسابات التي أتابعها وأنظفها."
+    },
+    {
+     "en": "Speak about others only as I would in front of them.",
+     "ar": "لا أتحدث عن الناس إلا بما أقوله أمامهم."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "mind",
+     "n": 1,
+     "title": {
+      "en": "Desire, dating and self-control",
+      "ar": "الشهوة والعلاقات وضبط النفس"
+     }
+    },
+    {
+     "unit": "mind",
+     "n": 2,
+     "title": {
+      "en": "Gender, sexuality and today's values",
+      "ar": "الجنس والهوية والقيم المعاصرة"
+     }
+    },
+    {
+     "unit": "mind",
+     "n": 5,
+     "title": {
+      "en": "Modesty with confidence",
+      "ar": "الحياء مع الثقة"
+     }
+    },
+    {
+     "unit": "mind",
+     "n": 6,
+     "title": {
+      "en": "Healthy boundaries",
+      "ar": "حدود التعامل بين الجنسين"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "30:21",
+     "meaning": {
+      "en": "Among His signs is that He created spouses for you, that you may find rest in them, and He placed love and mercy between you.",
+      "ar": "الزواج سكن ومودة ورحمة."
+     },
+     "words": [
+      0,
+      14
+     ],
+     "arabic": "وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً"
+    }
+   },
+   "care": {
+    "en": "Consider separate circles for boys and girls. Tell parents the topic beforehand. If someone tells you of abuse, listen, thank them, do not promise secrecy, and report it as your law and your organization require.",
+    "ar": "يحسن أن تكون هناك حلقة للفتيان وأخرى للفتيات. وأخبروا أولياء الأمور بالموضوع مسبقًا. وإن أخبركم أحد باعتداء فاستمعوا واشكروه، ولا تعدوه بالكتمان، وبلّغوا وفق القانون ونظام مؤسستكم."
+   },
+   "challenge": {
+    "en": "Ask a married couple you respect: \"What do you wish you had known at our age?\"",
+    "ar": "اسأل زوجين تحترمهما: «ما الذي تمنيتما لو عرفتماه في مثل سني؟»"
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+     "meaning": {
+      "en": "O Allah, I ask You for guidance, piety, chastity and contentment.",
+      "ar": "نسأل الله الهدى والتقى والعفاف والغنى."
+     },
+     "source": {
+      "en": "Sahih Muslim 2721",
+      "ar": "صحيح مسلم ٢٧٢١"
+     }
+    }
+   }
+  },
+  {
+   "id": "mind",
+   "icon": "sunrise",
+   "tint": "blue",
+   "title": {
+    "en": "A Heavy Heart",
+    "ar": "حين يثقل القلب"
+   },
+   "subtitle": {
+    "en": "Anxiety, sadness and school pressure",
+    "ar": "القلق والحزن وضغط الدراسة"
+   },
+   "goals": [
+    {
+     "en": "Speak about sadness and worry without shame.",
+     "ar": "أن أتحدث عن الحزن والقلق دون خجل."
+    },
+    {
+     "en": "Join dua with practical steps and professional help.",
+     "ar": "أن أجمع بين الدعاء والخطوات العملية ومساعدة المختصين."
+    },
+    {
+     "en": "Know how to listen to a friend, and when to call an adult.",
+     "ar": "أن أعرف كيف أستمع إلى صديق، ومتى أستعين بشخص بالغ."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Local crisis and counseling numbers on every table",
+     "ar": "أرقام الطوارئ والإرشاد المحلية على كل طاولة"
+    },
+    {
+     "en": "Small cards and pens",
+     "ar": "بطاقات صغيرة وأقلام"
+    },
+    {
+     "en": "A quiet corner with water and tissues",
+     "ar": "ركن هادئ فيه ماء ومناديل"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Go around the circle. Each person describes their week as weather: \"cloudy with a little sun\".",
+      "ar": "يصف كل واحد أسبوعه بحالة الطقس: «غائم مع قليل من الشمس»."
+     },
+     {
+      "en": "Nobody asks why and nobody gives advice. Everyone simply says, \"Thank you.\"",
+      "ar": "لا يسأل أحد عن السبب ولا ينصح، بل يقول الجميع: «شكرًا لك»."
+     },
+     {
+      "en": "The leader goes first, and is honest: it does not have to be sunny.",
+      "ar": "يبدأ القائد بنفسه ويكون صادقًا، فليس شرطًا أن يكون الجو مشمسًا."
+     }
+    ],
+    "title": {
+     "en": "Weather report",
+     "ar": "نشرة الطقس"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "Which signs did Omar miss, and which one did he catch?",
+      "ar": "ما العلامات التي فاتت عمر؟ وما العلامة التي انتبه إليها؟"
+     },
+     {
+      "en": "Why was his question better than \"Cheer up\"?",
+      "ar": "لماذا كان سؤاله خيرًا من قول «ابتهج»؟"
+     }
+    ],
+    "text": {
+     "en": "Yahya was the funny one. When his grades fell he made a joke. When the news from Khartoum was bad and nobody could reach his uncle, he made a better one. When he stopped coming to soccer he made the best one of all. His friend Omar laughed every time. One Tuesday Yahya wrote, \"I'm just tired of everything,\" with a smiling face at the end. Omar began typing a joke. Then he deleted it and wrote, \"Tired like sleepy, or tired like heavy?\" For four minutes nothing came. Then: \"Heavy.\" Omar did not know what to say, so he wrote, \"I'm coming over. You don't have to talk.\"",
+     "ar": "كان يحيى أظرف أصدقائه. لما انخفضت درجاته ألقى نكتة، ولما ساءت أخبار الخرطوم ولم يستطع أحد الاتصال بعمه ألقى نكتة أجمل، ولما ترك كرة القدم ألقى أجملها، وكان عمر يضحك كل مرة. وفي يوم ثلاثاء كتب يحيى: «تعبت من كل شيء»، ووضع في آخرها وجهًا مبتسمًا. بدأ عمر يكتب نكتة، ثم مسحها وكتب: «تعب نعاس أم تعب ثقيل؟» مرت أربع دقائق دون رد، ثم جاء الجواب: «ثقيل». لم يعرف عمر ماذا يقول، فكتب: «أنا قادم إليك، ولا يلزمك أن تتكلم»."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Sadness does not mean weak faith.",
+      "ar": "الحزن لا يعني ضعف الإيمان."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "إِنَّ الْعَيْنَ تَدْمَعُ وَالْقَلْبَ يَحْزَنُ وَلَا نَقُولُ إِلَّا مَا يَرْضَى رَبُّنَا",
+        "meaning": {
+         "en": "The eye sheds tears, the heart grieves, and we say only what pleases our Lord.",
+         "ar": "البكاء والحزن لا ينافيان الصبر."
+        },
+        "source": {
+         "en": "Al-Bukhari 1303",
+         "ar": "البخاري ١٣٠٣"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Who told you, directly or not, that good Muslims are never sad?",
+      "ar": "من الذي أخبرك، صراحة أو تلميحًا، أن المؤمن لا يحزن؟"
+     },
+     "explain": {
+      "en": "Prophet Yaqub wept for his son until he lost his sight, and the Quran does not blame him. Our Prophet ﷺ lost his mother when he was a child, buried most of his own children, and wept in front of people. When baby Ibrahim died he put it into words: the eye weeps, the heart grieves, and the tongue says only what pleases Allah. That gives us three permissions: to cry, to feel, and to speak. Patience is not pretending. It is staying with Allah while it hurts.",
+      "ar": "بكى نبي الله يعقوب على ابنه حتى ذهب بصره، ولم يلمه القرآن. ونبينا ﷺ فقد أمه صغيرًا، ودفن أكثر أولاده، وبكى أمام الناس. ولما مات ابنه إبراهيم قال إن العين تدمع والقلب يحزن ولا نقول إلا ما يرضي ربنا. ففي ذلك ثلاثة أمور مباحة لنا: أن نبكي، وأن نشعر، وأن نتكلم. والصبر ليس تظاهرًا، بل أن تبقى مع الله وأنت تتألم."
+     }
+    },
+    {
+     "message": {
+      "en": "I pray, and I also get help.",
+      "ar": "أدعو الله وأطلب العلاج."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "مَا أَنْزَلَ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً",
+        "meaning": {
+         "en": "Allah has not sent down an illness without sending down a cure for it.",
+         "ar": "لكل داء شفاء، فنطلب العلاج."
+        },
+        "source": {
+         "en": "Al-Bukhari 5678",
+         "ar": "البخاري ٥٦٧٨"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "If your friend had a broken arm, would you say \"just make more dua\"?",
+      "ar": "لو كُسرت ذراع صديقك، فهل ستقول له: «أكثر من الدعاء فقط»؟"
+     },
+     "explain": {
+      "en": "Everyone has bad days. But when sadness or fear lasts for weeks, takes away sleep, food or school, or whispers that life is not worth it, that is a sign to get help, as you would for a broken arm. The Prophet ﷺ taught that Allah sent down no illness without a cure. Counselors, doctors and sometimes medicine are part of the means Allah gives. They do not replace prayer, dhikr and Quran, and these do not replace them. Take both hands.",
+      "ar": "لكل إنسان أيام صعبة. لكن إذا استمر الحزن أو الخوف أسابيع، أو أذهب النوم أو الطعام أو الدراسة، أو همس لك بأن الحياة لا تستحق، فهذه علامة على الحاجة إلى المساعدة كما تطلبها لذراع مكسورة. وقد علّمنا النبي ﷺ أن الله لم ينزل داء إلا أنزل له شفاء. والمرشدون والأطباء، والدواء أحيانًا، من الأسباب التي يسّرها الله. وهي لا تغني عن الصلاة والذكر والقرآن، ولا يُغني ذلك عنها، فخذ بهما معًا."
+     }
+    },
+    {
+     "message": {
+      "en": "My grades measure an exam, not me.",
+      "ar": "درجاتي تقيس امتحانًا ولا تقيسني."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلَا تَعْجِزْ",
+        "meaning": {
+         "en": "Be keen on what benefits you, seek Allah's help, and do not give up.",
+         "ar": "اجتهاد واستعانة بالله وثبات."
+        },
+        "source": {
+         "en": "Sahih Muslim 2664",
+         "ar": "صحيح مسلم ٢٦٦٤"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Complete the sentence: \"If I fail this, then...\" How true is the ending?",
+      "ar": "أكمل الجملة: «إذا رسبت في هذا فإن...». ما مدى صحة النهاية؟"
+     },
+     "explain": {
+      "en": "Some of us carry our parents' hopes on our backs into every exam. Hard work is part of our religion, and results are with Allah. The Prophet ﷺ gave a plan in three parts: be keen on what benefits you, ask Allah for help, and do not give up. Keen: choose the next small task, study in short blocks, sleep. Ask: two minutes of dua before you begin. Do not give up: when it goes badly, say \"Allah decreed, and He did what He willed,\" learn from it and move on.",
+      "ar": "يحمل بعضنا آمال والديه على ظهره إلى كل امتحان. والاجتهاد من ديننا، والنتائج بيد الله. وقد أعطانا النبي ﷺ خطة من ثلاثة أجزاء: احرص على ما ينفعك، واستعن بالله، ولا تعجز. فالحرص: اختر المهمة الصغيرة التالية، وادرس فترات قصيرة، ونم. والاستعانة: دقيقتان من الدعاء قبل أن تبدأ. ولا تعجز: إن ساءت النتيجة فقل: «قدر الله وما شاء فعل»، وتعلّم منها وامضِ."
+     }
+    },
+    {
+     "message": {
+      "en": "Nobody in this circle carries it alone.",
+      "ar": "لا يحمل أحد في هذه الحلقة همّه وحده."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا",
+        "meaning": {
+         "en": "Believers are to one another like a building, each part strengthening the other.",
+         "ar": "المؤمنون يسند بعضهم بعضًا."
+        },
+        "source": {
+         "en": "Al-Bukhari 481; Muslim 2585",
+         "ar": "البخاري ٤٨١؛ مسلم ٢٥٨٥"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "When you were low, what did someone do that really helped?",
+      "ar": "حين كنت حزينًا، ما الذي فعله شخص فنفعك حقًا؟"
+     },
+     "explain": {
+      "en": "The believers are like a building: each part holds up the others. A brick does not give speeches; it stays in its place. Listening is like that. Put the phone away. Ask, \"Do you want advice, or do you want me to listen?\" Repeat what you heard. Do not compare, do not say \"others have it worse\". And one rule above all: if a friend speaks of dying or of hurting themselves, ask directly, stay with them and tell an adult now, even if they made you promise. A living friend can forgive you.",
+      "ar": "المؤمنون كالبنيان يشد بعضه بعضًا. واللبنة لا تلقي خطبة، بل تثبت في مكانها، وكذلك الاستماع. ضع الهاتف جانبًا، واسأل: «هل تريد نصيحة أم تريد أن أستمع؟» وأعد ما سمعته بكلماتك. ولا تقارن ولا تقل «غيرك أسوأ حالًا». وقاعدة فوق كل شيء: إذا تحدث صديقك عن الموت أو إيذاء نفسه فاسأله صراحة، وابقَ معه، وأخبر بالغًا فورًا، وإن كنت قد وعدته بالكتمان. فالصديق الحي يستطيع أن يسامحك."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "Why is it easier to say \"I'm tired\" than \"I'm sad\"?",
+      "ar": "لماذا يسهل علينا قول «أنا متعب» أكثر من «أنا حزين»؟"
+     },
+     "hint": {
+      "en": "Listen for shame, for \"boys don't cry\", and for fear of worrying parents.",
+      "ar": "انتبهوا إلى الخجل، وإلى فكرة أن الرجال لا يبكون، والخوف من إقلاق الوالدين."
+     }
+    },
+    {
+     "question": {
+      "en": "What sentences do people say to the sad that make it worse?",
+      "ar": "ما الجمل التي تزيد الحزين حزنًا؟"
+     },
+     "hint": {
+      "en": "\"Your faith is weak\", \"Get over it\", \"Look at people in war\". Replace each with a better one.",
+      "ar": "«إيمانك ضعيف»، «تجاوز الأمر»، «انظر إلى من هم في الحرب». ضعوا بدل كل جملة جملة أفضل."
+     }
+    },
+    {
+     "question": {
+      "en": "How much pressure from parents is love, and when does it become too much?",
+      "ar": "متى يكون ضغط الوالدين محبة؟ ومتى يزيد على الحد؟"
+     },
+     "hint": {
+      "en": "Help them to see the love and to find words for the weight. Session 8 continues this.",
+      "ar": "ساعدوهم على رؤية المحبة وعلى التعبير عن الثقل. ويكمل اللقاء الثامن هذا الحديث."
+     }
+    },
+    {
+     "question": {
+      "en": "What does your body tell you before your mind admits that you are stressed?",
+      "ar": "ما الذي يخبرك به جسدك قبل أن تعترف بأنك متوتر؟"
+     },
+     "hint": {
+      "en": "Headaches, stomach, sleep, anger. An early sign is a mercy; it lets you act early.",
+      "ar": "الصداع والمعدة والنوم والغضب. والعلامة المبكرة رحمة تتيح لك التصرف مبكرًا."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "On a card each person writes a private plan: three warning signs that they know in themselves.",
+      "ar": "يكتب كل مشارك في بطاقة خطة خاصة به: ثلاث علامات يعرفها من نفسه."
+     },
+     {
+      "en": "Next, three things that calm the body: slow breathing, wudu, a walk, sleep.",
+      "ar": "ثم ثلاثة أشياء تهدئ الجسد: تنفس بطيء، ووضوء، ومشي، ونوم."
+     },
+     {
+      "en": "Then three things that steady the heart: a verse, a dhikr, a dua in sajdah.",
+      "ar": "ثم ثلاثة أشياء تثبت القلب: آية وذكر ودعاء في السجود."
+     },
+     {
+      "en": "Then three people, with phone numbers, and the local crisis number.",
+      "ar": "ثم ثلاثة أشخاص مع أرقامهم، ورقم الطوارئ المحلي."
+     },
+     {
+      "en": "Practice together: breathe in for four, hold for four, out for six. Do it five times. Keep the card; nobody else reads it.",
+      "ar": "تدربوا معًا: شهيق أربع ثوانٍ، ثم حبس أربع، ثم زفير ست، خمس مرات. ويحتفظ كل واحد ببطاقته ولا يقرؤها غيره."
+     }
+    ],
+    "title": {
+     "en": "The calm kit",
+     "ar": "حقيبة السكينة"
+    },
+    "close": {
+     "en": "Which part of the card was hardest to fill in? That is the part to work on this week.",
+     "ar": "أي جزء من البطاقة كان أصعب؟ هذا هو الجزء الذي تعمل عليه هذا الأسبوع."
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "A friend writes: \"Everyone would be better off without me.\"",
+      "ar": "كتب إليك صديق: «سيكون الجميع أفضل من دوني»."
+     },
+     "response": {
+      "en": "Take it seriously. Ask: \"Are you thinking of killing yourself?\" Stay with them or keep them on the line, and get an adult or the emergency number immediately.",
+      "ar": "خذ الأمر بجد. اسأله: «هل تفكر في إنهاء حياتك؟» وابقَ معه أو على الخط، واستعن ببالغ أو برقم الطوارئ فورًا."
+     }
+    },
+    {
+     "text": {
+      "en": "You got a D. Your father has told all the relatives that you will be a doctor.",
+      "ar": "حصلت على درجة ضعيفة، وقد أخبر والدك كل الأقارب أنك ستصبح طبيبًا."
+     },
+     "response": {
+      "en": "Tell him before the school does. Bring the result and a plan together: \"This is what happened, this is what I'll do, and I need your help with this part.\"",
+      "ar": "أخبره قبل أن تخبره المدرسة، وقدّم النتيجة مع خطة: «هذا ما حدث، وهذا ما سأفعله، وأحتاج إلى مساعدتك في هذا الجزء»."
+     }
+    },
+    {
+     "text": {
+      "en": "Your heart races and you cannot breathe properly just before a presentation.",
+      "ar": "تسارع قلبك وضاق نفسك قبل أن تقدم عرضًا أمام الصف."
+     },
+     "response": {
+      "en": "Feet on the floor, long breath out, name five things you can see, say \"Hasbiyallah\". It rises and it passes. If it keeps returning, see a counselor.",
+      "ar": "ثبّت قدميك، وأطل الزفير، وسمِّ خمسة أشياء تراها، وقل: «حسبي الله». يشتد ثم يزول. وإن تكرر فراجع مرشدًا."
+     }
+    },
+    {
+     "text": {
+      "en": "Your uncle says that therapy is for people with no faith.",
+      "ar": "قال عمك إن العلاج النفسي لمن لا إيمان لهم."
+     },
+     "response": {
+      "en": "Be respectful: \"The Prophet ﷺ told us to seek treatment, uncle. I'm doing both.\" You need not convince everyone in order to get help.",
+      "ar": "قل بأدب: «أمرنا النبي ﷺ بالتداوي يا عم، وأنا أفعل الأمرين». ولا يلزمك إقناع الجميع لتطلب المساعدة."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tell one person how I really am.",
+     "ar": "أخبر شخصًا واحدًا بحالي الحقيقي."
+    },
+    {
+     "en": "Sleep before eleven for three nights.",
+     "ar": "أنام قبل الحادية عشرة ثلاث ليالٍ."
+    },
+    {
+     "en": "Message a friend who has gone quiet.",
+     "ar": "أراسل صديقًا غاب صوته."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "mind",
+     "n": 3,
+     "title": {
+      "en": "Anxiety, sadness and mental health",
+      "ar": "القلق والحزن والصحة النفسية"
+     }
+    },
+    {
+     "unit": "future",
+     "n": 2,
+     "title": {
+      "en": "School pressure and my future",
+      "ar": "ضغط الدراسة والمستقبل"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "94:5-6",
+     "meaning": {
+      "en": "With hardship comes ease. With hardship comes ease.",
+      "ar": "وعد من الله: مع العسر يسر."
+     }
+    }
+   },
+   "care": {
+    "en": "Arrange a counselor or trained adult for this session. Many Sudanese families have lost relatives, homes or contact with loved ones in the war; let no one be pressed to tell their story. In the United States and Canada, call or text 988 at any hour; elsewhere use your local crisis line or emergency number. Follow up within a day with anyone you are worried about.",
+    "ar": "استعينوا في هذا اللقاء بمرشد أو بالغ مدرَّب. وقد فقدت أسر سودانية كثيرة أقارب أو بيوتًا أو انقطع اتصالها بأحبابها في الحرب، فلا تضغطوا على أحد ليحكي قصته. في الولايات المتحدة وكندا يمكن الاتصال بالرقم 988 أو مراسلته في أي ساعة، وفي غيرهما استخدموا خط المساندة المحلي أو رقم الطوارئ. وتابعوا خلال يوم واحد كل من تقلقون عليه."
+   },
+   "challenge": {
+    "en": "Each night write one thing that was heavy and one mercy you noticed. Read the list after seven days.",
+    "ar": "اكتب كل ليلة أمرًا أثقلك ورحمة لاحظتها، واقرأ القائمة بعد سبعة أيام."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ",
+     "meaning": {
+      "en": "O Allah, I seek refuge in You from worry and grief, from inability and laziness.",
+      "ar": "نستعيذ بالله من الهم والحزن والعجز والكسل."
+     },
+     "source": {
+      "en": "Al-Bukhari 6369",
+      "ar": "البخاري ٦٣٦٩"
+     }
+    }
+   }
+  },
+  {
+   "id": "family",
+   "icon": "home",
+   "tint": "orange",
+   "title": {
+    "en": "Me and My Parents",
+    "ar": "أنا ووالداي"
+   },
+   "subtitle": {
+    "en": "Two generations under one roof",
+    "ar": "جيلان تحت سقف واحد"
+   },
+   "goals": [
+    {
+     "en": "See one disagreement at home through my parents' eyes.",
+     "ar": "أن أرى خلافًا في البيت بعيني والديّ."
+    },
+    {
+     "en": "Prepare and hold a calm, honest conversation.",
+     "ar": "أن أستعد لحوار هادئ وصادق وأجريه."
+    },
+    {
+     "en": "Tell apart religion, culture and personal taste.",
+     "ar": "أن أميّز بين الدين والعادة والذوق الشخصي."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Some parents invited for the last hour, if they and the group agree",
+     "ar": "دعوة بعض أولياء الأمور إلى الساعة الأخيرة إن وافقوا ووافقت المجموعة"
+    },
+    {
+     "en": "Paper and pens",
+     "ar": "أوراق وأقلام"
+    },
+    {
+     "en": "Envelopes for letters",
+     "ar": "مظاريف للرسائل"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "The leader starts sentences that Sudanese parents often say: \"When I was your age in Sudan...\", \"Do you think money...\", \"What will people...\". The group finishes them.",
+      "ar": "يبدأ القائد جملًا يكررها الآباء السودانيون: «لما كنت في سنك في السودان...»، «هل تظن أن المال...»، «ماذا سيقول الناس...»، وتكملها المجموعة."
+     },
+     {
+      "en": "Laugh kindly. Then take one sentence and ask: what is the love, or the fear, hidden inside it?",
+      "ar": "اضحكوا بلطف، ثم خذوا جملة واسألوا: ما الحب أو الخوف المختبئ فيها؟"
+     },
+     {
+      "en": "Each person tells one thing they know about a parent's life at fifteen. If they know nothing, that is this week's question.",
+      "ar": "يذكر كل مشارك شيئًا يعرفه عن حياة أحد والديه في الخامسة عشرة. فإن لم يعرف شيئًا فهذا سؤاله لهذا الأسبوع."
+     }
+    ],
+    "title": {
+     "en": "Finish their sentence",
+     "ar": "أكمل جملتهم"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "What did each of them not know about the other?",
+      "ar": "ما الذي لم يعرفه كل منهما عن الآخر؟"
+     },
+     {
+      "en": "What could Zaynab say when she opens the door?",
+      "ar": "ماذا يمكن لزينب أن تقول حين تفتح الباب؟"
+     }
+    ],
+    "text": {
+     "en": "The school trip was three days long. Zaynab left the form on the table for a week, hoping. On Thursday her father said no. \"You never trust me!\" she shouted, and slammed the door. Through the wall she heard him say quietly to her mother, \"Three days. When my brother left our house in Khartoum, he said three days...\" and then he stopped. Zaynab had not known that her father had had another brother. She stood holding the doorknob. The form was due the next morning.",
+     "ar": "كانت الرحلة المدرسية ثلاثة أيام. تركت زينب الاستمارة على الطاولة أسبوعًا وهي ترجو. وفي يوم الخميس قال والدها: لا. فصرخت: «أنت لا تثق بي أبدًا!» وصفقت الباب. ثم سمعته من وراء الجدار يقول لأمها بصوت خافت: «ثلاثة أيام. حين خرج أخي من بيتنا في الخرطوم قال: ثلاثة أيام...» ثم سكت. لم تكن زينب تعلم أن لوالدها أخًا آخر. وقفت ممسكة بمقبض الباب، وكان موعد تسليم الاستمارة صباح الغد."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Kindness to parents is a duty, even when we disagree.",
+      "ar": "الإحسان إلى الوالدين واجب وإن اختلفنا معهما."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "31:15",
+        "meaning": {
+         "en": "Keep them company in this life with kindness.",
+         "ar": "الإحسان إلى الوالدين باقٍ مع الخلاف."
+        },
+        "words": [
+         13,
+         17
+        ],
+        "arabic": "وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا"
+       }
+      }
+     ],
+     "ask": {
+      "en": "Is it possible to say no to a parent and still be respectful? Show us how.",
+      "ar": "هل يمكن أن تقول «لا» لأحد والديك وتبقى مؤدبًا؟ أرنا كيف."
+     },
+     "explain": {
+      "en": "The Quran gives the hardest case it could: parents who push their child to worship others besides Allah. The child must not obey in that. Yet the same verse says: keep company with them kindly in this life. Our own parents are Muslims who love Allah and love us, so how much more do they deserve it when the matter is a haircut or a phone. Respect means tone, face and timing, not hiding what you think. Obedience has a limit: no one is obeyed in what Allah forbids. Kindness does not run out.",
+      "ar": "ذكر القرآن أصعب حالة يمكن تصورها: والدين يدفعان ولدهما إلى الشرك، فلا يطيعهما في ذلك، ومع هذا تأمره الآية نفسها بأن يصاحبهما في الدنيا معروفًا. ووالدانا مسلمان يحبان الله ويحباننا، فهما أحق بالإحسان حين يكون الخلاف على قصة شعر أو هاتف. والاحترام في النبرة والوجه واختيار الوقت، لا في إخفاء رأيك. وللطاعة حد، فلا يطاع أحد فيما حرّم الله، أما الإحسان فلا ينتهي."
+     }
+    },
+    {
+     "message": {
+      "en": "Talking goes both ways.",
+      "ar": "الحوار من الطرفين."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "37:102",
+        "meaning": {
+         "en": "He said, \"My dear son, I have seen in a dream that I must sacrifice you. Tell me what you think.\"",
+         "ar": "سأل إبراهيم ابنه عن رأيه."
+        },
+        "words": [
+         4,
+         15
+        ],
+        "arabic": "قَالَ يَٰبُنَىَّ إِنِّىٓ أَرَىٰ فِى ٱلْمَنَامِ أَنِّىٓ أَذْبَحُكَ فَٱنظُرْ مَاذَا تَرَىٰ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "When did your parents last ask for your opinion? When did you last ask for theirs?",
+      "ar": "متى سألك والداك عن رأيك آخر مرة؟ ومتى سألتهما أنت؟"
+     },
+     "explain": {
+      "en": "Ibrahim, peace be upon him, had a command from Allah, and still he turned to his son and asked, \"What do you think?\" The son answered with trust. That is a model for both sides: parents who listen, and children who help. Many of our parents grew up in Sudan, where aunts, uncles and neighbors all helped to raise a child. Here they often do it alone, on a map they did not draw. Ask for their story over a cup of tea with milk. And separate three things: what Allah commands, what Sudanese custom prefers, and what is only taste. Many quarrels are about the third.",
+      "ar": "تلقى إبراهيم عليه السلام أمرًا من الله، ومع ذلك التفت إلى ابنه وسأله: «فانظر ماذا ترى». فأجابه الابن بثقة. وهذا مثال للطرفين: والد يستمع وولد يعين. وقد نشأ كثير من آبائنا في السودان، حيث يشارك الأعمام والخالات والجيران في تربية الطفل. أما هنا فكثيرًا ما يربّون وحدهم، على خريطة لم يرسموها. فاسألهم عن قصتهم مع كوب من الشاي باللبن. وفرّق بين ثلاثة أمور: ما أمر الله به، وما تفضله العادة السودانية، وما هو ذوق فقط. وكثير من الخلافات من الثالث."
+     }
+    },
+    {
+     "message": {
+      "en": "Soft words open hard doors.",
+      "ar": "الكلمة اللينة تفتح الأبواب المغلقة."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "20:44",
+        "meaning": {
+         "en": "Speak to him with gentle words, so that he may take heed or feel awe.",
+         "ar": "اللين في القول مطلوب حتى مع أشد الناس."
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Which tone makes you stop listening within three seconds?",
+      "ar": "أي نبرة تجعلك تتوقف عن الاستماع خلال ثلاث ثوانٍ؟"
+     },
+     "explain": {
+      "en": "Allah sent Musa and Harun to Pharaoh, one of the worst of rulers, and told them to speak gently. Our parents deserve more than Pharaoh did. Try five steps. Time: not at the door, not when they are hungry. Thanks: begin with something true. Fact: say what happened, without \"always\" and \"never\". Feeling and need: \"I felt left out; I would like to go.\" Offer: \"Meet the teacher, and I'll call every night.\" If the answer is still no, say, \"Thank you for hearing me.\" That sentence earns the next yes.",
+      "ar": "أرسل الله موسى وهارون إلى فرعون، وهو من أطغى الحكام، وأمرهما بالقول اللين. ووالدانا أحق باللين من فرعون. جرّب خمس خطوات. الوقت: ليس عند الباب ولا وهما جائعان. والشكر: ابدأ بشيء صادق. والواقعة: قل ما حدث دون «دائمًا» و«أبدًا». والشعور والحاجة: «شعرت بأنني مستبعد، وأود أن أذهب». والعرض: «قابلا المعلم، وسأتصل كل ليلة». فإن بقي الجواب «لا» فقل: «شكرًا لاستماعكما». فهذه الجملة تقرّب الموافقة القادمة."
+     }
+    },
+    {
+     "message": {
+      "en": "Home is a team, and I am on it.",
+      "ar": "البيت فريق، وأنا فرد فيه."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ",
+        "meaning": {
+         "en": "He used to be at the service of his family.",
+         "ar": "كان النبي ﷺ يخدم أهله."
+        },
+        "source": {
+         "en": "Al-Bukhari 676",
+         "ar": "البخاري ٦٧٦"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What is done in your home every day, and whenever guests come, that nobody thanks anyone for?",
+      "ar": "ما الذي يُعمل في بيتكم كل يوم، وكلما جاء الضيوف، ولا يُشكر عليه أحد؟"
+     },
+     "explain": {
+      "en": "When Aishah was asked what the Prophet ﷺ did at home, she said he used to be at the service of his family, and when prayer came he went out to pray. The best of creation helped in the house. Trust grows from small, boring things: being home on time, telling the truth when it costs you, washing a plate that is not yours. Parents see independence when they see responsibility. If you want more freedom, begin by carrying more weight, for boys and girls alike.",
+      "ar": "سُئلت عائشة رضي الله عنها عما كان النبي ﷺ يصنع في بيته، فقالت إنه كان في خدمة أهله، فإذا حضرت الصلاة خرج إليها. فخير الخلق كان يعين في البيت. والثقة تنمو من أشياء صغيرة: العودة في الموعد، والصدق حين يكون صعبًا، وغسل طبق ليس لك. والوالدان يريان استقلالك حين يريان مسؤوليتك. فإن أردت حرية أكبر فابدأ بحمل نصيب أكبر، فتيانًا وفتيات على السواء."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "What do your parents understand about your life here better than you think?",
+      "ar": "ما الذي يفهمه والداك عن حياتك هنا أكثر مما تظن؟"
+     },
+     "hint": {
+      "en": "Turn complaints into curiosity. They were also once afraid of not belonging.",
+      "ar": "حوّلوا الشكوى إلى فضول. فقد خافا يومًا هما أيضًا من عدم الانتماء."
+     }
+    },
+    {
+     "question": {
+      "en": "Which house rule seems unfair to you? Which need of your parents stands behind it?",
+      "ar": "أي قاعدة في البيت تبدو لك غير عادلة؟ وما حاجة والديك التي خلفها؟"
+     },
+     "hint": {
+      "en": "Most rules answer a fear. Meet the fear another way and the rule may change.",
+      "ar": "أكثر القواعد جواب عن خوف. فإذا زال الخوف بطريقة أخرى فقد تتغير القاعدة."
+     }
+    },
+    {
+     "question": {
+      "en": "Are sons and daughters treated the same in our homes? What does Islam ask for?",
+      "ar": "هل يُعامل الأبناء والبنات بالعدل في بيوتنا؟ وماذا يطلب الإسلام؟"
+     },
+     "hint": {
+      "en": "The Prophet ﷺ told parents to be just between their children. Let both sides speak.",
+      "ar": "أمر النبي ﷺ بالعدل بين الأولاد. واتركوا المجال للطرفين."
+     }
+    },
+    {
+     "question": {
+      "en": "What if a parent or grandparent is far away, in Sudan or another country, because of work or the war?",
+      "ar": "ماذا لو كان أحد الوالدين أو الأجداد بعيدًا، في السودان أو في بلد آخر، بسبب العمل أو الحرب؟"
+     },
+     "hint": {
+      "en": "Regular calls, voice messages, sending what we can, and dua by name. Caring from far away is still birr.",
+      "ar": "الاتصال المنتظم والرسائل الصوتية وإرسال ما نستطيع والدعاء لهم بأسمائهم. فالبر من بعيد يبقى برًا."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Put two chairs face to face. A volunteer sits in one and tells a common disagreement, not a private one.",
+      "ar": "ضعوا كرسيين متقابلين. يجلس متطوع ويعرض خلافًا شائعًا لا خلافًا خاصًا."
+     },
+     {
+      "en": "Now they move to the other chair and answer as the parent, seriously, for one minute.",
+      "ar": "ثم ينتقل إلى الكرسي الآخر ويجيب بصفة الوالد بجدية دقيقة واحدة."
+     },
+     {
+      "en": "Pairs do the same with one of these topics: phone, friends, clothes, grades, going out.",
+      "ar": "يفعل كل اثنين ذلك في أحد الموضوعات: الهاتف أو الأصدقاء أو اللباس أو الدرجات أو الخروج."
+     },
+     {
+      "en": "Together, write the conversation again using the five steps.",
+      "ar": "يكتبان الحوار من جديد معًا باستخدام الخطوات الخمس."
+     },
+     {
+      "en": "Alone and in silence, write a short letter to a parent: one thank you, one sorry, one request. Take it home.",
+      "ar": "يكتب كل واحد وحده في صمت رسالة قصيرة إلى أحد والديه: شكر واعتذار وطلب، ويأخذها معه."
+     }
+    ],
+    "title": {
+     "en": "The other chair",
+     "ar": "الكرسي الآخر"
+    },
+    "close": {
+     "en": "What did you say in the other chair that surprised you?",
+     "ar": "ما الذي قلته على الكرسي الآخر ففاجأك؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Your mother checks your phone while you sleep. You found out.",
+      "ar": "عرفت أن والدتك تفتش هاتفك وأنت نائم."
+     },
+     "response": {
+      "en": "Wait until you are calm. \"I felt hurt. What are you worried about? Can we agree on what you may see, and when?\" Offer something real.",
+      "ar": "انتظر حتى تهدأ. «شعرت بالأذى. ما الذي يقلقك؟ هل نتفق على ما يمكنك رؤيته ومتى؟» وقدّم عرضًا حقيقيًا."
+     }
+    },
+    {
+     "text": {
+      "en": "Your parents want engineering. You love teaching.",
+      "ar": "يريد والداك أن تدرس الهندسة، وأنت تحب التعليم."
+     },
+     "response": {
+      "en": "Bring facts: courses, costs, jobs, someone who does it. Ask an uncle or a teacher they respect to join the talk. Pray istikharah.",
+      "ar": "أحضر معلومات: المواد والتكاليف والوظائف وشخصًا يعمل في المجال. واطلب من قريب أو معلم يحترمانه أن يشارك. وصلِّ الاستخارة."
+     }
+    },
+    {
+     "text": {
+      "en": "Your parents shout at each other at night and your little brother is crying.",
+      "ar": "يتشاجر والداك بصوت مرتفع ليلًا، وأخوك الصغير يبكي."
+     },
+     "response": {
+      "en": "Take your brother to another room and comfort him. You did not cause it and cannot fix it alone. If anyone is hurt or in danger, call for help.",
+      "ar": "خذ أخاك إلى غرفة أخرى وطمئنه. لست السبب ولا تستطيع إصلاحه وحدك. وإن تأذى أحد أو كان في خطر فاطلب النجدة."
+     }
+    },
+    {
+     "text": {
+      "en": "You translate everything for your parents, who came from Sudan: the doctor, the bank, the school. You are exhausted.",
+      "ar": "تترجم كل شيء لوالديك اللذين جاءا من السودان: عند الطبيب والمصرف والمدرسة، وقد تعبت."
+     },
+     "response": {
+      "en": "It is great goodness, and it is heavy. Say so kindly, and ask the school, clinic or mosque for an interpreter for the serious matters.",
+      "ar": "هذا بر عظيم، وهو ثقيل أيضًا. قل ذلك بلطف، واطلب من المدرسة أو العيادة أو المسجد مترجمًا للأمور المهمة."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Ask a parent about their life at my age.",
+     "ar": "أسأل أحد والديّ عن حياته في مثل سني."
+    },
+    {
+     "en": "Do one job at home before being asked.",
+     "ar": "أقوم بعمل في البيت قبل أن يُطلب مني."
+    },
+    {
+     "en": "Say sorry for one sentence I said in anger.",
+     "ar": "أعتذر عن جملة قلتها في غضب."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "family",
+     "n": 2,
+     "title": {
+      "en": "Me and my parents",
+      "ar": "أنا ووالداي"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "17:23",
+     "meaning": {
+      "en": "Your Lord has commanded that you worship none but Him, and that you be good to your parents.",
+      "ar": "قرن الله الإحسان إلى الوالدين بعبادته."
+     },
+     "words": [
+      1,
+      9
+     ],
+     "arabic": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا"
+    }
+   },
+   "care": {
+    "en": "Not every home is safe. Say clearly that honoring parents never means staying silent about violence or abuse, and tell participants whom they can speak to. Remember those who have lost a parent.",
+    "ar": "ليس كل بيت آمنًا. قولوا بوضوح إن بر الوالدين لا يعني السكوت عن العنف أو الاعتداء، وأخبروا المشاركين بمن يمكنهم محادثته. وتذكروا من فقد أحد والديه."
+   },
+   "challenge": {
+    "en": "Give or read your letter to your parent. If that is not possible, make dua for them every day this week.",
+    "ar": "سلّم رسالتك إلى والدك أو والدتك أو اقرأها لهما. فإن لم يمكن ذلك فادع لهما كل يوم هذا الأسبوع."
+   },
+   "dua": {
+    "verse": {
+     "ref": "17:24",
+     "meaning": {
+      "en": "My Lord, have mercy on them, as they raised me when I was small.",
+      "ar": "دعاء علّمنا الله إياه للوالدين."
+     },
+     "words": [
+      7,
+      12
+     ],
+     "arabic": "رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا"
+    }
+   }
+  },
+  {
+   "id": "justice",
+   "icon": "scales",
+   "tint": "green",
+   "title": {
+    "en": "Facing Hate with Justice",
+    "ar": "مواجهة الكراهية بالعدل"
+   },
+   "subtitle": {
+    "en": "Islamophobia, racism and extremism",
+    "ar": "الإسلاموفوبيا والعنصرية والتطرف"
+   },
+   "goals": [
+    {
+     "en": "Know my choices when I meet insult or discrimination.",
+     "ar": "أن أعرف خياراتي عندما أواجه إهانة أو تمييزًا."
+    },
+    {
+     "en": "Notice racism among Muslims and refuse it.",
+     "ar": "أن ألاحظ العنصرية بين المسلمين وأرفضها."
+    },
+    {
+     "en": "Recognize how extremists speak to young people, and answer them.",
+     "ar": "أن أعرف كيف يخاطب المتطرفون الشباب وأن أرد عليهم."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Large paper and pens",
+     "ar": "ورق كبير وأقلام"
+    },
+    {
+     "en": "The school's or city's procedure for reporting discrimination",
+     "ar": "إجراءات الإبلاغ عن التمييز في المدرسة أو المدينة"
+    },
+    {
+     "en": "Scenario cards",
+     "ar": "بطاقات المواقف"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Everyone stands in a line. The leader reads quietly: \"Step forward if someone has ever said your name wrong on purpose.\"",
+      "ar": "يقف الجميع في صف. يقرأ القائد بهدوء: «تقدم خطوة إن تعمد أحد يومًا أن يخطئ في نطق اسمك»."
+     },
+     {
+      "en": "Continue: \"...if you were ever blamed for something in the news\", \"...if you were judged by your color\", \"...if you ever judged someone else\". Stepping is always optional.",
+      "ar": "ثم: «... إن لامك أحد على خبر لا شأن لك به»، «... إن حُكم عليك بسبب لونك»، «... إن حكمت أنت على غيرك ظلمًا». والتقدم اختياري دائمًا."
+     },
+     {
+      "en": "Look around in silence. Then sit and ask for one word.",
+      "ar": "انظروا حولكم في صمت، ثم اجلسوا وليذكر كل واحد كلمة واحدة."
+     }
+    ],
+    "title": {
+     "en": "Step forward",
+     "ar": "خطوة إلى الأمام"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "Two people offered Hamza something that day. What did each one offer?",
+      "ar": "قدّم شخصان لحمزة شيئًا في ذلك اليوم. ماذا قدّم كل منهما؟"
+     },
+     {
+      "en": "Why did the stranger write on that very night?",
+      "ar": "لماذا كتب المجهول في تلك الليلة بالذات؟"
+     }
+    ],
+    "text": {
+     "en": "After the news on Monday, a boy on the bus said, \"Your people did that,\" and some people laughed. Safa was eleven and stared at the floor. Her brother Hamza felt heat climb up his neck. At school he was called names for being Black, on the bus for being Muslim, and he was tired of both. He had a very good answer ready, and a fist. Before he could use either, an old woman with shopping bags said loudly, \"She's a child. Leave her alone.\" The bus went quiet. Hamza sat down beside his sister. That night a stranger wrote to him online: \"Brother, I saw what happened. They will always hate you. I know people who really do something about it.\"",
+     "ar": "بعد نشرة الأخبار يوم الاثنين قال فتى في الحافلة: «قومكم فعلوا ذلك»، فضحك بعض الركاب. كانت صفاء في الحادية عشرة، فحدّقت في الأرض. وشعر أخوها حمزة بحرارة تصعد إلى وجهه. كان يُسخر منه في المدرسة لأنه أسود، وفي الحافلة لأنه مسلم، وقد تعب من الأمرين. وكان عنده رد قوي وقبضة مشدودة. وقبل أن يستخدم أيًا منهما قالت امرأة عجوز معها أكياس التسوق بصوت مرتفع: «إنها طفلة، دعها وشأنها». فسكت من في الحافلة، وجلس حمزة بجانب أخته. وفي تلك الليلة كتب إليه شخص مجهول: «يا أخي، رأيت ما حدث. سيكرهونكم دائمًا. وأنا أعرف أناسًا يفعلون شيئًا حقيقيًا»."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Dignity is not silence.",
+      "ar": "الكرامة ليست سكوتًا."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "41:34",
+        "meaning": {
+         "en": "Repel evil with what is better.",
+         "ar": "الرد الأحسن قوة وحكمة."
+        },
+        "words": [
+         5,
+         9
+        ],
+        "arabic": "ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "After an insult, what do you wish you had said? Would it have helped, or only felt good?",
+      "ar": "بعد الإهانة، ماذا تتمنى لو قلت؟ وهل كان سينفع أم سيريحك لحظة فقط؟"
+     },
+     "explain": {
+      "en": "The Quran teaches us to answer evil with what is better. Better does not mean weaker. You have several choices: answer calmly, \"That's not true, and it's not okay\"; leave, when it is unsafe; sit with the one who was hurt; write down the time, the place and the witnesses; report it to the school or the authorities, and follow it up. The Prophet ﷺ was insulted and answered with dignity, and he also made agreements, sought protection and used the law of his time. Safety first, then your right.",
+      "ar": "يعلمنا القرآن أن ندفع السيئة بالتي هي أحسن، والأحسن ليس الأضعف. ولديك خيارات: أن ترد بهدوء: «هذا غير صحيح ولا يصح»، وأن تنصرف إن كان المكان خطرًا، وأن تجلس مع من تأذى، وأن تكتب الوقت والمكان والشهود، وأن تبلّغ المدرسة أو الجهات المختصة وتتابع الأمر. وقد أُهين النبي ﷺ فأجاب بكرامة، وعقد العهود أيضًا وطلب الحماية وأخذ بأعراف زمانه العادلة. فالسلامة أولًا، ثم حقك."
+     }
+    },
+    {
+     "message": {
+      "en": "Racism has no place in our rows.",
+      "ar": "لا مكان للعنصرية في صفوفنا."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+        "meaning": {
+         "en": "Allah does not look at your appearance or your wealth, but at your hearts and your deeds.",
+         "ar": "القيمة عند الله بالقلب والعمل."
+        },
+        "source": {
+         "en": "Sahih Muslim 2564",
+         "ar": "صحيح مسلم ٢٥٦٤"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Which jokes do Sudanese people tell about other tribes, regions or skin colors?",
+      "ar": "ما النكات التي يقولها السودانيون عن القبائل أو المناطق أو ألوان البشرة الأخرى؟"
+     },
+     "explain": {
+      "en": "We ask for justice from others, so we must start at home. Sudan has hundreds of tribes and many languages, from Halfa to the Nuba Mountains and from Darfur to the Red Sea, and that is a gift. Yet some of us still ask \"What tribe are you?\" before \"How are you?\", refuse a good man because of his origin, or call people by words that wound. Bilal, an African who had been enslaved, was chosen to call the prayer. Allah does not look at our shapes and wealth but at hearts and deeds. If a word for a people is an insult in your home, retire it today.",
+      "ar": "نطلب العدل من غيرنا، فلنبدأ من بيوتنا. في السودان مئات القبائل ولغات كثيرة، من حلفا إلى جبال النوبة ومن دارفور إلى البحر الأحمر، وهذه نعمة. ومع ذلك ما زال بعضنا يسأل «ما قبيلتك؟» قبل «كيف حالك؟»، أو يرفض رجلًا صالحًا بسبب أصله، أو ينادي الناس بكلمات تجرح. وقد اختير بلال، وهو إفريقي كان مستعبدًا، ليؤذن للصلاة. والله لا ينظر إلى صورنا وأموالنا بل إلى قلوبنا وأعمالنا. فإن كانت في بيتك كلمة تهين قومًا فاتركها اليوم."
+     }
+    },
+    {
+     "message": {
+      "en": "Extremism steals the name of my religion.",
+      "ar": "التطرف يسرق اسم ديني."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "إِنَّ الدِّينَ يُسْرٌ وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلَّا غَلَبَهُ",
+        "meaning": {
+         "en": "The religion is ease, and no one makes the religion too hard without being overcome by it.",
+         "ar": "التشدد يغلب صاحبه، والدين يسر."
+        },
+        "source": {
+         "en": "Al-Bukhari 39",
+         "ar": "البخاري ٣٩"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "How does a stranger online make someone feel special? List the steps.",
+      "ar": "كيف يجعلك شخص مجهول على الإنترنت تشعر بأنك مميز؟ اذكروا الخطوات."
+     },
+     "explain": {
+      "en": "Recruiters of every kind use the same road. They find a wound, offer belonging, cut you off from parents and imams, say that everyone else is a traitor, and then ask for something. Some do it in the name of Islam. But Islam forbids killing innocent people, forbids calling Muslims disbelievers without right, and is a religion of ease that defeats whoever makes it harsh. Our anger about injustice can be right; we spend it on truth, charity, law and dua. If someone writes to you like this, do not argue alone: tell a parent or a trusted adult.",
+      "ar": "يسلك المجنِّدون، على اختلافهم، طريقًا واحدًا: يجدون جرحًا، ويقدمون انتماء، ويقطعونك عن والديك وعلمائك، ويقولون إن غيرهم خونة، ثم يطلبون شيئًا. ويفعل بعضهم ذلك باسم الإسلام. لكن الإسلام حرّم قتل الأبرياء، ونهى عن تكفير المسلمين بغير حق، وهو دين يسر يغلب من يتشدد فيه. وقد يكون غضبنا من الظلم حقًا، فننفقه في الصدق والصدقة والقانون والدعاء. وإن كتب إليك أحد بمثل هذا فلا تجادله وحدك، بل أخبر أحد والديك أو بالغًا تثق به."
+     }
+    },
+    {
+     "message": {
+      "en": "Justice is for everyone, not only for us.",
+      "ar": "العدل للجميع لا لنا وحدنا."
+     },
+     "evidence": [
+      {
+       "verse": {
+        "ref": "4:135",
+        "meaning": {
+         "en": "Believers, stand firmly for justice as witnesses for Allah, even against yourselves.",
+         "ar": "العدل واجب ولو على النفس."
+        },
+        "words": [
+         1,
+         12
+        ],
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ"
+       }
+      }
+     ],
+     "ask": {
+      "en": "When did you last speak up for someone who was not from your group?",
+      "ar": "متى دافعت آخر مرة عن شخص ليس من جماعتك؟"
+     },
+     "explain": {
+      "en": "The Quran tells us to stand firmly for justice even against ourselves and our families. So a Muslim who hates Islamophobia cannot enjoy a joke about Jews, Christians, Hindus or people with no religion. And a wrong done by a Muslim is still a wrong. When others see that we defend their rights too, we gain friends of the kind Safa met on the bus. Think of the old woman: she did not share Safa's faith, and she did what our faith asks of us.",
+      "ar": "يأمرنا القرآن بأن نقوم بالعدل ولو على أنفسنا وأهلينا. فلا يصح لمسلم يكره الإساءة إلى المسلمين أن يستمتع بنكتة عن اليهود أو النصارى أو الهندوس أو غيرهم. والخطأ إن وقع من مسلم يبقى خطأ. وإذا رأى الناس أننا ندافع عن حقوقهم أيضًا كسبنا أصدقاء مثل من لقيتها صفاء في الحافلة. فكّروا في تلك العجوز: لم تكن على دين صفاء، وفعلت ما يطلبه منا ديننا."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "Do we have to apologize for what other Muslims do?",
+      "ar": "هل يلزمنا أن نعتذر عما يفعله مسلمون آخرون؟"
+     },
+     "hint": {
+      "en": "We can say clearly that it is wrong, as anyone would; we are not guilty of it. Nobody carries another's sin.",
+      "ar": "نقول بوضوح إنه خطأ كما يقول أي إنسان، لكننا لسنا مذنبين به. فلا يحمل أحد ذنب غيره."
+     }
+    },
+    {
+     "question": {
+      "en": "When is it wise to answer an insult, and when is it wise to walk away?",
+      "ar": "متى يكون الرد على الإهانة حكمة؟ ومتى يكون الانصراف حكمة؟"
+     },
+     "hint": {
+      "en": "Consider safety, whether anyone is listening, and your own anger at that moment.",
+      "ar": "انظروا إلى السلامة، وهل هناك من يستمع، وإلى مقدار غضبكم في تلك اللحظة."
+     }
+    },
+    {
+     "question": {
+      "en": "What would make a family that has just arrived from Sudan, from any tribe or region, feel fully at home with us?",
+      "ar": "ما الذي يجعل أسرة وصلت حديثًا من السودان، من أي قبيلة أو منطقة، تشعر بأنها بين أهلها؟"
+     },
+     "hint": {
+      "en": "If such participants are present, invite them but do not make them teach everyone.",
+      "ar": "إن كان بينكم أحد منهم فادعوه إلى الكلام دون أن تحمّلوه تعليم الجميع."
+     }
+    },
+    {
+     "question": {
+      "en": "We see pictures of suffering in Sudan and other places every day. What can we do that is lawful, useful and lasting?",
+      "ar": "نرى صور المعاناة في السودان وغيره كل يوم. فما الذي يمكننا فعله مما هو مشروع ونافع ودائم؟"
+     },
+     "hint": {
+      "en": "Dua, trusted charities, learning, writing to representatives, peaceful action, and looking after our own hearts.",
+      "ar": "الدعاء والجمعيات الموثوقة والتعلم ومراسلة المسؤولين والعمل السلمي والعناية بقلوبنا."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "Divide a large sheet into four columns: Say, Leave, Support, Report.",
+      "ar": "قسموا ورقة كبيرة إلى أربعة أعمدة: أقول، أنصرف، أساند، أبلّغ."
+     },
+     {
+      "en": "Each group gets two scenario cards and fills all four columns for each.",
+      "ar": "تأخذ كل مجموعة بطاقتي موقف وتملأ الأعمدة الأربعة لكل منهما."
+     },
+     {
+      "en": "Test every idea with three questions: is it safe, is it true, does it help the person who was hurt?",
+      "ar": "اختبروا كل فكرة بثلاثة أسئلة: هل هي آمنة؟ هل هي صادقة؟ هل تنفع من تأذى؟"
+     },
+     {
+      "en": "Look up together how to make a report in your school or city, and write down the exact steps.",
+      "ar": "ابحثوا معًا عن طريقة الإبلاغ في مدرستكم أو مدينتكم، واكتبوا الخطوات بدقة."
+     },
+     {
+      "en": "Write one promise about tribalism and skin color inside our own Sudanese community, and sign it.",
+      "ar": "اكتبوا عهدًا واحدًا بشأن القبلية ولون البشرة داخل جاليتنا السودانية ووقّعوا عليه."
+     }
+    ],
+    "title": {
+     "en": "The response wall",
+     "ar": "جدار الردود"
+    },
+    "close": {
+     "en": "Which column was emptiest? What would we need to learn to fill it?",
+     "ar": "أي عمود كان الأقل امتلاء؟ وماذا نحتاج أن نتعلم لنملأه؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Someone pulls at a sister's hijab in the school hallway.",
+      "ar": "شدّ أحدهم حجاب إحدى الأخوات في ممر المدرسة."
+     },
+     "response": {
+      "en": "This is assault. Stand with her, move to safety, get witnesses, report it the same day in writing, tell her parents. Do not make it a fight.",
+      "ar": "هذا اعتداء. قفوا معها، وانتقلوا إلى مكان آمن، واجمعوا الشهود، وبلّغوا كتابة في اليوم نفسه، وأخبروا والديها، ولا تحولوه إلى شجار."
+     }
+    },
+    {
+     "text": {
+      "en": "At a wedding a relative tells a joke about people from another Sudanese tribe. Everybody laughs.",
+      "ar": "في حفل زواج قال أحد الأقارب نكتة عن قبيلة سودانية أخرى، فضحك الجميع."
+     },
+     "response": {
+      "en": "Say respectfully: \"Uncle, the Prophet ﷺ taught us that nobody is better by tribe or color.\" If you cannot say it there, do not laugh, and speak to him alone.",
+      "ar": "قل بأدب: «يا عم، علّمنا النبي ﷺ أنه لا فضل لأحد بقبيلته أو لونه». فإن لم تستطع هناك فلا تضحك، وكلّمه على انفراد."
+     }
+    },
+    {
+     "text": {
+      "en": "A classmate says, \"Islam is violent. Prove that it isn't.\"",
+      "ar": "قال زميلك: «الإسلام دين عنف، أثبت العكس»."
+     },
+     "response": {
+      "en": "\"I'm happy to talk if you really want to know. What have you heard?\" One clear fact, one personal example, and an invitation to visit. You need not win.",
+      "ar": "«يسعدني الحديث إن كنت تريد أن تعرف حقًا. ماذا سمعت؟» معلومة واضحة ومثال شخصي ودعوة إلى زيارة المسجد. ولا يلزمك أن تغلبه."
+     }
+    },
+    {
+     "text": {
+      "en": "The stranger who wrote to Hamza writes to you: \"Don't tell your parents. They're weak.\"",
+      "ar": "كتب إليك المجهول الذي راسل حمزة: «لا تخبر والديك، فهما ضعيفان»."
+     },
+     "response": {
+      "en": "That sentence is the alarm. Do not reply or meet. Keep the messages and show an adult today.",
+      "ar": "هذه الجملة هي جرس الإنذار. لا ترد ولا تقابله. احفظ الرسائل وأرها لبالغ اليوم."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Learn how to report an incident at my school.",
+     "ar": "أتعلم كيف أبلّغ عن حادثة في مدرستي."
+    },
+    {
+     "en": "Stop using one word that belittles others.",
+     "ar": "أترك كلمة تنتقص من غيري."
+    },
+    {
+     "en": "Eat or sit with someone from a different tribe or background.",
+     "ar": "أجلس أو آكل مع شخص من قبيلة أو خلفية مختلفة."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "family",
+     "n": 1,
+     "title": {
+      "en": "Islamophobia and racism",
+      "ar": "الإسلاموفوبيا والعنصرية"
+     }
+    },
+    {
+     "unit": "faith",
+     "n": 5,
+     "title": {
+      "en": "Extremism is not Islam",
+      "ar": "التطرف ليس من الإسلام"
+     }
+    },
+    {
+     "unit": "family",
+     "n": 4,
+     "title": {
+      "en": "Racism among Muslims",
+      "ar": "العنصرية بين المسلمين"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "5:8",
+     "meaning": {
+      "en": "Do not let hatred of a people lead you to injustice. Be just: that is nearer to taqwa.",
+      "ar": "العدل واجب حتى مع من نكره."
+     },
+     "words": [
+      8,
+      19
+     ],
+     "arabic": "وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ"
+    }
+   },
+   "care": {
+    "en": "Some have been attacked, or have lost family in the war in Sudan. People in this room may come from different sides and regions. Allow anyone to leave the room or stay silent, keep away from party politics, and correct hateful words about any group at once.",
+    "ar": "تعرّض بعضهم لاعتداء أو فقد أهله في حرب السودان، وقد يكون في القاعة من ينتمي إلى مناطق ومواقف مختلفة. اسمحوا لمن شاء بالخروج أو الصمت، وابتعدوا عن السياسة الحزبية، وصححوا فورًا أي كلام فيه كراهية لأي جماعة."
+   },
+   "challenge": {
+    "en": "Invite one friend who is not Muslim for tea, a meal or a visit to the mosque, or answer one honest question about Islam.",
+    "ar": "ادع صديقًا غير مسلم إلى شاي أو طعام أو زيارة للمسجد، أو أجب عن سؤال صادق عن الإسلام."
+   },
+   "dua": {
+    "hadith": {
+     "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
+     "meaning": {
+      "en": "O Allah, I seek refuge in You from going astray or being led astray, from slipping or being made to slip, from doing wrong or being wronged, from acting ignorantly or being treated ignorantly.",
+      "ar": "نستعيذ بالله من أن نَظلم أو نُظلم."
+     },
+     "source": {
+      "en": "Abu Dawud 5094",
+      "ar": "أبو داود ٥٠٩٤"
+     }
+    }
+   }
+  },
+  {
+   "id": "purpose",
+   "icon": "target",
+   "tint": "gold",
+   "title": {
+    "en": "What Am I Here For?",
+    "ar": "ما غايتي؟"
+   },
+   "subtitle": {
+    "en": "Purpose, money, role models and service",
+    "ar": "الغاية والمال والقدوة والخدمة"
+   },
+   "goals": [
+    {
+     "en": "Connect my plans with the purpose Allah created me for.",
+     "ar": "أن أصل خططي بالغاية التي خلقني الله لها."
+    },
+    {
+     "en": "Judge success by more than money and looks.",
+     "ar": "أن أحكم على النجاح بأكثر من المال والمظهر."
+    },
+    {
+     "en": "Plan one service project with this group.",
+     "ar": "أن أخطط لمشروع خدمة مع هذه المجموعة."
+    }
+   ],
+   "materials": [
+    {
+     "en": "Large paper and pens",
+     "ar": "ورق كبير وأقلام"
+    },
+    {
+     "en": "Envelopes and paper for a letter to myself",
+     "ar": "مظاريف وأوراق لرسالة إلى نفسي"
+    },
+    {
+     "en": "Someone from the mosque board, if possible",
+     "ar": "أحد أعضاء إدارة المسجد إن أمكن"
+    }
+   ],
+   "icebreaker": {
+    "steps": [
+     {
+      "en": "Close your eyes. You are very old, and people have gathered to thank you. Who came? What are they thanking you for?",
+      "ar": "أغمض عينيك. أنت الآن كبير جدًا، وقد اجتمع الناس ليشكروك. من حضر؟ وعلامَ يشكرونك؟"
+     },
+     {
+      "en": "Tell a partner in one minute each.",
+      "ar": "أخبر زميلك، دقيقة لكل منكما."
+     },
+     {
+      "en": "Ask the room: how many people were thanked for their shoes, their followers or their car?",
+      "ar": "اسألوا الجميع: كم شخصًا شُكر على حذائه أو عدد متابعيه أو سيارته؟"
+     }
+    ],
+    "title": {
+     "en": "The hundredth birthday",
+     "ar": "في سن المئة"
+    }
+   },
+   "story": {
+    "questions": [
+     {
+      "en": "What did the shoes give him, and what did the letter give him?",
+      "ar": "ماذا أعطاه الحذاء؟ وماذا أعطته الرسالة؟"
+     },
+     {
+      "en": "Was it wrong to buy the shoes?",
+      "ar": "هل كان شراء الحذاء خطأ؟"
+     }
+    ],
+    "text": {
+     "en": "Sulayman wanted the shoes for five months. He worked on Saturdays, he counted, and he bought them. On Monday nine people noticed. On Tuesday, two. By Friday a newer pair had been announced. That same evening his neighbor Haroon, an old man from Kassala whom all the children called Uncle, asked him to read a letter from the hospital aloud, because he was almost blind. Sulayman read it twice, slowly, put it into Arabic, and wrote down the date in big black numbers. \"Allah has sent me your eyes,\" said the old man. Sulayman walked home and noticed that he had forgotten which shoes he was wearing.",
+     "ar": "ظل سليمان يريد ذلك الحذاء خمسة أشهر. عمل أيام السبت، وعدّ نقوده، ثم اشتراه. لاحظه يوم الاثنين تسعة أشخاص، ويوم الثلاثاء اثنان، ولم يأت يوم الجمعة حتى أُعلن عن حذاء أحدث. وفي تلك الأمسية طلب منه جاره هارون، وهو شيخ من كسلا يناديه كل الأطفال «عمّ هارون»، أن يقرأ له رسالة من المستشفى لأنه شبه كفيف. فقرأها سليمان مرتين ببطء، وترجمها له إلى العربية، وكتب الموعد بأرقام سوداء كبيرة. قال الشيخ: «أرسل الله إليّ عينيك». ومشى سليمان إلى البيت، وانتبه أنه نسي أي حذاء يلبس."
+    }
+   },
+   "talk": [
+    {
+     "message": {
+      "en": "Everything good can become worship.",
+      "ar": "كل عمل صالح يمكن أن يصير عبادة."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+        "meaning": {
+         "en": "Deeds are only by intentions.",
+         "ar": "قيمة العمل بنية صاحبه."
+        },
+        "source": {
+         "en": "Al-Bukhari 1; Muslim 1907",
+         "ar": "البخاري ١؛ مسلم ١٩٠٧"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What did you do today between waking up and arriving here? Which part could count as worship?",
+      "ar": "ماذا فعلت اليوم منذ استيقظت حتى وصلت؟ وأي جزء منه يمكن أن يكون عبادة؟"
+     },
+     "explain": {
+      "en": "Worship is prayer and fasting, and it is also everything Allah loves that is done for His sake. Studying to heal people, cooking for a tired mother, being honest in a part-time job: a sound intention turns an ordinary hour into one that weighs. So you do not have to leave your life to find a purpose. Bring the purpose into it. Ask three questions of any plan. Is it halal? Does it use what Allah gave me? Whom does it help?",
+      "ar": "العبادة صلاة وصيام، وهي أيضًا كل ما يحبه الله إذا فُعل لوجهه. فالدراسة لعلاج الناس، والطبخ لأم متعبة، والأمانة في عمل بسيط: كلها تصير بالنية الصالحة ساعات ثقيلة في الميزان. فلا يلزمك أن تترك حياتك لتجد غايتك، بل أدخل الغاية إلى حياتك. واسأل عن كل خطة ثلاثة أسئلة: أهي حلال؟ أتستثمر ما أعطاني الله؟ ومن تنفع؟"
+     }
+    },
+    {
+     "message": {
+      "en": "A rich heart needs less applause.",
+      "ar": "القلب الغني لا يحتاج إلى كثير من التصفيق."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ",
+        "meaning": {
+         "en": "Look at those below you, and do not look at those above you.",
+         "ar": "هذا يعين على شكر النعمة."
+        },
+        "source": {
+         "en": "Sahih Muslim 2963",
+         "ar": "صحيح مسلم ٢٩٦٣"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "What did you once want badly and then forget about after a month?",
+      "ar": "ما الشيء الذي أردته بشدة ثم نسيته بعد شهر؟"
+     },
+     "explain": {
+      "en": "Islam is not against nice things. Allah is beautiful and loves beauty, and an honest businessperson is a blessing. The danger is when a brand decides your worth, or when you look only upward at those who have more. The Prophet ﷺ gave a cure: look at those who have less, so that you do not belittle what Allah gave you. A practical rule for money: give some, save some, spend some, and wait seven days before buying anything you saw in an ad.",
+      "ar": "الإسلام لا يعادي الأشياء الجميلة. فالله جميل يحب الجمال، والتاجر الصدوق نعمة. والخطر أن تحدد العلامة التجارية قيمتك، أو أن تنظر دائمًا إلى من هو أكثر منك مالًا. وقد وصف النبي ﷺ العلاج: أن ننظر إلى من هو أقل منا حتى لا نحتقر نعمة الله علينا. وقاعدة عملية للمال: تصدّق ببعضه، وادّخر بعضه، وأنفق بعضه، وانتظر سبعة أيام قبل شراء ما رأيته في إعلان."
+     }
+    },
+    {
+     "message": {
+      "en": "Young people have always carried this religion.",
+      "ar": "حمل الشباب هذا الدين في كل زمان."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "وَشَابٌّ نَشَأَ فِي عِبَادَةِ رَبِّهِ",
+        "meaning": {
+         "en": "And a young person who grew up in the worship of their Lord.",
+         "ar": "من السبعة الذين يظلهم الله في ظله."
+        },
+        "source": {
+         "en": "Al-Bukhari 660; Muslim 1031",
+         "ar": "البخاري ٦٦٠؛ مسلم ١٠٣١"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "Name someone your age who changed something. How did it begin?",
+      "ar": "اذكر شخصًا في مثل سنك غيّر شيئًا. كيف بدأ؟"
+     },
+     "explain": {
+      "en": "Mus'ab ibn Umayr left a life of luxury and became a teacher of Madinah. Asma bint Abi Bakr carried food to her father and the Prophet ﷺ in the days of the Hijrah. Usamah led an army while he was still very young. Among the seven whom Allah will shade on the Day of Judgment is a young person who grew up worshipping Him. So the mosque is not a place you will inherit one day; it is yours now. If it does not feel like that, bring a proposal, not only a complaint.",
+      "ar": "ترك مصعب بن عمير حياة الترف وصار معلمًا لأهل المدينة. وحملت أسماء بنت أبي بكر الطعام إلى أبيها والنبي ﷺ في أيام الهجرة. وقاد أسامة جيشًا وهو صغير السن. ومن السبعة الذين يظلهم الله يوم القيامة شاب نشأ في عبادته. فالمسجد ليس مكانًا ترثونه يومًا ما، بل هو لكم الآن. فإن لم تشعروا بذلك فقدموا اقتراحًا لا شكوى فقط."
+     }
+    },
+    {
+     "message": {
+      "en": "I can leave something that lasts.",
+      "ar": "أستطيع أن أترك أثرًا يبقى."
+     },
+     "evidence": [
+      {
+       "hadith": {
+        "arabic": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+        "meaning": {
+         "en": "When a person dies, their deeds end except for three: ongoing charity, knowledge that benefits, or a righteous child who prays for them.",
+         "ar": "أعمال يبقى أجرها بعد الموت."
+        },
+        "source": {
+         "en": "Sahih Muslim 1631",
+         "ar": "صحيح مسلم ١٦٣١"
+        }
+       }
+      }
+     ],
+     "ask": {
+      "en": "If this group met only once more, what should still exist in ten years because of it?",
+      "ar": "لو لم تجتمع هذه المجموعة إلا مرة أخرى، فما الذي ينبغي أن يبقى منها بعد عشر سنين؟"
+     },
+     "explain": {
+      "en": "When a person dies, their deeds end except for three: a charity that continues, knowledge that benefits, and a righteous child who prays for them. All three begin with ordinary days. You might teach a child one surah, and they will teach it to others, as the sheikhs of the khalwa did for our grandparents. You might help to dig a well in a Sudanese village, plant a tree, write a clear page or fix the mosque's website. Do not wait until you are rich, famous or perfect. In a nafeer nobody asks who is the strongest; everyone brings what is in their hand.",
+      "ar": "إذا مات الإنسان انقطع عمله إلا من ثلاثة: صدقة جارية، وعلم ينتفع به، وولد صالح يدعو له. والثلاثة كلها تبدأ من أيام عادية. قد تعلّم طفلًا سورة فيعلّمها غيره، كما فعل شيوخ الخلوة مع أجدادنا. وقد تشارك في حفر بئر في قرية سودانية، أو تغرس شجرة، أو تكتب صفحة نافعة، أو تصلح موقع المسجد. فلا تنتظر أن تصير غنيًا أو مشهورًا أو كاملًا. ففي النفير لا يسأل أحد من الأقوى، بل يأتي كل واحد بما في يده."
+     }
+    }
+   ],
+   "discussion": [
+    {
+     "question": {
+      "en": "How would you explain the purpose of life to a classmate who asks you about it?",
+      "ar": "كيف تشرح الغاية من الحياة لزميل يسألك عنها؟"
+     },
+     "hint": {
+      "en": "Look for a personal answer, not a memorized one. Ask what the classmate might find beautiful in it.",
+      "ar": "ابحثوا عن جواب شخصي لا محفوظ، واسألوهم عما قد يراه الزميل جميلًا فيه."
+     }
+    },
+    {
+     "question": {
+      "en": "Can a person be rich and close to Allah? What makes the difference?",
+      "ar": "هل يمكن أن يكون الإنسان غنيًا وقريبًا من الله؟ وما الفارق؟"
+     },
+     "hint": {
+      "en": "How it was earned, whether zakah and rights are paid, and whether it is in the hand or in the heart.",
+      "ar": "طريقة كسبه، وأداء الزكاة والحقوق، وهل المال في اليد أم في القلب."
+     }
+    },
+    {
+     "question": {
+      "en": "What makes someone worth following: talent, numbers or character?",
+      "ar": "ما الذي يجعل الشخص جديرًا بالاقتداء: الموهبة أم عدد المتابعين أم الخلق؟"
+     },
+     "hint": {
+      "en": "You may enjoy a talent without copying a life. The Prophet ﷺ is our complete example.",
+      "ar": "لك أن تُعجب بموهبة دون أن تقلد حياة صاحبها. والنبي ﷺ قدوتنا الكاملة."
+     }
+    },
+    {
+     "question": {
+      "en": "What would you change in our mosque if you had one year and a small budget?",
+      "ar": "ماذا تغير في مسجدنا لو كان لك عام وميزانية صغيرة؟"
+     },
+     "hint": {
+      "en": "Write the ideas down and really pass them on to the board.",
+      "ar": "اكتبوا الأفكار وأوصلوها فعلًا إلى إدارة المسجد."
+     }
+    }
+   ],
+   "activity": {
+    "steps": [
+     {
+      "en": "In Sudan a nafeer is when everyone comes together to finish one family's harvest or house. Plan one here. Write on two slips: \"I am good at...\" and \"It bothers me that...\". Put them all on the floor.",
+      "ar": "النفير في السودان أن يجتمع الناس لإتمام حصاد أسرة أو بناء بيتها. خططوا لنفير هنا. يكتب كل مشارك في ورقتين: «أُحسن...» و«يزعجني أن...»، وتوضع الأوراق كلها على الأرض."
+     },
+     {
+      "en": "Match skills with problems until three possible projects appear. Vote for one.",
+      "ar": "اربطوا المهارات بالمشكلات حتى تظهر ثلاثة مشاريع ممكنة، ثم صوّتوا لواحد."
+     },
+     {
+      "en": "Fill in the plan: what, for whom, when, where, how much, who asks permission.",
+      "ar": "املؤوا الخطة: ماذا، ولمن، ومتى، وأين، وبكم، ومن يطلب الإذن."
+     },
+     {
+      "en": "Give every person a job with a name and a date. Keep it small enough to finish within four weeks.",
+      "ar": "أعطوا كل شخص مهمة باسمه وتاريخها، واجعلوا المشروع صغيرًا يكتمل خلال أربعة أسابيع."
+     },
+     {
+      "en": "Write a letter to yourself: who I want to be in one year, and what I ask Allah for. Seal it. The leader returns it after a year.",
+      "ar": "اكتب رسالة إلى نفسك: من أريد أن أكون بعد سنة، وماذا أسأل الله. أغلقها، ويعيدها القائد بعد سنة."
+     }
+    ],
+    "title": {
+     "en": "Our nafeer",
+     "ar": "نفيرنا"
+    },
+    "close": {
+     "en": "Which was stronger in our project: our skills or our complaints?",
+     "ar": "أيهما كان أقوى في مشروعنا: مهاراتنا أم شكوانا؟"
+    }
+   },
+   "situations": [
+    {
+     "text": {
+      "en": "Friends laugh at your plain phone and your old jacket.",
+      "ar": "يضحك أصدقاؤك من هاتفك البسيط وسترتك القديمة."
+     },
+     "response": {
+      "en": "\"It works, and so does the jacket.\" A light answer shows a rich heart. If the laughing goes on, remember session 3: it is bullying.",
+      "ar": "«الهاتف يعمل، والسترة أيضًا». فالرد الخفيف يدل على غنى القلب. وإن استمر الضحك فتذكر اللقاء الثالث: هذا تنمر."
+     }
+    },
+    {
+     "text": {
+      "en": "You are offered a well-paid job where you would have to serve alcohol.",
+      "ar": "عُرض عليك عمل بأجر جيد، لكنه يتطلب تقديم الخمر."
+     },
+     "response": {
+      "en": "Say no thank you, or ask for another role. Whoever leaves something for Allah will not lose by it. Ask your community for job contacts.",
+      "ar": "اعتذر أو اطلب مهمة أخرى. ومن ترك شيئًا لله لم يخسر. واطلب من مجتمعك المساعدة في إيجاد عمل."
+     }
+    },
+    {
+     "text": {
+      "en": "You offered to help at the mosque and someone said, \"You're too young.\"",
+      "ar": "عرضت المساعدة في المسجد فقال لك أحدهم: «أنت صغير»."
+     },
+     "response": {
+      "en": "Ask for one small task and do it beautifully. Return with a friend and a written idea. Usamah was young too.",
+      "ar": "اطلب مهمة صغيرة وأتقنها، ثم عد مع صديق وفكرة مكتوبة. فقد كان أسامة صغيرًا أيضًا."
+     }
+    },
+    {
+     "text": {
+      "en": "Everyone seems to know what they will become. You have no idea.",
+      "ar": "يبدو أن الجميع يعرف ماذا سيصبح، وأنت لا تعرف."
+     },
+     "response": {
+      "en": "That is normal. Try things, ask people about their work, pray istikharah when you must choose, and be useful in the meantime.",
+      "ar": "هذا طبيعي. جرّب، واسأل الناس عن أعمالهم، وصلِّ الاستخارة عند الاختيار، وكن نافعًا في هذه الأثناء."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "en": "Renew my intention before one ordinary task each day.",
+     "ar": "أجدد نيتي قبل عمل عادي كل يوم."
+    },
+    {
+     "en": "Give away something I like but do not need.",
+     "ar": "أتصدق بشيء أحبه ولا أحتاج إليه."
+    },
+    {
+     "en": "Finish my part of the project by its date.",
+     "ar": "أنجز نصيبي من المشروع في موعده."
+    }
+   ],
+   "lessons": [
+    {
+     "unit": "future",
+     "n": 1,
+     "title": {
+      "en": "Money, brands and looks",
+      "ar": "المال والمظاهر"
+     }
+    },
+    {
+     "unit": "family",
+     "n": 3,
+     "title": {
+      "en": "Finding my place in the mosque",
+      "ar": "مكاني في المسجد"
+     }
+    },
+    {
+     "unit": "family",
+     "n": 5,
+     "title": {
+      "en": "Finding real role models",
+      "ar": "القدوة الحسنة"
+     }
+    },
+    {
+     "unit": "future",
+     "n": 3,
+     "title": {
+      "en": "Why am I here?",
+      "ar": "ما غايتي؟"
+     }
+    }
+   ],
+   "opening": {
+    "verse": {
+     "ref": "51:56",
+     "meaning": {
+      "en": "I created jinn and humankind only to worship Me.",
+      "ar": "الغاية من خلقنا عبادة الله."
+     }
+    }
+   },
+   "care": {
+    "en": "Families differ widely in money. Never ask who can afford what, and make the project free to join. End the series with thanks to each person by name.",
+    "ar": "تختلف الأسر كثيرًا في المال. لا تسألوا من يستطيع أن يدفع، واجعلوا المشاركة في المشروع مجانية. واختموا السلسلة بشكر كل مشارك باسمه."
+   },
+   "challenge": {
+    "en": "Teach a younger child something useful this week: a short surah, a dua or a skill.",
+    "ar": "علّم طفلًا أصغر منك شيئًا نافعًا هذا الأسبوع: سورة قصيرة أو دعاء أو مهارة."
+   },
+   "dua": {
+    "verse": {
+     "ref": "2:201",
+     "meaning": {
+      "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+      "ar": "دعاء يجمع خير الدنيا والآخرة."
+     },
+     "words": [
+      3,
+      14
+     ],
+     "arabic": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ"
+    }
+   }
+  }
+ ]
+}

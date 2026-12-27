@@ -1,6 +1,7 @@
 // Islam for Kids and Muslim Teens: units → lessons → quiz → certificate, like the apps. Each course has its own
 // English/Arabic switch and saves its progress in this browser. Content: data/kids_curriculum.json, data/teens_curriculum.json.
 import { store, isAr, esc, icon, loading, dayKey, shareCanvas, SURAHS, $, $$ } from "./core.js";
+import { circlesCard } from "./circles.js";
 import { loadHafs, ayahEnd, canvasQuranFont, arDigits } from "./script.js";
 
 const txt = (en, ar) => ({ en, ar });
@@ -162,7 +163,7 @@ async function homeView(course) {
       const units_ = units.map((u, i) => `<a class="unit-row" href="#/${course.id}/unit/${u.id}" style="--c:${tint(u)}"><span class="ico">${icon(sym(u.icon))}</span>
         <span class="grow"><b>${esc(k(`${i + 1}. ${u.title.en}`, `${i + 1}. ${u.title.ar}`))}</b><small>${esc(k(u.subtitle.en, u.subtitle.ar))}</small>
         <span class="row">${bar(doneIn(u, p), u.lessons.length)}${starRow(p.stars[u.id] || 0, k)}</span></span></a>`).join("");
-      const teens = course.id === "teens" ? `
+      const teens = course.id === "teens" ? `${circlesCard(!!k("", "1"))}
         <h2>${k("Today's plan", "خطة اليوم")}</h2><div class="card" data-planbox>${planHTML(k)}</div>
         <h2>${k("5 principles to remember", "خمسة مبادئ لا تنسها")}</h2>
         <div class="grid" style="--min:210px">${data.principles.map((x, i) => `<div class="card flat" style="margin:0"><span class="badge-star">${k(i + 1)}</span><b>${esc(k(x.title.en, x.title.ar))}</b><p class="muted small">${esc(k(x.detail.en, x.detail.ar))}</p></div>`).join("")}</div>
@@ -182,6 +183,7 @@ async function homeView(course) {
           <a class="hero-card row grand" href="#/${course.id}/quiz/grand">${icon("trophy")}<span class="grow"><b>${k("Grand Quiz", "الاختبار الكبير")}</b><p>${esc(k(course.grandNote.en, course.grandNote.ar))}</p></span>${starRow(p.stars.grand || 0, k)}</a>
           ${earned(units, p) ? `<a class="btn coral wide" href="#/${course.id}/certificate">${icon("medal")}${k("See my certificate", "شاهد شهادتي")}</a>`
             : `<p class="small muted row">${icon("medal")}<span>${k("Read every lesson and get two stars in each unit quiz to earn your certificate.", "اقرأ كل الدروس واحصل على نجمتين في اختبار كل وحدة لتنال شهادتك.")}</span></p>`}
+          <a class="btn ghost wide" href="#/${course.id}/print/all/all">${icon("scroll")}${k("Print the lessons", "طباعة الدروس")}</a>
           <button class="btn ghost wide" data-share>${icon("image")}${k("Share this section as an image", "شارك هذا القسم كصورة")}</button>
           ${teens}</div>`;
     },
@@ -220,19 +222,16 @@ async function unitView(course, { unit: id }) {
       return `<div class="unit-head" style="--c:${tint(unit)}">${icon(sym(unit.icon))}<p>${esc(k(unit.subtitle.en, unit.subtitle.ar))}</p></div>
         <div class="stack">${unit.lessons.map((l, i) => `<a class="lesson-row" href="#/${course.id}/lesson/${unit.id}/${i + 1}" style="--c:${tint(unit)}"><span class="ico">${icon(sym(l.icon))}</span>
           <span class="grow"><small>${k(`Lesson ${i + 1}`, `الدرس ${i + 1}`)}</small><b>${esc(k(l.title.en, l.title.ar))}</b></span>${p.lessons.includes(l.key) ? `<span class="tick" role="img" aria-label="${k("Finished", "مكتمل")}">${icon("check")}</span>` : icon("chevron-right", "flip")}</a>`).join("")}
-        <a class="lesson-row quiz" href="#/${course.id}/quiz/${unit.id}" style="--c:${tint(unit)}"><span class="ico">${icon("question")}</span><span class="grow"><b>${k(`Unit quiz · ${unit.quiz.length} questions`, `اختبار الوحدة · ${unit.quiz.length} ${unit.quiz.length > 10 ? "سؤالًا" : "أسئلة"}`)}</b></span>${starRow(p.stars[unit.id] || 0, k)}</a></div>`;
+        <a class="lesson-row quiz" href="#/${course.id}/quiz/${unit.id}" style="--c:${tint(unit)}"><span class="ico">${icon("question")}</span><span class="grow"><b>${k(`Unit quiz · ${unit.quiz.length} questions`, `اختبار الوحدة · ${unit.quiz.length} ${unit.quiz.length > 10 ? "سؤالًا" : "أسئلة"}`)}</b></span>${starRow(p.stars[unit.id] || 0, k)}</a></div>
+        <a class="btn ghost wide" href="#/${course.id}/print/${unit.id}/all">${icon("scroll")}${k("Print this unit", "طباعة هذه الوحدة")}</a>`;
     },
   });
 }
 
 // ---------- Lesson ----------
-async function lessonView(course, { unit: id, n }) {
-  const unit = (await content(course)).units.find((u) => u.id === id), i = Number(n) - 1, lesson = unit?.lessons[i];
-  if (!lesson) { location.hash = `#/${course.id}`; return { html: loading() }; }
-  const hafs = await loadHafs();
-  if (!hafs) await deviceVerse(lesson).catch(() => {});
-  const last = i === unit.lessons.length - 1, c = tint(unit), teens = course.id === "teens";
-  const next = last ? `#/${course.id}/quiz/${unit.id}` : `#/${course.id}/lesson/${unit.id}/${i + 2}`;
+/** Everything between a lesson's heading and its buttons; used on screen and on paper. */
+function lessonBody(course, unit, lesson, hafs, k, ar) {
+  const c = tint(unit), teens = course.id === "teens";
   const box = (ic, title, text, color) => `<section class="learn-box" style="--c:${color}">${icon(ic)}<div><h2>${title}</h2><p>${esc(text)}</p></div></section>`;
   const list = (title, items, ic, color, k) => `<section class="learn-box list-box" style="--c:${color}"><div><h2>${title}</h2><ul>${items.map((x) => `<li>${icon(ic)}<span>${esc(k(x.en, x.ar))}</span></li>`).join("")}</ul></div></section>`;
   const quote = (k, ar) => {
@@ -241,11 +240,8 @@ async function lessonView(course, { unit: id, n }) {
     return `<div class="keyverse center"><div class="label">${q.isQuran ? k("From the Quran", "من القرآن") : k("From the Sunnah", "من السنة")}</div>
       <div class="arabic ${q.hafs ? "hafs" : ""}" lang="ar">${esc(q.arabic)}</div><p>${esc(q.meaning)}</p><div class="small muted">${esc(q.source)}</div></div>`;
   };
-  return page(course, {
-    title: (k) => k(lesson.title.en, lesson.title.ar), back: `#/${course.id}/unit/${unit.id}`,
-    draw(k, ar) {
-      const g = (v) => k(v.en, v.ar);
-      const parts = teens ? `
+  const g = (v) => k(v.en, v.ar);
+  const parts = teens ? `
         ${list(k("The challenge", "التحدي"), lesson.signs, "info", TINT.orange, k)}
         ${box("sparkle", k("Understand it", "افهم الأمر"), g(lesson.understand), c)}
         ${quote(k, ar)}
@@ -259,8 +255,21 @@ async function lessonView(course, { unit: id, n }) {
         ${quote(k, ar)}
         ${box("hands", k("Try it!", "جرّب بنفسك!"), g(lesson.activity), TINT.orange)}
         ${box("chat", k("Talk about it", "تحاوروا"), g(lesson.talk), TINT.blue)}`;
+  return `<p class="story">${esc(g(lesson.story))}</p><div class="stack">${parts}</div>`;
+}
+async function lessonView(course, { unit: id, n }) {
+  const unit = (await content(course)).units.find((u) => u.id === id), i = Number(n) - 1, lesson = unit?.lessons[i];
+  if (!lesson) { location.hash = `#/${course.id}`; return { html: loading() }; }
+  const hafs = await loadHafs();
+  if (!hafs) await deviceVerse(lesson).catch(() => {});
+  const last = i === unit.lessons.length - 1, c = tint(unit), teens = course.id === "teens";
+  const next = last ? `#/${course.id}/quiz/${unit.id}` : `#/${course.id}/lesson/${unit.id}/${i + 2}`;
+  return page(course, {
+    title: (k) => k(lesson.title.en, lesson.title.ar), back: `#/${course.id}/unit/${unit.id}`,
+    draw(k, ar) {
       return `<div class="lesson-sub" style="--c:${c}"><span class="ico">${icon(sym(lesson.icon))}</span>${k(`${unit.title.en} · Lesson ${i + 1} of ${unit.lessons.length}`, `${unit.title.ar} · الدرس ${i + 1} من ${unit.lessons.length}`)}</div>
-        <p class="story">${esc(g(lesson.story))}</p><div class="stack">${parts}</div>
+        <a class="btn coral no-print" style="margin:12px 0" href="#/${course.id}/print/${unit.id}/${i + 1}">${icon("scroll")}${k("Print this lesson", "طباعة هذا الدرس")}</a>
+        ${lessonBody(course, unit, lesson, hafs, k, ar)}
         <div class="learn-actions"><a class="btn coral wide" href="${next}" data-done>${last ? k("Done! Start the quiz", "أنهيت! ابدأ الاختبار") : k("Done! Next lesson", "أنهيت! الدرس التالي")}</a>
           ${i > 0 ? `<a class="btn ghost" href="#/${course.id}/lesson/${unit.id}/${i}">${icon("chevron-left", "flip")}${k("Previous", "السابق")}</a>` : ""}
           <button class="btn ghost" data-share>${icon("image")}${k("Share as image", "مشاركة كصورة")}</button></div>`;
@@ -275,6 +284,45 @@ async function lessonView(course, { unit: id, n }) {
             points: (teens ? lesson.solutions : lesson.points).map((x) => k(x.en, x.ar)), quote: evidence(lesson, ar, hafs) });
         }
       });
+    },
+  });
+}
+
+// ---------- Print: one lesson, its unit or the whole section, with the unit quiz and its answers shown or hidden ----------
+function quizOnPaper(unit, k, ar, answers) {
+  const g = (v) => esc(k(v.en, v.ar)), letters = ar ? ["أ", "ب", "ج", "د"] : ["A", "B", "C", "D"];
+  // The right answer comes first in the file: turn the options, always by the same amount, so paper and key agree.
+  const turned = (q, i) => q.options.map((_, j) => q.options[(j + (i * 5 + 1)) % q.options.length]);
+  return `<article class="handout paper-quiz" style="--c:${tint(unit)}"><h2 class="handout-title">${k(`Quiz: ${unit.title.en}`, `اختبار: ${unit.title.ar}`)}</h2>
+    <ol>${unit.quiz.map((q, i) => `<li><b>${g(q.question)}</b><div class="paper-options">${turned(q, i).map((o, j) => `<span>${letters[j]}) ${g(o)}</span>`).join("")}</div></li>`).join("")}</ol>
+    ${answers ? `<div class="answers"><b>${k("Answers", "الإجابات")}</b><ol>${unit.quiz.map((q, i) => `<li><b class="filled">${letters[turned(q, i).indexOf(q.options[0])]}) ${g(q.options[0])}</b><br><small>${g(q.why)}</small></li>`).join("")}</ol></div>` : ""}</article>`;
+}
+async function printView(course, { unit: id, n }) {
+  const { units } = await content(course), whole = id === "all", unit = whole ? units[0] : units.find((u) => u.id === id), at = n === "all" ? 0 : Number(n) - 1;
+  if (!unit?.lessons[at]) { location.hash = `#/${course.id}`; return { html: loading() }; }
+  let scope = whole ? "section" : n === "all" ? "unit" : "lesson";
+  const show = { quiz: scope !== "lesson", answers: true }, hafs = await loadHafs();
+  if (!hafs) await deviceVerse({ verse: {} }).catch(() => {});
+  return page(course, {
+    title: (k) => scope === "lesson" ? k("Print the lesson", "طباعة الدرس") : k("Print the lessons", "طباعة الدروس"),
+    back: whole ? `#/${course.id}` : n === "all" ? `#/${course.id}/unit/${unit.id}` : `#/${course.id}/lesson/${unit.id}/${at + 1}`,
+    draw(k, ar) {
+      const scopes = [...(whole || n === "all" ? [] : [["lesson", k("This lesson", "هذا الدرس")]]), ...(whole ? [] : [["unit", k("The whole unit", "الوحدة كاملة")]]), ["section", k("The whole section", "القسم كاملًا")]];
+      const option = (key, label) => `<label class="print-option"><input type="checkbox" data-show="${key}" ${show[key] ? "checked" : ""}><span>${label}</span></label>`;
+      const sheet = (u, l, i) => `<article class="handout" style="--c:${tint(u)}"><div class="sheet-head"><img src="assets/icon-512.png" alt=""><span>${esc(k(`${course.name.en} · ${u.title.en} · Lesson ${i + 1}`, `${course.name.ar} · ${u.title.ar} · الدرس ${i + 1}`))}</span></div>
+        <h2 class="handout-title">${esc(k(l.title.en, l.title.ar))}</h2>${lessonBody(course, u, l, hafs, k, ar)}</article>`;
+      return `<div class="card no-print print-panel"><b>${k("What should be printed?", "ماذا تريد أن تطبع؟")}</b><div class="chips-row">${scopes.map(([key, label]) => `<button class="chip ${scope === key ? "on" : ""}" data-scope="${key}" aria-pressed="${scope === key}">${label}</button>`).join("")}</div>
+        ${option("quiz", k("Add the unit quiz", "إضافة اختبار الوحدة"))}${show.quiz ? option("answers", k("Show the quiz answers", "إظهار إجابات الاختبار")) : ""}
+        <div><button class="btn coral" data-print>${icon("scroll")}${k("Print or save as PDF", "طباعة أو حفظ PDF")}</button></div></div>
+        ${(scope === "section" ? units : [unit]).map((u) => u.lessons.map((l, i) => scope === "lesson" && i !== at ? "" : sheet(u, l, i)).join("") + (show.quiz ? quizOnPaper(u, k, ar, show.answers) : "")).join("")}`;
+    },
+    bind(root, paint) {
+      root.addEventListener("click", (e) => {
+        if (e.target.closest("[data-print]")) window.print();
+        const chip = e.target.closest("[data-scope]");
+        if (chip) { scope = chip.dataset.scope; if (scope !== "lesson") show.quiz = true; paint(); $(`[data-scope="${scope}"]`, root).focus({ preventScroll: true }); }
+      });
+      root.addEventListener("change", (e) => { const key = e.target.dataset.show; if (key) { show[key] = e.target.checked; paint(); $(`[data-show="${key}"]`, root).focus({ preventScroll: true }); } });
     },
   });
 }
@@ -426,6 +474,6 @@ export function courseTiles() {
 export function learnRoutes(route) {
   for (const c of Object.values(COURSES)) {
     route(`/${c.id}`, () => homeView(c)); route(`/${c.id}/unit/:unit`, (p) => unitView(c, p)); route(`/${c.id}/lesson/:unit/:n`, (p) => lessonView(c, p));
-    route(`/${c.id}/quiz/:unit`, (p) => quizView(c, p)); route(`/${c.id}/certificate`, () => certificateView(c));
+    route(`/${c.id}/quiz/:unit`, (p) => quizView(c, p)); route(`/${c.id}/print/:unit/:n`, (p) => printView(c, p)); route(`/${c.id}/certificate`, () => certificateView(c));
   }
 }
