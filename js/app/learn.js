@@ -2,7 +2,7 @@
 // English/Arabic switch and saves its progress in this browser. Content: data/<kids|youth|teens>_curriculum.json.
 import { store, isAr, esc, icon, loading, dayKey, shareCanvas, SURAHS, $, $$ } from "./core.js";
 import { circlesCard } from "./circles.js";
-import { youthParts, youthState, youthTap } from "./youth.js";
+import { youthParts, youthState, youthTap, kidsExtras } from "./youth.js";
 import { loadHafs, ayahEnd, canvasQuranFont, arDigits } from "./script.js";
 
 const txt = (en, ar) => ({ en, ar });
@@ -21,8 +21,8 @@ const COURSES = {
     id: "youth", file: "data/youth_curriculum.json", icon: "moon", grand: 15,
     name: txt("Islam for Youth", "الإسلام للشباب"),
     hero: txt("Islam for Youth: Ages 13 to 18", "الإسلام للشباب: من 13 إلى 18 سنة"),
-    lead: txt("Big questions, games, choices and weekly missions.", "أسئلة كبيرة وألعاب ومواقف ومهمات أسبوعية."),
-    share: txt("24 interactive lessons with quizzes", "24 درسًا تفاعليًّا مع اختبارات"),
+    lead: txt("Your manual: belief, worship, dealing with people and the Sirah.", "دليلك في العقيدة والعبادات والمعاملات والسيرة."),
+    share: txt("A manual for Muslim teens: 47 interactive lessons", "دليل الشاب المسلم: 47 درسًا تفاعليًّا"),
     grandNote: txt("15 mixed questions from every unit", "15 سؤالًا متنوعًا من كل الوحدات"),
     certificate: txt("who finished every lesson and quiz in Islam for Youth. May Allah fill your heart with faith and make you a key to good!",
       "على إتمام جميع دروس واختبارات الإسلام للشباب. ملأ الله قلبك إيمانًا وجعلك مفتاحًا للخير!"),
@@ -46,7 +46,7 @@ const SYMBOLS = {
   "1.circle.fill": "one", "alarm.fill": "clock", "bag.fill": "bag", "bed.double.fill": "bed", "bird.fill": "bird", "book.closed.fill": "book", "book.fill": "book",
   "books.vertical.fill": "book", "bubble.left.and.exclamationmark.bubble.right.fill": "chat", "bubble.left.fill": "chat", "bubbles.and.sparkles.fill": "drop",
   "building.columns.fill": "columns", "building.fill": "mosque", "checkmark.seal.fill": "medal", "checkmark.shield.fill": "shield", "circle.hexagongrid.fill": "beads",
-  "clock.fill": "clock", "dice.fill": "dice", "door.left.hand.open": "door", "drop.fill": "drop", "exclamationmark.shield.fill": "shield",
+  "clock.fill": "clock", "cloud.rain.fill": "drop", "cross.case.fill": "heart", "dice.fill": "dice", "door.left.hand.open": "door", "drop.fill": "drop", "exclamationmark.shield.fill": "shield",
   "figure.2.and.child.holdinghands": "people", "figure.stand": "person", "figure.walk": "person", "person.fill": "person", "flame.fill": "flame", "fork.knife": "fork", "gift.fill": "gift",
   "globe.europe.africa.fill": "globe", "graduationcap.fill": "cap", "hand.raised.fill": "hands", "hand.wave.fill": "hands", "hands.and.sparkles.fill": "hands",
   "hands.sparkles.fill": "hands", "headphones": "headphones", "heart.circle.fill": "heart", "heart.fill": "heart", "heart.text.square.fill": "heart", "hourglass": "clock",
@@ -265,6 +265,7 @@ function lessonBody(course, unit, lesson, hafs, k, ar, { state = null, answers =
         ${lesson.note ? box("phone", k("Get help now", "اطلب المساعدة الآن"), g(lesson.note), "#c2453d") : ""}` : `
         ${list(k("Remember", "تذكّر"), lesson.points, "fav", c, k)}
         ${quote(k, ar)}
+        ${kidsExtras({ lesson, k, box, tint: TINT, state, answers })}
         ${box("hands", k("Try it!", "جرّب بنفسك!"), g(lesson.activity), TINT.orange)}
         ${box("chat", k("Talk about it", "تحاوروا"), g(lesson.talk), TINT.blue)}`;
   return `<p class="story">${esc(g(lesson.story))}</p><div class="stack">${parts}</div>`;
@@ -274,7 +275,7 @@ async function lessonView(course, { unit: id, n }) {
   if (!lesson) { location.hash = `#/${course.id}`; return { html: loading() }; }
   const hafs = await loadHafs();
   if (!hafs) await deviceVerse(lesson).catch(() => {});
-  const last = i === unit.lessons.length - 1, c = tint(unit), teens = course.id === "teens", state = course.id === "youth" ? youthState(lesson) : null;
+  const last = i === unit.lessons.length - 1, c = tint(unit), teens = course.id === "teens", state = course.id === "youth" ? youthState(lesson) : teens ? null : {};
   const next = last ? `#/${course.id}/quiz/${unit.id}` : `#/${course.id}/lesson/${unit.id}/${i + 2}`;
   return page(course, {
     title: (k) => k(lesson.title.en, lesson.title.ar), back: `#/${course.id}/unit/${unit.id}`,
@@ -294,8 +295,8 @@ async function lessonView(course, { unit: id, n }) {
         if (e.target.closest("[data-share]")) {
           const [k, ar] = langOf(course);
           shareCard({ ar, color: c, icon: sym(lesson.icon), caption: k(`${course.name.en} · ${unit.title.en}`, `${course.name.ar} · ${unit.title.ar}`), title: k(lesson.title.en, lesson.title.ar),
-            listTitle: teens ? k("What Islam teaches you to do", "ماذا يعلّمك الإسلام؟") : state ? k("Big ideas", "أفكار كبيرة") : k("Remember", "تذكّر"),
-            points: (teens ? lesson.solutions : state ? lesson.ideas.map((x) => x.title) : lesson.points).map((x) => k(x.en, x.ar)), quote: evidence(lesson, ar, hafs) });
+            listTitle: teens ? k("What Islam teaches you to do", "ماذا يعلّمك الإسلام؟") : course.id === "youth" ? k("Big ideas", "أفكار كبيرة") : k("Remember", "تذكّر"),
+            points: (teens ? lesson.solutions : course.id === "youth" ? lesson.ideas.map((x) => x.title) : lesson.points).map((x) => k(x.en, x.ar)), quote: evidence(lesson, ar, hafs) });
         }
       });
     },
@@ -326,7 +327,7 @@ async function printView(course, { unit: id, n }) {
       const sheet = (u, l, i) => `<article class="handout" style="--c:${tint(u)}"><div class="sheet-head"><img src="assets/icon-512.png" alt=""><span>${esc(k(`${course.name.en} · ${u.title.en} · Lesson ${i + 1}`, `${course.name.ar} · ${u.title.ar} · الدرس ${i + 1}`))}</span></div>
         <h2 class="handout-title">${esc(k(l.title.en, l.title.ar))}</h2>${lessonBody(course, u, l, hafs, k, ar, { answers: show.answers })}</article>`;
       return `<div class="card no-print print-panel"><b>${k("What should be printed?", "ماذا تريد أن تطبع؟")}</b><div class="chips-row">${scopes.map(([key, label]) => `<button class="chip ${scope === key ? "on" : ""}" data-scope="${key}" aria-pressed="${scope === key}">${label}</button>`).join("")}</div>
-        ${option("quiz", k("Add the unit quiz", "إضافة اختبار الوحدة"))}${show.quiz || course.id === "youth" ? option("answers", course.id === "youth" ? k("Show the answers", "إظهار الإجابات") : k("Show the quiz answers", "إظهار إجابات الاختبار")) : ""}
+        ${option("quiz", k("Add the unit quiz", "إضافة اختبار الوحدة"))}${show.quiz || course.id !== "teens" ? option("answers", course.id !== "teens" ? k("Show the answers", "إظهار الإجابات") : k("Show the quiz answers", "إظهار إجابات الاختبار")) : ""}
         <div><button class="btn coral" data-print>${icon("scroll")}${k("Print or save as PDF", "طباعة أو حفظ PDF")}</button></div></div>
         ${(scope === "section" ? units : [unit]).map((u) => u.lessons.map((l, i) => scope === "lesson" && i !== at ? "" : sheet(u, l, i)).join("") + (show.quiz ? quizOnPaper(u, k, ar, show.answers) : "")).join("")}`;
     },

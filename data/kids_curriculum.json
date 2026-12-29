@@ -55,6 +55,21 @@
       "en": "All praise is for Allah, Lord of all the worlds.",
       "ar": "الحمد كله لله، ربّ جميع المخلوقات."
      }
+    },
+    "more": {
+     "en": "Your heart beats about 100,000 times a day, and you never have to remind it. Allah looks after it for you.",
+     "ar": "يدق قلبك نحو مئة ألف مرة في اليوم دون أن تذكّره، فالله يرعاه لك."
+    },
+    "check": {
+     "text": {
+      "en": "Allah takes care of us even when we sleep.",
+      "ar": "الله يرعانا حتى ونحن نائمون."
+     },
+     "fact": true,
+     "why": {
+      "en": "He never sleeps and never gets tired (2:255).",
+      "ar": "الله لا ينام ولا يتعب (٢:٢٥٥)."
+     }
     }
    },
    {
@@ -99,6 +114,21 @@
      "meaning": {
       "en": "Say: He is Allah, the One. Allah, whom everyone needs. He has no child and no parent, and no one is equal to Him.",
       "ar": "الله واحد، يحتاج إليه كل أحد، لا ولد له ولا والد، ولا مثيل له."
+     }
+    },
+    "more": {
+     "en": "Surah Al-Ikhlas has only four short verses, but the Prophet ﷺ said it equals one third of the Quran (Al-Bukhari).",
+     "ar": "سورة الإخلاص أربع آيات قصيرة، وقال النبي ﷺ إنها تعدل ثلث القرآن (البخاري)."
+    },
+    "check": {
+     "text": {
+      "en": "We can draw a picture of Allah.",
+      "ar": "يمكننا أن نرسم صورة لله."
+     },
+     "fact": false,
+     "why": {
+      "en": "Nothing is like Him, so we don't imagine or draw Him.",
+      "ar": "ليس كمثله شيء، فلا نتخيله ولا نرسمه."
      }
     }
    },
@@ -149,6 +179,21 @@
       "en": "At-Tirmidhi, Ibn Majah",
       "ar": "رواه الترمذي وابن ماجه"
      }
+    },
+    "more": {
+     "en": "We say these words in every adhan, so they travel around the earth all day long without stopping.",
+     "ar": "نقول هذه الكلمات في كل أذان، فهي تدور حول الأرض طوال اليوم بلا توقف."
+    },
+    "check": {
+     "text": {
+      "en": "Someone becomes a Muslim by believing and saying the shahadah.",
+      "ar": "يدخل الإنسان الإسلام إذا آمن ونطق بالشهادتين."
+     },
+     "fact": true,
+     "why": {
+      "en": "It is the first pillar of Islam.",
+      "ar": "هي الركن الأول من أركان الإسلام."
+     }
     }
    },
    {
@@ -193,6 +238,21 @@
      "meaning": {
       "en": "I created jinn and humans only to worship Me.",
       "ar": "خلق الله الجن والإنس ليعبدوه وحده."
+     }
+    },
+    "more": {
+     "en": "A smile is charity too. You can worship Allah with your face!",
+     "ar": "الابتسامة صدقة أيضًا، فيمكنك أن تعبد الله بوجهك!"
+    },
+    "check": {
+     "text": {
+      "en": "Worship happens only in the mosque.",
+      "ar": "العبادة في المسجد فقط."
+     },
+     "fact": false,
+     "why": {
+      "en": "Every good thing you do for Allah is worship, anywhere.",
+      "ar": "كل خير تفعله لله عبادة في أي مكان."
      }
     }
    }
@@ -484,6 +544,21 @@
       "en": "Sahih Muslim (Hadith of Jibreel)",
       "ar": "رواه مسلم (حديث جبريل)"
      }
+    },
+    "more": {
+     "en": "We have two lists: Islam has five pillars that we do, and Iman has six pillars that we believe.",
+     "ar": "عندنا قائمتان: أركان الإسلام خمسة نعملها، وأركان الإيمان ستة نؤمن بها."
+    },
+    "check": {
+     "text": {
+      "en": "The angel Jibreel came looking like a man to teach the people.",
+      "ar": "جاء جبريل في صورة رجل ليعلّم الناس."
+     },
+     "fact": true,
+     "why": {
+      "en": "The companions saw him, and the Prophet ﷺ told them who he was.",
+      "ar": "رآه الصحابة، وأخبرهم النبي ﷺ من هو."
+     }
     }
    },
    {
@@ -533,6 +608,21 @@
       "en": "Sahih Muslim",
       "ar": "رواه مسلم"
      }
+    },
+    "more": {
+     "en": "Angels visit the places where people remember Allah and learn. Your lesson time can be one of them!",
+     "ar": "تزور الملائكة الأماكن التي يُذكر فيها الله ويُتعلم فيها، وقد يكون وقت درسك منها!"
+    },
+    "check": {
+     "text": {
+      "en": "Angels sometimes disobey Allah.",
+      "ar": "تعصي الملائكة الله أحيانًا."
+     },
+     "fact": false,
+     "why": {
+      "en": "They always do what He tells them (66:6).",
+      "ar": "يفعلون دائمًا ما يؤمرون (٦٦:٦)."
+     }
     }
    },
    {
@@ -578,6 +668,21 @@
       "en": "It is We who sent down the Reminder (the Quran), and We will surely guard it.",
       "ar": "أنزل الله القرآن وتكفّل بحفظه."
      }
+    },
+    "more": {
+     "en": "The Quran tells us the names of twenty-five prophets, and there were many more.",
+     "ar": "ذكر القرآن أسماء خمسة وعشرين نبيًّا، وهناك أنبياء كثيرون غيرهم."
+    },
+    "check": {
+     "text": {
+      "en": "We believe in all the prophets, not only one.",
+      "ar": "نؤمن بجميع الأنبياء لا بواحد فقط."
+     },
+     "fact": true,
+     "why": {
+      "en": "They all taught people to worship Allah alone.",
+      "ar": "كلهم علّموا الناس عبادة الله وحده."
+     }
     }
    },
    {
@@ -622,6 +727,21 @@
      "meaning": {
       "en": "Whoever does a speck's weight of good will see it.",
       "ar": "من يعمل خيرًا ولو صغيرًا يجده أمامه."
+     }
+    },
+    "more": {
+     "en": "In Jannah there are things that no eye has ever seen, no ear has ever heard and no one has ever imagined (Al-Bukhari).",
+     "ar": "في الجنة ما لا عين رأت ولا أذن سمعت ولا خطر على قلب بشر (البخاري)."
+    },
+    "check": {
+     "text": {
+      "en": "Someone knows the date of the Last Day.",
+      "ar": "هناك من يعرف موعد يوم القيامة."
+     },
+     "fact": false,
+     "why": {
+      "en": "Only Allah knows it.",
+      "ar": "لا يعلمه إلا الله وحده."
      }
     }
    }
@@ -913,6 +1033,21 @@
       "en": "Abu Dawud, At-Tirmidhi",
       "ar": "رواه أبو داود والترمذي"
      }
+    },
+    "more": {
+     "en": "Muslims have washed their hands and faces many times a day for more than 1,400 years, long before anyone knew about germs.",
+     "ar": "يغسل المسلمون أيديهم ووجوههم مرات كل يوم منذ أكثر من ١٤٠٠ سنة، قبل أن يعرف الناس الجراثيم."
+    },
+    "check": {
+     "text": {
+      "en": "The place where we pray should be clean.",
+      "ar": "ينبغي أن يكون مكان صلاتنا نظيفًا."
+     },
+     "fact": true,
+     "why": {
+      "en": "Clean body, clean clothes, clean place!",
+      "ar": "بدن طاهر وثوب طاهر ومكان طاهر!"
+     }
     }
    },
    {
@@ -966,6 +1101,21 @@
       "en": "When you rise to pray, wash your faces and your arms to the elbows, wipe your heads, and wash your feet to the ankles…",
       "ar": "بيّن الله في هذه الآية أعضاء الوضوء."
      }
+    },
+    "more": {
+     "en": "The Prophet ﷺ made wudu with about two handfuls of water. Turn off the tap between steps!",
+     "ar": "كان النبي ﷺ يتوضأ بماء قليل يملأ الكفين. أغلق الصنبور بين الخطوات!"
+    },
+    "check": {
+     "text": {
+      "en": "It's fine if the heels stay dry.",
+      "ar": "لا بأس أن يبقى العقبان جافين."
+     },
+     "fact": false,
+     "why": {
+      "en": "Water must reach every part, even the heels.",
+      "ar": "يجب أن يصل الماء إلى كل جزء حتى العقبين."
+     }
     }
    },
    {
@@ -1015,6 +1165,21 @@
       "en": "Sahih Muslim",
       "ar": "رواه مسلم"
      }
+    },
+    "more": {
+     "en": "On the Last Day the Prophet ﷺ will know his people by the light on their faces, hands and feet from wudu.",
+     "ar": "يوم القيامة يعرف النبي ﷺ أمته بنور وجوههم وأيديهم وأرجلهم من أثر الوضوء."
+    },
+    "check": {
+     "text": {
+      "en": "If you're not sure your wudu broke, you still have it.",
+      "ar": "إذا شككت في انتقاض وضوئك فأنت على وضوء."
+     },
+     "fact": true,
+     "why": {
+      "en": "We follow what we are sure of.",
+      "ar": "نبني على ما نحن متأكدون منه."
+     }
     }
    },
    {
@@ -1059,6 +1224,21 @@
      "meaning": {
       "en": "Allah wants ease for you, not hardship…",
       "ar": "الله يريد بنا اليسر لا العسر."
+     }
+    },
+    "more": {
+     "en": "Allah made the whole earth clean for us. You could pray in a forest, on a beach or on a mountain!",
+     "ar": "جعل الله الأرض كلها لنا طهورًا، فيمكنك أن تصلي في غابة أو على شاطئ أو فوق جبل!"
+    },
+    "check": {
+     "text": {
+      "en": "Without water we skip the prayer.",
+      "ar": "إذا لم نجد الماء تركنا الصلاة."
+     },
+     "fact": false,
+     "why": {
+      "en": "We make tayammum and pray.",
+      "ar": "نتيمم ونصلي."
      }
     }
    }
@@ -1350,6 +1530,21 @@
       "en": "…Prayer is a duty for the believers at set times.",
       "ar": "الصلاة فريضة لها أوقات محددة."
      }
+    },
+    "more": {
+     "en": "At every moment, somewhere on earth, someone is praying. You are part of a line that never ends.",
+     "ar": "في كل لحظة يوجد من يصلي في مكان ما على الأرض، فأنت في صف لا ينتهي."
+    },
+    "check": {
+     "text": {
+      "en": "Five prayers bring the reward of fifty.",
+      "ar": "للصلوات الخمس أجر خمسين صلاة."
+     },
+     "fact": true,
+     "why": {
+      "en": "It was Allah's gift on the night of the Mi'raj (Al-Bukhari, Muslim).",
+      "ar": "كانت هدية الله ليلة المعراج (البخاري ومسلم)."
+     }
     }
    },
    {
@@ -1403,6 +1598,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "In sujud, seven parts of you touch the ground: forehead with nose, two hands, two knees and two feet.",
+     "ar": "في السجود يلامس الأرض سبعة أعضاء: الجبهة مع الأنف واليدان والركبتان والقدمان."
+    },
+    "check": {
+     "text": {
+      "en": "We can race through the prayer to finish first.",
+      "ar": "يمكننا أن نتسابق في الصلاة لننتهي أولًا."
+     },
+     "fact": false,
+     "why": {
+      "en": "We rest calmly in every position.",
+      "ar": "نطمئن في كل موضع."
+     }
     }
    },
    {
@@ -1447,6 +1657,21 @@
      "meaning": {
       "en": "Successful are the believers: those who are humble and focused in their prayer.",
       "ar": "فاز المؤمنون الخاشعون في صلاتهم."
+     }
+    },
+    "more": {
+     "en": "You are closest to Allah when your forehead is on the ground, so ask Him for something there.",
+     "ar": "أقرب ما تكون إلى الله وأنت ساجد، فاسأله هناك ما تريد."
+    },
+    "check": {
+     "text": {
+      "en": "Thinking about the meaning helps us focus.",
+      "ar": "التفكر في المعنى يساعدنا على الخشوع."
+     },
+     "fact": true,
+     "why": {
+      "en": "Learn what the words mean, one at a time.",
+      "ar": "تعلّم معاني الكلمات واحدة واحدة."
      }
     }
    },
@@ -1496,6 +1721,21 @@
      "source": {
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "Praying together is 27 times better than praying alone (Al-Bukhari, Muslim). Call your family for the next prayer!",
+     "ar": "صلاة الجماعة أفضل من صلاة الفرد بسبع وعشرين درجة (البخاري ومسلم). نادِ أسرتك للصلاة القادمة!"
+    },
+    "check": {
+     "text": {
+      "en": "We can chat during the Friday khutbah.",
+      "ar": "يمكننا أن نتحدث أثناء خطبة الجمعة."
+     },
+     "fact": false,
+     "why": {
+      "en": "We listen quietly, and we don't even say \"shh!\"",
+      "ar": "نستمع بهدوء، ولا نقول حتى: اسكت!"
      }
     }
    }
@@ -1791,6 +2031,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "Think of a tent: the shahadah is the pole in the middle, and the other pillars hold up the sides.",
+     "ar": "تخيل خيمة: الشهادتان عمودها الأوسط، وبقية الأركان تشد أطرافها."
+    },
+    "check": {
+     "text": {
+      "en": "A child can begin practicing prayer before it becomes a duty.",
+      "ar": "يتدرب الطفل على الصلاة قبل أن تجب عليه."
+     },
+     "fact": true,
+     "why": {
+      "en": "We start practicing at about seven.",
+      "ar": "نبدأ التدرب في نحو السابعة."
+     }
     }
    },
    {
@@ -1840,6 +2095,21 @@
       "en": "At-Tirmidhi",
       "ar": "رواه الترمذي"
      }
+    },
+    "more": {
+     "en": "Half a date can be charity! The Prophet ﷺ told us to protect ourselves from the Fire, even with half a date.",
+     "ar": "نصف تمرة قد يكون صدقة! أوصانا النبي ﷺ أن نتقي النار ولو بشق تمرة."
+    },
+    "check": {
+     "text": {
+      "en": "Giving makes you poor.",
+      "ar": "الصدقة تجعلك فقيرًا."
+     },
+     "fact": false,
+     "why": {
+      "en": "Charity does not make wealth smaller (Muslim).",
+      "ar": "ما نقصت صدقة من مال (مسلم)."
+     }
     }
    },
    {
@@ -1885,6 +2155,21 @@
       "en": "You who believe, fasting is prescribed for you, as it was for those before you, so that you may be mindful of Allah.",
       "ar": "شُرع الصيام لنكون من المتقين."
      }
+    },
+    "more": {
+     "en": "Jannah has a special gate named Ar-Rayyan, only for people who fast (Al-Bukhari, Muslim).",
+     "ar": "في الجنة باب خاص اسمه الريّان لا يدخل منه إلا الصائمون (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "If you forget and eat, you keep fasting.",
+      "ar": "إذا نسيت وأكلت فأكمل صومك."
+     },
+     "fact": true,
+     "why": {
+      "en": "Allah fed you and gave you a drink.",
+      "ar": "أطعمك الله وسقاك."
+     }
     }
    },
    {
@@ -1929,6 +2214,21 @@
      "meaning": {
       "en": "…Pilgrimage to the House is a duty people owe to Allah, for whoever is able to make the journey…",
       "ar": "الحج فرض على من يستطيع."
+     }
+    },
+    "more": {
+     "en": "Millions of people from almost every country stand together at Arafah wearing simple clothes. You can't tell who is rich.",
+     "ar": "يقف ملايين الناس من كل البلاد تقريبًا في عرفة بثياب بسيطة، فلا تعرف الغني من الفقير."
+    },
+    "check": {
+     "text": {
+      "en": "Every Muslim must go to Hajj every year.",
+      "ar": "على كل مسلم أن يحج كل سنة."
+     },
+     "fact": false,
+     "why": {
+      "en": "Once in a lifetime, for whoever is able.",
+      "ar": "مرة في العمر لمن استطاع."
      }
     }
    }
@@ -2216,6 +2516,21 @@
       "en": "Did He not find you an orphan and give you shelter?",
       "ar": "آواه الله ورعاه حين كان يتيمًا."
      }
+    },
+    "more": {
+     "en": "He was born in the year when an army with elephants tried to attack the Ka'bah. Look for Surah Al-Fil!",
+     "ar": "وُلد في العام الذي حاول فيه جيش معه فيل أن يهاجم الكعبة. ابحث عن سورة الفيل!"
+    },
+    "check": {
+     "text": {
+      "en": "The Prophet ﷺ was an orphan.",
+      "ar": "كان النبي ﷺ يتيمًا."
+     },
+     "fact": true,
+     "why": {
+      "en": "So he always cared for orphans.",
+      "ar": "ولذلك كان يعتني بالأيتام دائمًا."
+     }
     }
    },
    {
@@ -2260,6 +2575,21 @@
      "meaning": {
       "en": "You truly are of outstanding character.",
       "ar": "مدح الله أخلاق نبيه ﷺ."
+     }
+    },
+    "more": {
+     "en": "Even people who didn't believe in him kept their valuable things with him, because he was so honest.",
+     "ar": "حتى من لم يؤمنوا به كانوا يودعون عنده أشياءهم الثمينة لأمانته."
+    },
+    "check": {
+     "text": {
+      "en": "Being honest is only for grown-ups.",
+      "ar": "الأمانة للكبار فقط."
+     },
+     "fact": false,
+     "why": {
+      "en": "He was honest when he was young too.",
+      "ar": "كان أمينًا منذ صغره."
      }
     }
    },
@@ -2306,6 +2636,21 @@
       "en": "Read in the name of your Lord who created.",
       "ar": "أول آية نزلت من القرآن."
      }
+    },
+    "more": {
+     "en": "The first word that came down was \"Read!\" Learning is loved in Islam.",
+     "ar": "أول كلمة نزلت: «اقرأ!» فالإسلام يحب العلم."
+    },
+    "check": {
+     "text": {
+      "en": "The Quran came down over about 23 years.",
+      "ar": "نزل القرآن في نحو ثلاث وعشرين سنة."
+     },
+     "fact": true,
+     "why": {
+      "en": "It came bit by bit, so people could learn it and live it.",
+      "ar": "نزل شيئًا فشيئًا ليتعلمه الناس ويعملوا به."
+     }
     }
    },
    {
@@ -2351,6 +2696,21 @@
       "en": "…\"Do not be sad; Allah is with us\"…",
       "ar": "قالها النبي ﷺ لصاحبه أبي بكر في الغار."
      }
+    },
+    "more": {
+     "en": "Asma, the daughter of Abu Bakr, tied up the food for the trip with her own belt torn in two.",
+     "ar": "ربطت أسماء بنت أبي بكر طعام الرحلة بنطاقها بعد أن شقته نصفين."
+    },
+    "check": {
+     "text": {
+      "en": "The Prophet ﷺ left without a plan.",
+      "ar": "خرج النبي ﷺ دون خطة."
+     },
+     "fact": false,
+     "why": {
+      "en": "He planned carefully, and then he trusted Allah.",
+      "ar": "خطط جيدًا ثم توكل على الله."
+     }
     }
    },
    {
@@ -2395,6 +2755,21 @@
      "meaning": {
       "en": "We sent you only as a mercy to the worlds.",
       "ar": "أرسله الله رحمة للناس جميعًا."
+     }
+    },
+    "more": {
+     "en": "A boy named Abu Umayr was sad about his little bird. The Prophet ﷺ stopped to ask him about it.",
+     "ar": "حزن طفل اسمه أبو عمير على عصفوره الصغير، فتوقف النبي ﷺ وسأله عنه."
+    },
+    "check": {
+     "text": {
+      "en": "The Prophet ﷺ let his grandsons climb on his back.",
+      "ar": "كان النبي ﷺ يدع حفيديه يركبان على ظهره."
+     },
+     "fact": true,
+     "why": {
+      "en": "He even stayed longer in sujud for them.",
+      "ar": "حتى إنه أطال السجود من أجلهما."
      }
     }
    }
@@ -2686,6 +3061,21 @@
       "en": "Al-Bukhari",
       "ar": "رواه البخاري"
      }
+    },
+    "more": {
+     "en": "You get ten rewards for every single letter you read (At-Tirmidhi). Alif, Lam, Mim is thirty!",
+     "ar": "لك بكل حرف تقرؤه عشر حسنات (الترمذي). فـ«الم» ثلاثون حسنة!"
+    },
+    "check": {
+     "text": {
+      "en": "If I read slowly and make mistakes, I get no reward.",
+      "ar": "إذا قرأت ببطء وأخطأت فلا أجر لي."
+     },
+     "fact": false,
+     "why": {
+      "en": "You get two rewards for trying hard.",
+      "ar": "لك أجران لأنك تجتهد."
+     }
     }
    },
    {
@@ -2730,6 +3120,21 @@
      "meaning": {
       "en": "Guide us to the straight path.",
       "ar": "ندعو الله أن يهدينا إلى طريق الحق."
+     }
+    },
+    "more": {
+     "en": "You say Al-Fatihah at least 17 times a day in your five prayers.",
+     "ar": "تقرأ الفاتحة سبع عشرة مرة على الأقل كل يوم في صلواتك الخمس."
+    },
+    "check": {
+     "text": {
+      "en": "Al-Fatihah is also a dua.",
+      "ar": "الفاتحة دعاء أيضًا."
+     },
+     "fact": true,
+     "why": {
+      "en": "We ask: \"Guide us to the straight path.\"",
+      "ar": "نقول فيها: «اهدنا الصراط المستقيم»."
      }
     }
    },
@@ -2776,6 +3181,21 @@
       "en": "Say: I seek refuge with the Lord of the daybreak.",
       "ar": "نلجأ إلى الله رب الصبح."
      }
+    },
+    "more": {
+     "en": "Every night the Prophet ﷺ recited these three surahs into his hands and wiped them over his body (Al-Bukhari).",
+     "ar": "كان النبي ﷺ يقرأ هذه السور الثلاث في كفيه كل ليلة ويمسح بهما جسده (البخاري)."
+    },
+    "check": {
+     "text": {
+      "en": "A blue bead protects us.",
+      "ar": "الخرزة الزرقاء تحمينا."
+     },
+     "fact": false,
+     "why": {
+      "en": "Only Allah protects us, so we recite and make dua.",
+      "ar": "الله وحده يحمينا، فنقرأ وندعو."
+     }
     }
    },
    {
@@ -2820,6 +3240,21 @@
      "meaning": {
       "en": "Have you not seen how your Lord dealt with the people of the elephant?",
       "ar": "يذكّرنا الله بقصة أصحاب الفيل."
+     }
+    },
+    "more": {
+     "en": "Surah Al-Kawthar is the shortest surah. It has only three verses.",
+     "ar": "سورة الكوثر أقصر سورة في القرآن، وهي ثلاث آيات."
+    },
+    "check": {
+     "text": {
+      "en": "Al-Kawthar is a river in Jannah.",
+      "ar": "الكوثر نهر في الجنة."
+     },
+     "fact": true,
+     "why": {
+      "en": "Allah gave it to our Prophet ﷺ.",
+      "ar": "أعطاه الله لنبينا ﷺ."
      }
     }
    }
@@ -3107,6 +3542,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "This is the first hadith in Sahih Al-Bukhari, one of the most famous hadith books.",
+     "ar": "هذا أول حديث في صحيح البخاري، وهو من أشهر كتب الحديث."
+    },
+    "check": {
+     "text": {
+      "en": "We must say our intention out loud.",
+      "ar": "يجب أن ننطق بالنية بصوت مسموع."
+     },
+     "fact": false,
+     "why": {
+      "en": "It lives in the heart, and Allah knows it.",
+      "ar": "النية في القلب، والله يعلمها."
+     }
     }
    },
    {
@@ -3151,6 +3601,21 @@
      "source": {
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "When you make dua for a friend who is not there, an angel says, \"Ameen, and the same for you!\" (Muslim)",
+     "ar": "إذا دعوت لصديقك وهو غائب قال ملَك: آمين، ولك بمثل! (مسلم)"
+    },
+    "check": {
+     "text": {
+      "en": "Being happy for a friend who wins is part of faith.",
+      "ar": "الفرح لفوز صديقك من الإيمان."
+     },
+     "fact": true,
+     "why": {
+      "en": "You love for him what you love for yourself.",
+      "ar": "تحب له ما تحب لنفسك."
      }
     }
    },
@@ -3197,6 +3662,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "A good word is charity (Al-Bukhari, Muslim). How many can you give today?",
+     "ar": "الكلمة الطيبة صدقة (البخاري ومسلم). كم كلمة طيبة ستقول اليوم؟"
+    },
+    "check": {
+     "text": {
+      "en": "Mean messages don't count, because they are only typing.",
+      "ar": "الرسائل المؤذية لا تُحسب لأنها كتابة فقط."
+     },
+     "fact": false,
+     "why": {
+      "en": "The angels write down what we type too.",
+      "ar": "ما نكتبه مسجل علينا أيضًا."
+     }
     }
    },
    {
@@ -3241,6 +3721,21 @@
      "source": {
       "en": "Sahih Muslim",
       "ar": "رواه مسلم"
+     }
+    },
+    "more": {
+     "en": "Faith has more than sixty branches (Al-Bukhari, Muslim). Picking up a stone from the road is one of them!",
+     "ar": "الإيمان بضع وستون شعبة (البخاري ومسلم)، ومنها أن ترفع حجرًا عن الطريق!"
+    },
+    "check": {
+     "text": {
+      "en": "Picking up broken glass from a path is a good deed.",
+      "ar": "رفع الزجاج المكسور عن الطريق عمل صالح."
+     },
+     "fact": true,
+     "why": {
+      "en": "You protected someone's foot.",
+      "ar": "لقد حميت قدم إنسان."
      }
     }
    }
@@ -3528,6 +4023,21 @@
       "en": "Your Lord has commanded that you worship none but Him, and be good to your parents…",
       "ar": "أمرنا الله بعبادته وبالإحسان إلى الوالدين."
      }
+    },
+    "more": {
+     "en": "A man asked who deserves his best company. The Prophet ﷺ said, \"Your mother\" three times, then \"your father\" (Al-Bukhari, Muslim).",
+     "ar": "سأل رجل: من أحق الناس بحسن صحبتي؟ قال النبي ﷺ: «أمك» ثلاث مرات، ثم «أبوك» (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "It's fine to say \"ugh!\" to my parents.",
+      "ar": "لا بأس أن أقول لوالديّ: أف!"
+     },
+     "fact": false,
+     "why": {
+      "en": "Allah told us not to say even \"uff\" (17:23).",
+      "ar": "نهانا الله حتى عن كلمة «أف» (١٧:٢٣)."
+     }
     }
    },
    {
@@ -3576,6 +4086,21 @@
      "source": {
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ never said bad things about food. If he liked it he ate it, and if not he left it.",
+     "ar": "ما عاب النبي ﷺ طعامًا قط: إن أعجبه أكله، وإلا تركه."
+    },
+    "check": {
+     "text": {
+      "en": "If you forget Bismillah, you can say it in the middle.",
+      "ar": "إذا نسيت البسملة يمكنك أن تقولها أثناء الأكل."
+     },
+     "fact": true,
+     "why": {
+      "en": "Say: Bismillahi awwalahu wa akhirah.",
+      "ar": "قل: بسم الله أوله وآخره."
      }
     }
    },
@@ -3626,6 +4151,21 @@
       "en": "Sahih Muslim",
       "ar": "رواه مسلم"
      }
+    },
+    "more": {
+     "en": "Salam means peace. Each greeting can bring you ten, twenty or thirty rewards (Abu Dawud, At-Tirmidhi).",
+     "ar": "السلام معناه الأمان، وتحيتك قد تكسبك عشر حسنات أو عشرين أو ثلاثين (أبو داود والترمذي)."
+    },
+    "check": {
+     "text": {
+      "en": "We say salam only to people we know.",
+      "ar": "نسلّم على من نعرفه فقط."
+     },
+     "fact": false,
+     "why": {
+      "en": "We greet those we know and those we don't.",
+      "ar": "نسلّم على من نعرف ومن لا نعرف."
+     }
     }
    },
    {
@@ -3675,6 +4215,21 @@
       "en": "Al-Bukhari",
       "ar": "رواه البخاري"
      }
+    },
+    "more": {
+     "en": "When someone sneezes and says \"Alhamdulillah,\" we answer \"Yarhamuk Allah\": may Allah have mercy on you.",
+     "ar": "إذا عطس أحد وقال: الحمد لله، نقول له: يرحمك الله."
+    },
+    "check": {
+     "text": {
+      "en": "We cover our mouth when we yawn.",
+      "ar": "نغطي فمنا عند التثاؤب."
+     },
+     "fact": true,
+     "why": {
+      "en": "The Prophet ﷺ taught us to.",
+      "ar": "علّمنا النبي ﷺ ذلك."
+     }
     }
    },
    {
@@ -3723,6 +4278,21 @@
      "source": {
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "A person was forgiven for giving water to a thirsty dog (Al-Bukhari, Muslim).",
+     "ar": "غفر الله لإنسان لأنه سقى كلبًا عطشان (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "It's fun to scare a cat.",
+      "ar": "إخافة القطة لعبة ممتعة."
+     },
+     "fact": false,
+     "why": {
+      "en": "Animals feel fear and pain, and we will be asked about them.",
+      "ar": "الحيوان يخاف ويتألم، وسنُسأل عنه."
      }
     }
    }
@@ -4014,6 +4584,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "Truth leads to goodness, and goodness leads to Jannah (Al-Bukhari, Muslim). One true word can start the trip!",
+     "ar": "الصدق يهدي إلى البر، والبر يهدي إلى الجنة (البخاري ومسلم). كلمة صادقة واحدة قد تبدأ الرحلة!"
+    },
+    "check": {
+     "text": {
+      "en": "A lie to make friends laugh is fine.",
+      "ar": "الكذب لإضحاك الأصدقاء لا بأس به."
+     },
+     "fact": false,
+     "why": {
+      "en": "We can joke, but only with the truth.",
+      "ar": "نمزح ولا نقول إلا حقًّا."
+     }
     }
    },
    {
@@ -4058,6 +4643,21 @@
      "meaning": {
       "en": "…If you are thankful, I will surely give you more…",
       "ar": "الشكر يزيد النعم."
+     }
+    },
+    "more": {
+     "en": "Allah says He is with the patient (2:153). You are never alone in a hard time.",
+     "ar": "قال الله إنه مع الصابرين (٢:١٥٣)، فلست وحدك في الشدة أبدًا."
+    },
+    "check": {
+     "text": {
+      "en": "Even the Prophet ﷺ cried when he was sad.",
+      "ar": "حتى النبي ﷺ بكى حين حزن."
+     },
+     "fact": true,
+     "why": {
+      "en": "Tears are a mercy.",
+      "ar": "الدموع رحمة."
      }
     }
    },
@@ -4108,6 +4708,21 @@
       "en": "Abu Dawud, At-Tirmidhi",
       "ar": "رواه أبو داود والترمذي"
      }
+    },
+    "more": {
+     "en": "A woman used to clean the mosque. When she died, the Prophet ﷺ asked about her and went to pray for her (Al-Bukhari, Muslim).",
+     "ar": "كانت امرأة تنظف المسجد، فلما ماتت سأل عنها النبي ﷺ وذهب يصلي عليها (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Important people don't need to help with small jobs.",
+      "ar": "المهمون لا يحتاجون إلى القيام بالأعمال الصغيرة."
+     },
+     "fact": false,
+     "why": {
+      "en": "The Prophet ﷺ helped with the work at home.",
+      "ar": "كان النبي ﷺ يساعد في أعمال البيت."
+     }
     }
    },
    {
@@ -4157,6 +4772,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "The Prophet ﷺ said the strong person isn't the one who wins at wrestling, but the one who controls himself when angry (Al-Bukhari, Muslim).",
+     "ar": "قال النبي ﷺ: ليس الشديد من يصرع الناس، بل من يملك نفسه عند الغضب (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Sitting down can help you calm down.",
+      "ar": "الجلوس يساعدك على الهدوء."
+     },
+     "fact": true,
+     "why": {
+      "en": "It is advice from the Prophet ﷺ.",
+      "ar": "هذه نصيحة النبي ﷺ."
+     }
     }
    },
    {
@@ -4201,6 +4831,21 @@
      "meaning": {
       "en": "You who believe, let no people mock others, who may be better than them…",
       "ar": "نهانا الله عن السخرية من الناس."
+     }
+    },
+    "more": {
+     "en": "If you do a bad deed, follow it with a good one and it will wipe it away (At-Tirmidhi). Like an eraser!",
+     "ar": "إذا أخطأت فأتبع السيئة حسنة تمحها (الترمذي)، كالممحاة!"
+    },
+    "check": {
+     "text": {
+      "en": "Backbiting is fine if it's true.",
+      "ar": "الغيبة جائزة إن كان الكلام صحيحًا."
+     },
+     "fact": false,
+     "why": {
+      "en": "If it's true, it's backbiting. If it's false, it's even worse.",
+      "ar": "إن كان صحيحًا فهو غيبة، وإن كان كذبًا فهو أسوأ."
      }
     }
    }
@@ -4496,6 +5141,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "Two sentences are light on the tongue and heavy on the scale: Subhan Allahi wa bihamdih, Subhan Allahil-Azim (Al-Bukhari, Muslim).",
+     "ar": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان: سبحان الله وبحمده، سبحان الله العظيم (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "You can make dhikr while walking to school.",
+      "ar": "يمكنك أن تذكر الله وأنت تمشي إلى المدرسة."
+     },
+     "fact": true,
+     "why": {
+      "en": "Anywhere clean and any time.",
+      "ar": "في أي مكان نظيف وأي وقت."
+     }
     }
    },
    {
@@ -4540,6 +5200,21 @@
      "source": {
       "en": "Al-Bukhari",
       "ar": "رواه البخاري"
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ slept early and got up before dawn to pray.",
+     "ar": "كان النبي ﷺ ينام مبكرًا ويقوم قبل الفجر ليصلي."
+    },
+    "check": {
+     "text": {
+      "en": "Bad dreams mean something bad will happen.",
+      "ar": "الحلم المخيف يعني أن شرًّا سيقع."
+     },
+     "fact": false,
+     "why": {
+      "en": "Seek refuge in Allah, turn to your other side, and it won't harm you (Muslim).",
+      "ar": "استعذ بالله وانقلب على جنبك الآخر ولن يضرك (مسلم)."
      }
     }
    },
@@ -4590,6 +5265,21 @@
       "en": "Abu Dawud, At-Tirmidhi",
       "ar": "رواه أبو داود والترمذي"
      }
+    },
+    "more": {
+     "en": "We have duas for almost everything: eating, dressing, riding, rain and even looking at the new moon.",
+     "ar": "لدينا أدعية لكل شيء تقريبًا: الأكل واللبس والركوب والمطر وحتى رؤية الهلال."
+    },
+    "check": {
+     "text": {
+      "en": "We enter the bathroom with the left foot.",
+      "ar": "ندخل الحمام بالرجل اليسرى."
+     },
+     "fact": true,
+     "why": {
+      "en": "And we come out with the right.",
+      "ar": "ونخرج باليمنى."
+     }
     }
    },
    {
@@ -4639,6 +5329,21 @@
       "en": "Al-Bukhari and Muslim",
       "ar": "متفق عليه"
      }
+    },
+    "more": {
+     "en": "The first person to call the adhan was Bilal, because his voice was beautiful and strong.",
+     "ar": "أول من رفع الأذان بلال، لأن صوته كان جميلًا وقويًّا."
+    },
+    "check": {
+     "text": {
+      "en": "During the adhan we turn the TV up.",
+      "ar": "نرفع صوت التلفاز وقت الأذان."
+     },
+     "fact": false,
+     "why": {
+      "en": "We listen and repeat the words.",
+      "ar": "نستمع ونردد الكلمات."
+     }
     }
    },
    {
@@ -4683,6 +5388,21 @@
      "meaning": {
       "en": "When My servants ask you about Me, I am near: I answer the caller when he calls on Me…",
       "ar": "الله قريب يجيب من دعاه."
+     }
+    },
+    "more": {
+     "en": "You can make dua in English, Arabic or any language. Allah understands them all.",
+     "ar": "يمكنك أن تدعو بالعربية أو الإنجليزية أو أي لغة، فالله يعلمها كلها."
+    },
+    "check": {
+     "text": {
+      "en": "Allah may give us something better than what we asked for.",
+      "ar": "قد يعطينا الله خيرًا مما طلبنا."
+     },
+     "fact": true,
+     "why": {
+      "en": "He knows what is best for us.",
+      "ar": "هو أعلم بما ينفعنا."
      }
     }
    }
@@ -4910,6 +5630,2611 @@
     "why": {
      "en": "They are loved by the Most Merciful.",
      "ar": "وهما حبيبتان إلى الرحمن."
+    }
+   }
+  ]
+ },
+ {
+  "id": "names",
+  "icon": "sparkle",
+  "tint": "gold",
+  "title": {
+   "en": "Allah's Beautiful Names",
+   "ar": "أسماء الله الحسنى"
+  },
+  "subtitle": {
+   "en": "Names that help me know my Lord",
+   "ar": "أسماء تعرّفني بربي"
+  },
+  "lessons": [
+   {
+    "id": "merciful",
+    "icon": "heart.fill",
+    "title": {
+     "en": "Ar-Rahman, the Most Merciful",
+     "ar": "الرحمن الرحيم"
+    },
+    "story": {
+     "en": "A mother bird flies all day to feed her chicks. She never says, \"I'm tired of you.\" Allah put that mercy in her heart! All the mercy you see in the world is one part out of a hundred. Allah kept ninety-nine parts for the Last Day.",
+     "ar": "تطير أم العصافير طول النهار لتطعم فراخها، ولا تقول أبدًا: مللت منكم. الله هو الذي وضع الرحمة في قلبها! وكل الرحمة التي تراها في الدنيا جزء واحد من مئة، وعند الله تسعة وتسعون جزءًا ليوم القيامة."
+    },
+    "points": [
+     {
+      "en": "Allah is more merciful to us than our own mothers.",
+      "ar": "الله أرحم بنا من أمهاتنا."
+     },
+     {
+      "en": "We start with \"Bismillahir-Rahmanir-Rahim\".",
+      "ar": "نبدأ بـ«بسم الله الرحمن الرحيم»."
+     },
+     {
+      "en": "When we make a mistake, we say sorry to Allah and He loves to forgive.",
+      "ar": "إذا أخطأنا استغفرنا الله، وهو يحب أن يغفر."
+     },
+     {
+      "en": "Merciful people are shown mercy.",
+      "ar": "من يرحم الناس يرحمه الله."
+     }
+    ],
+    "activity": {
+     "en": "Do something gentle for an animal, a plant or a small child.",
+     "ar": "افعل شيئًا رحيمًا لحيوان أو نبتة أو طفل صغير."
+    },
+    "talk": {
+     "en": "Who shows you mercy every day?",
+     "ar": "من يرحمك كل يوم؟"
+    },
+    "hadith": {
+     "arabic": "الراحمون يرحمهم الرحمن",
+     "meaning": {
+      "en": "The merciful are shown mercy by the Most Merciful.",
+      "ar": "من كان رحيمًا رحمه الله."
+     },
+     "source": {
+      "en": "Abu Dawud, At-Tirmidhi",
+      "ar": "رواه أبو داود والترمذي"
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ once saw a mother hug her lost child. He told his companions that Allah is more merciful to us than she is to her child (Al-Bukhari, Muslim).",
+     "ar": "رأى النبي ﷺ أمًّا تضم طفلها بعد أن وجدته، فأخبر أصحابه أن الله أرحم بنا منها بولدها (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Allah won't forgive a big mistake.",
+      "ar": "لا يغفر الله الخطأ الكبير."
+     },
+     "fact": false,
+     "why": {
+      "en": "He forgives everyone who turns back to Him.",
+      "ar": "يغفر لكل من تاب إليه."
+     }
+    }
+   },
+   {
+    "id": "creator",
+    "icon": "leaf.fill",
+    "title": {
+     "en": "Al-Khaliq, the Creator",
+     "ar": "الخالق"
+    },
+    "story": {
+     "en": "Press your finger on a glass and look closely. Those tiny lines belong only to you! Billions of people live on earth and each one has a different fingerprint. Allah is Al-Khaliq, the Creator, and Al-Musawwir, who gives everything its shape.",
+     "ar": "اضغط بإصبعك على كوب زجاجي وانظر جيدًا. هذه الخطوط الصغيرة لك وحدك! على الأرض مليارات الناس، ولكل واحد بصمة مختلفة. الله هو الخالق، وهو المصوّر الذي أعطى كل شيء شكله."
+    },
+    "points": [
+     {
+      "en": "Allah creates from nothing. People only make things from what He created.",
+      "ar": "الله يخلق من العدم، والناس يصنعون مما خلق."
+     },
+     {
+      "en": "Nobody was made by mistake.",
+      "ar": "لا أحد خُلق بالخطأ."
+     },
+     {
+      "en": "We don't laugh at how someone looks: Allah made them.",
+      "ar": "لا نسخر من شكل أحد، فالله خلقه."
+     },
+     {
+      "en": "We take care of what Allah made.",
+      "ar": "نحافظ على ما خلقه الله."
+     }
+    ],
+    "activity": {
+     "en": "Make fingerprints of your whole family on paper and compare them.",
+     "ar": "اصنع بصمات لأفراد أسرتك على ورقة وقارن بينها."
+    },
+    "talk": {
+     "en": "What do you like about the way Allah made you?",
+     "ar": "ما الذي تحبه في خلق الله لك؟"
+    },
+    "verse": {
+     "ref": "95:4",
+     "meaning": {
+      "en": "We created humans in the best form.",
+      "ar": "خلق الله الإنسان في أجمل صورة."
+     }
+    },
+    "more": {
+     "en": "No two snowflakes, leaves or people are exactly the same.",
+     "ar": "لا تتطابق ندفتا ثلج ولا ورقتا شجر ولا إنسانان تمامًا."
+    },
+    "check": {
+     "text": {
+      "en": "People can only make things from what Allah created.",
+      "ar": "لا يصنع الناس شيئًا إلا مما خلقه الله."
+     },
+     "fact": true,
+     "why": {
+      "en": "A table comes from a tree, and Allah made the tree.",
+      "ar": "الطاولة من شجرة، والله خلق الشجرة."
+     }
+    }
+   },
+   {
+    "id": "hears-sees",
+    "icon": "speaker.wave.3.fill",
+    "title": {
+     "en": "He hears and sees everything",
+     "ar": "السميع البصير"
+    },
+    "story": {
+     "en": "On a dark night, a tiny black ant walks on a black rock. You can't see it. You can't hear it. Allah can! He hears it, He sees it, and He knows where it is going. So He surely hears you when you whisper a dua under your blanket.",
+     "ar": "في ليلة مظلمة تمشي نملة سوداء صغيرة على صخرة سوداء. لا تراها ولا تسمعها، لكن الله يسمعها ويراها ويعلم إلى أين تذهب. فهو يسمعك حين تهمس بالدعاء تحت غطائك."
+    },
+    "points": [
+     {
+      "en": "As-Sami' hears every voice, even a whisper.",
+      "ar": "السميع يسمع كل صوت ولو كان همسًا."
+     },
+     {
+      "en": "Al-Basir sees everything, even in the dark.",
+      "ar": "البصير يرى كل شيء ولو في الظلام."
+     },
+     {
+      "en": "Al-Alim knows what is in our hearts.",
+      "ar": "العليم يعلم ما في قلوبنا."
+     },
+     {
+      "en": "So we do good even when we are alone.",
+      "ar": "لذلك نفعل الخير حتى ونحن وحدنا."
+     }
+    ],
+    "activity": {
+     "en": "Whisper a dua tonight that only Allah can hear.",
+     "ar": "اهمس الليلة بدعاء لا يسمعه إلا الله."
+    },
+    "talk": {
+     "en": "How does it help to know Allah sees you when you are scared?",
+     "ar": "كيف يساعدك أن تعلم أن الله يراك حين تخاف؟"
+    },
+    "verse": {
+     "ref": "20:46",
+     "meaning": {
+      "en": "Allah told Musa and Harun: Do not be afraid. I am with you both; I hear and I see.",
+      "ar": "طمأن الله موسى وهارون بأنه معهما يسمع ويرى."
+     }
+    },
+    "more": {
+     "en": "Yunus made dua from inside a whale, in the dark under the sea, and Allah heard him.",
+     "ar": "دعا يونس من بطن الحوت في الظلام تحت البحر، فسمعه الله."
+    },
+    "check": {
+     "text": {
+      "en": "Allah can't see me if I hide.",
+      "ar": "لا يراني الله إذا اختبأت."
+     },
+     "fact": false,
+     "why": {
+      "en": "He sees everything, everywhere.",
+      "ar": "يرى كل شيء في كل مكان."
+     }
+    }
+   },
+   {
+    "id": "provider-healer",
+    "icon": "cross.case.fill",
+    "title": {
+     "en": "He gives and He heals",
+     "ar": "الرزاق الشافي"
+    },
+    "story": {
+     "en": "Mama puts soup on the table. Who made the soup? Mama! But who made the carrots grow? Who sent the rain? Who gave Mama her strong hands? Allah is Ar-Razzaq, who gives food to every creature, from the whale to the worm. And when we are sick, He is the One who heals.",
+     "ar": "وضعت أمي الحساء على المائدة. من صنعه؟ أمي! لكن من أنبت الجزر؟ ومن أنزل المطر؟ ومن أعطى أمي يديها القويتين؟ الله هو الرزاق الذي يرزق كل مخلوق من الحوت إلى الدودة. وإذا مرضنا فهو الذي يشفينا."
+    },
+    "points": [
+     {
+      "en": "Every bite is a gift from Allah.",
+      "ar": "كل لقمة هدية من الله."
+     },
+     {
+      "en": "We work and ask, and Allah provides.",
+      "ar": "نعمل وندعو، والله يرزق."
+     },
+     {
+      "en": "We take medicine, and Allah is the One who heals.",
+      "ar": "نأخذ الدواء، والله هو الشافي."
+     },
+     {
+      "en": "We visit the sick and make dua for them.",
+      "ar": "نزور المريض وندعو له."
+     }
+    ],
+    "activity": {
+     "en": "Follow one food back to where it began, like bread to wheat to rain.",
+     "ar": "تتبّع طعامًا حتى أصله: الخبز ثم القمح ثم المطر."
+    },
+    "talk": {
+     "en": "What food are you most thankful for?",
+     "ar": "ما الطعام الذي تشكر الله عليه أكثر؟"
+    },
+    "verse": {
+     "ref": "26:80",
+     "meaning": {
+      "en": "Ibrahim said: And when I am sick, He is the One who heals me.",
+      "ar": "قال إبراهيم إن الله هو الذي يشفيه إذا مرض."
+     }
+    },
+    "more": {
+     "en": "When you visit a sick person, thousands of angels pray for you (At-Tirmidhi).",
+     "ar": "إذا زرت مريضًا دعا لك ألوف الملائكة (الترمذي)."
+    },
+    "check": {
+     "text": {
+      "en": "Taking medicine and making dua go together.",
+      "ar": "الدواء والدعاء يجتمعان."
+     },
+     "fact": true,
+     "why": {
+      "en": "The Prophet ﷺ told us to use medicine.",
+      "ar": "أمرنا النبي ﷺ بالتداوي."
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "question": {
+     "en": "What does Ar-Rahman mean?",
+     "ar": "ما معنى الرحمن؟"
+    },
+    "options": [
+     {
+      "en": "The Most Merciful",
+      "ar": "واسع الرحمة"
+     },
+     {
+      "en": "The Strong",
+      "ar": "القوي"
+     },
+     {
+      "en": "The King",
+      "ar": "الملك"
+     },
+     {
+      "en": "The First",
+      "ar": "الأول"
+     }
+    ],
+    "why": {
+     "en": "We say it in every Bismillah.",
+     "ar": "نقوله في كل بسملة."
+    }
+   },
+   {
+    "question": {
+     "en": "Which name means the Creator?",
+     "ar": "أيّ اسم معناه الذي خلق كل شيء؟"
+    },
+    "options": [
+     {
+      "en": "Al-Khaliq",
+      "ar": "الخالق"
+     },
+     {
+      "en": "As-Sami'",
+      "ar": "السميع"
+     },
+     {
+      "en": "Al-Ghafur",
+      "ar": "الغفور"
+     },
+     {
+      "en": "Al-Malik",
+      "ar": "الملك"
+     }
+    ],
+    "why": {
+     "en": "He creates from nothing.",
+     "ar": "يخلق من العدم."
+    }
+   },
+   {
+    "question": {
+     "en": "Can Allah hear a dua you only whisper?",
+     "ar": "هل يسمع الله دعاء تهمس به؟"
+    },
+    "options": [
+     {
+      "en": "Yes, He hears everything",
+      "ar": "نعم، يسمع كل شيء"
+     },
+     {
+      "en": "Only if you shout",
+      "ar": "إذا صرخت فقط"
+     },
+     {
+      "en": "Only in the mosque",
+      "ar": "في المسجد فقط"
+     },
+     {
+      "en": "Only on Friday",
+      "ar": "يوم الجمعة فقط"
+     }
+    ],
+    "why": {
+     "en": "He is As-Sami', the All-Hearing.",
+     "ar": "هو السميع."
+    }
+   },
+   {
+    "question": {
+     "en": "Who heals us when we are sick?",
+     "ar": "من يشفينا إذا مرضنا؟"
+    },
+    "options": [
+     {
+      "en": "Allah",
+      "ar": "الله"
+     },
+     {
+      "en": "Only the medicine",
+      "ar": "الدواء وحده"
+     },
+     {
+      "en": "Nobody",
+      "ar": "لا أحد"
+     },
+     {
+      "en": "A lucky charm",
+      "ar": "تميمة الحظ"
+     }
+    ],
+    "why": {
+     "en": "We take medicine and trust Allah.",
+     "ar": "نأخذ الدواء ونتوكل على الله."
+    }
+   },
+   {
+    "question": {
+     "en": "How many parts of mercy did Allah keep for the Last Day?",
+     "ar": "كم جزءًا من الرحمة ادخره الله ليوم القيامة؟"
+    },
+    "options": [
+     {
+      "en": "Ninety-nine",
+      "ar": "تسعة وتسعون"
+     },
+     {
+      "en": "One",
+      "ar": "واحد"
+     },
+     {
+      "en": "Ten",
+      "ar": "عشرة"
+     },
+     {
+      "en": "Fifty",
+      "ar": "خمسون"
+     }
+    ],
+    "why": {
+     "en": "One part is shared by all creatures here (Al-Bukhari, Muslim).",
+     "ar": "وجزء واحد تتراحم به المخلوقات (البخاري ومسلم)."
+    }
+   },
+   {
+    "question": {
+     "en": "Someone laughs at a child's looks. What do we remember?",
+     "ar": "سخر أحدهم من شكل طفل. ماذا نتذكر؟"
+    },
+    "options": [
+     {
+      "en": "Allah made him in the best form",
+      "ar": "الله خلقه في أحسن صورة"
+     },
+     {
+      "en": "It's only fun",
+      "ar": "هذا مزاح فقط"
+     },
+     {
+      "en": "We join in",
+      "ar": "نشاركه"
+     },
+     {
+      "en": "Looks matter most",
+      "ar": "الشكل أهم شيء"
+     }
+    ],
+    "why": {
+     "en": "Laughing at the creation is not good manners with the Creator.",
+     "ar": "السخرية من الخلق سوء أدب مع الخالق."
+    }
+   },
+   {
+    "question": {
+     "en": "Which name means He gives food to every creature?",
+     "ar": "أيّ اسم معناه الذي يعطي كل مخلوق رزقه؟"
+    },
+    "options": [
+     {
+      "en": "Ar-Razzaq",
+      "ar": "الرزاق"
+     },
+     {
+      "en": "Al-Basir",
+      "ar": "البصير"
+     },
+     {
+      "en": "Al-Wahid",
+      "ar": "الواحد"
+     },
+     {
+      "en": "As-Salam",
+      "ar": "السلام"
+     }
+    ],
+    "why": {
+     "en": "From the whale to the worm!",
+     "ar": "من الحوت إلى الدودة!"
+    }
+   },
+   {
+    "question": {
+     "en": "What do we do with Allah's beautiful names?",
+     "ar": "ماذا نفعل بأسماء الله الحسنى؟"
+    },
+    "options": [
+     {
+      "en": "Learn them and call on Him by them",
+      "ar": "نتعلمها وندعوه بها"
+     },
+     {
+      "en": "Use them for jokes",
+      "ar": "نستعملها في المزاح"
+     },
+     {
+      "en": "Forget them",
+      "ar": "ننساها"
+     },
+     {
+      "en": "Say them only in Ramadan",
+      "ar": "نقولها في رمضان فقط"
+     }
+    ],
+    "why": {
+     "en": "Surah Al-A'raf, verse 180, tells us to call on Him by them.",
+     "ar": "أمرنا الله أن ندعوه بها في سورة الأعراف، الآية ١٨٠."
+    }
+   }
+  ]
+ },
+ {
+  "id": "prophets",
+  "icon": "map.fill",
+  "tint": "teal",
+  "title": {
+   "en": "Stories of the Prophets",
+   "ar": "قصص الأنبياء"
+  },
+  "subtitle": {
+   "en": "Six adventures and what they teach",
+   "ar": "ست قصص وما نتعلمه منها"
+  },
+  "lessons": [
+   {
+    "id": "adam",
+    "icon": "leaf.fill",
+    "title": {
+     "en": "Adam: the first human",
+     "ar": "آدم: أول إنسان"
+    },
+    "story": {
+     "en": "Allah made Adam from clay and taught him the names of things. He and his wife Hawwa lived in a beautiful garden. They could eat from everything except one tree. Shaytan tricked them and they ate from it. Did they make excuses? No! They said, \"Our Lord, we have wronged ourselves.\" And Allah forgave them.",
+     "ar": "خلق الله آدم من طين، وعلّمه الأسماء كلها. وعاش مع زوجته حواء في جنة جميلة، يأكلان من كل شيء إلا شجرة واحدة. فخدعهما الشيطان فأكلا منها. هل اختلقا الأعذار؟ لا! بل قالا: ربنا ظلمنا أنفسنا. فغفر الله لهما."
+    },
+    "points": [
+     {
+      "en": "All people are one family, from Adam and Hawwa.",
+      "ar": "الناس كلهم أسرة واحدة من آدم وحواء."
+     },
+     {
+      "en": "Everyone makes mistakes.",
+      "ar": "كل الناس يخطئون."
+     },
+     {
+      "en": "The best ones say sorry quickly.",
+      "ar": "وخيرهم من يتوب سريعًا."
+     },
+     {
+      "en": "Iblis was proud and refused to obey. Pride is his way, not ours.",
+      "ar": "إبليس تكبّر وعصى، والكبر طريقه لا طريقنا."
+     }
+    ],
+    "activity": {
+     "en": "Learn Adam's dua and say it when you make a mistake.",
+     "ar": "احفظ دعاء آدم وقله حين تخطئ."
+    },
+    "talk": {
+     "en": "Is it hard to say \"I was wrong\"? Why?",
+     "ar": "هل يصعب عليك أن تقول: أخطأت؟ لماذا؟"
+    },
+    "verse": {
+     "ref": "7:23",
+     "meaning": {
+      "en": "They said: Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will surely be among the losers.",
+      "ar": "دعاء آدم وحواء حين اعترفا بخطئهما."
+     }
+    },
+    "more": {
+     "en": "When Adam sneezed, he said \"Alhamdulillah,\" and Allah answered him with mercy (At-Tirmidhi).",
+     "ar": "عطس آدم فقال: الحمد لله، فأجابه الله بالرحمة (الترمذي)."
+    },
+    "check": {
+     "text": {
+      "en": "Shaytan is our friend.",
+      "ar": "الشيطان صديقنا."
+     },
+     "fact": false,
+     "why": {
+      "en": "He is our clear enemy, so we don't listen to him.",
+      "ar": "هو عدونا الواضح، فلا نطيعه."
+     }
+    }
+   },
+   {
+    "id": "nuh",
+    "icon": "cloud.rain.fill",
+    "title": {
+     "en": "Nuh and the great ship",
+     "ar": "نوح والسفينة العظيمة"
+    },
+    "story": {
+     "en": "Nuh called his people to Allah for 950 years! Most of them laughed. Then Allah told him to build a huge ship, far from any sea. They laughed even more. But the rain came down, and water burst from the ground. The believers were safe on board, with animals two by two.",
+     "ar": "دعا نوح قومه إلى الله تسعمئة وخمسين سنة! وكان أكثرهم يسخرون. ثم أمره الله أن يصنع سفينة كبيرة بعيدًا عن البحر، فازدادوا سخرية. ثم انهمر المطر وتفجّر الماء من الأرض، ونجا المؤمنون في السفينة ومعهم من كل حيوان زوجان."
+    },
+    "points": [
+     {
+      "en": "Nuh never gave up.",
+      "ar": "لم ييأس نوح أبدًا."
+     },
+     {
+      "en": "Doing right matters, even when people laugh.",
+      "ar": "نفعل الصواب ولو سخر الناس."
+     },
+     {
+      "en": "Allah keeps His promise to the believers.",
+      "ar": "الله يفي بوعده للمؤمنين."
+     },
+     {
+      "en": "We say a dua when we ride, as Nuh did.",
+      "ar": "نقول دعاء الركوب كما فعل نوح."
+     }
+    ],
+    "activity": {
+     "en": "Build a boat from paper or bricks and tell the story to someone.",
+     "ar": "اصنع سفينة من ورق أو مكعبات واحكِ القصة لأحد."
+    },
+    "talk": {
+     "en": "When did someone laugh at you for doing the right thing?",
+     "ar": "متى سخر منك أحد لأنك فعلت الصواب؟"
+    },
+    "verse": {
+     "ref": "11:41",
+     "meaning": {
+      "en": "He said: Board it! In the name of Allah it will sail and come to rest. My Lord is truly Forgiving, Merciful.",
+      "ar": "ركب نوح السفينة مبتدئًا باسم الله."
+     }
+    },
+    "more": {
+     "en": "The ship came to rest on a mountain called Al-Judi (11:44).",
+     "ar": "استقرت السفينة على جبل اسمه الجودي (١١:٤٤)."
+    },
+    "check": {
+     "text": {
+      "en": "Nuh kept teaching for hundreds of years.",
+      "ar": "ظل نوح يعلّم قومه مئات السنين."
+     },
+     "fact": true,
+     "why": {
+      "en": "950 years, without giving up.",
+      "ar": "٩٥٠ سنة دون يأس."
+     }
+    }
+   },
+   {
+    "id": "ibrahim",
+    "icon": "flame.fill",
+    "title": {
+     "en": "Ibrahim and the cool fire",
+     "ar": "إبراهيم والنار الباردة"
+    },
+    "story": {
+     "en": "Ibrahim's people prayed to statues. He asked them, \"Do they hear you? Can they help you?\" They got so angry that they threw him into a giant fire. Then Allah spoke to the fire: \"Be cool and safe for Ibrahim!\" And he walked out unharmed. Later he and his son Isma'il built the Ka'bah.",
+     "ar": "كان قوم إبراهيم يعبدون التماثيل. فسألهم: هل يسمعونكم؟ هل ينفعونكم؟ فغضبوا وألقوه في نار عظيمة. فقال الله للنار: كوني بردًا وسلامًا على إبراهيم! فخرج منها سالمًا. ثم بنى هو وابنه إسماعيل الكعبة."
+    },
+    "points": [
+     {
+      "en": "Use your mind: a statue can't hear or help.",
+      "ar": "استعمل عقلك: التمثال لا يسمع ولا ينفع."
+     },
+     {
+      "en": "Trust Allah in the hardest moment.",
+      "ar": "توكل على الله في أصعب المواقف."
+     },
+     {
+      "en": "Be polite, even with someone who disagrees with you. Ibrahim was gentle with his father.",
+      "ar": "كن مهذبًا مع من يخالفك، فقد كان إبراهيم لطيفًا مع أبيه."
+     },
+     {
+      "en": "When we face the Ka'bah, we remember Ibrahim.",
+      "ar": "حين نستقبل الكعبة نتذكر إبراهيم."
+     }
+    ],
+    "activity": {
+     "en": "Say \"HasbunAllahu wa ni'mal-wakil\" when something feels scary.",
+     "ar": "قل «حسبنا الله ونعم الوكيل» حين تخاف من شيء."
+    },
+    "talk": {
+     "en": "Why did the fire not burn Ibrahim?",
+     "ar": "لماذا لم تحرق النار إبراهيم؟"
+    },
+    "verse": {
+     "ref": "21:69",
+     "meaning": {
+      "en": "We said: O fire, be cool and safe for Ibrahim.",
+      "ar": "أمر الله النار فلم تحرق إبراهيم."
+     }
+    },
+    "more": {
+     "en": "Ibrahim is called Khalil Allah, the close friend of Allah.",
+     "ar": "لُقّب إبراهيم بخليل الله."
+    },
+    "check": {
+     "text": {
+      "en": "The statues put out the fire.",
+      "ar": "التماثيل هي التي أطفأت النار."
+     },
+     "fact": false,
+     "why": {
+      "en": "Allah told the fire to be cool. Statues can't do anything.",
+      "ar": "أمر الله النار أن تكون بردًا، والتماثيل لا تفعل شيئًا."
+     }
+    }
+   },
+   {
+    "id": "yusuf",
+    "icon": "star.fill",
+    "title": {
+     "en": "Yusuf and the eleven stars",
+     "ar": "يوسف والكواكب الأحد عشر"
+    },
+    "story": {
+     "en": "Young Yusuf dreamed that eleven stars, the sun and the moon bowed to him. His jealous brothers threw him into a well. He was sold, then put in prison though he had done nothing wrong. But he stayed honest and kind. In the end he became a great minister of Egypt, and when his hungry brothers came for help, he forgave them.",
+     "ar": "رأى يوسف وهو صغير أن أحد عشر كوكبًا والشمس والقمر يسجدون له. فغار منه إخوته وألقوه في بئر. ثم بيع، ثم سُجن وهو بريء، لكنه بقي صادقًا رحيمًا. وفي النهاية صار وزيرًا كبيرًا في مصر، وحين جاء إخوته الجائعون يطلبون العون سامحهم."
+    },
+    "points": [
+     {
+      "en": "Jealousy hurts the one who carries it.",
+      "ar": "الغيرة تؤذي صاحبها."
+     },
+     {
+      "en": "Patience is beautiful.",
+      "ar": "الصبر جميل."
+     },
+     {
+      "en": "Stay good, even when people are not.",
+      "ar": "ابقَ طيبًا ولو أساء الناس."
+     },
+     {
+      "en": "Forgiving is what strong people do.",
+      "ar": "العفو من صفات الأقوياء."
+     }
+    ],
+    "activity": {
+     "en": "Forgive someone in your family today and tell them.",
+     "ar": "سامح أحد أفراد أسرتك اليوم وأخبره."
+    },
+    "talk": {
+     "en": "What would you have said to the brothers?",
+     "ar": "ماذا كنت ستقول لإخوة يوسف؟"
+    },
+    "verse": {
+     "ref": "12:92",
+     "meaning": {
+      "en": "He said: There is no blame on you today. May Allah forgive you; He is the Most Merciful of the merciful.",
+      "ar": "سامح يوسف إخوته ودعا لهم."
+     }
+    },
+    "more": {
+     "en": "The Quran calls Yusuf's story \"the best of stories.\" It fills a whole surah!",
+     "ar": "سمّى القرآن قصة يوسف «أحسن القصص»، وهي في سورة كاملة!"
+    },
+    "check": {
+     "text": {
+      "en": "Yusuf's father was a prophet too.",
+      "ar": "كان والد يوسف نبيًّا أيضًا."
+     },
+     "fact": true,
+     "why": {
+      "en": "His father was Yaqub, his grandfather Ishaq and his great-grandfather Ibrahim.",
+      "ar": "أبوه يعقوب وجده إسحاق وأبو جده إبراهيم."
+     }
+    }
+   },
+   {
+    "id": "musa",
+    "icon": "drop.fill",
+    "title": {
+     "en": "Musa and the sea",
+     "ar": "موسى والبحر"
+    },
+    "story": {
+     "en": "Pharaoh was a cruel king who said, \"I am your highest lord!\" Allah sent Musa to stop him. One night Musa led his people away, but soon the sea was in front of them and the army behind. \"We're caught!\" they cried. Musa said, \"No! My Lord is with me.\" He struck the sea with his staff, and it opened into a dry road.",
+     "ar": "كان فرعون ملكًا ظالمًا يقول: أنا ربكم الأعلى! فأرسل الله إليه موسى. وفي ليلة خرج موسى بقومه، فإذا البحر أمامهم والجيش خلفهم. صاحوا: سيدركوننا! فقال موسى: كلا، إن معي ربي. فضرب البحر بعصاه، فانفتح طريقًا يابسًا."
+    },
+    "points": [
+     {
+      "en": "Allah is stronger than any bully.",
+      "ar": "الله أقوى من كل ظالم."
+     },
+     {
+      "en": "Musa asked Allah for a helper, his brother Harun.",
+      "ar": "طلب موسى من الله عونًا: أخاه هارون."
+     },
+     {
+      "en": "Even when there seems to be no way, Allah can open one.",
+      "ar": "حين يبدو أن لا طريق، يفتح الله طريقًا."
+     },
+     {
+      "en": "Musa is mentioned in the Quran more than any other prophet.",
+      "ar": "موسى أكثر الأنبياء ذكرًا في القرآن."
+     }
+    ],
+    "activity": {
+     "en": "Learn Musa's dua: Rabbi-shrah li sadri (20:25).",
+     "ar": "احفظ دعاء موسى: رب اشرح لي صدري (٢٠:٢٥)."
+    },
+    "talk": {
+     "en": "Which big problem do you want Allah to open for you?",
+     "ar": "أيّ مشكلة تتمنى أن يفتح الله لك فيها طريقًا؟"
+    },
+    "verse": {
+     "ref": "26:62",
+     "meaning": {
+      "en": "Musa said: No! My Lord is with me; He will guide me.",
+      "ar": "ثقة موسى بربه في أصعب لحظة."
+     }
+    },
+    "more": {
+     "en": "Baby Musa floated down the Nile in a basket, and his sister followed it to keep watch.",
+     "ar": "طفا موسى الرضيع في صندوق على نهر النيل، وأخته تتبعه لتراقبه."
+    },
+    "check": {
+     "text": {
+      "en": "Musa opened the sea with his own power.",
+      "ar": "فتح موسى البحر بقوته هو."
+     },
+     "fact": false,
+     "why": {
+      "en": "It was a miracle from Allah.",
+      "ar": "كانت معجزة من الله."
+     }
+    }
+   },
+   {
+    "id": "isa",
+    "icon": "hands.sparkles.fill",
+    "title": {
+     "en": "Isa and his mother Maryam",
+     "ar": "عيسى وأمه مريم"
+    },
+    "story": {
+     "en": "Maryam loved to worship Allah. An angel brought her amazing news: she would have a son without a father. For Allah it is easy! When people asked her questions, baby Isa spoke from the cradle: \"I am the servant of Allah.\" When he grew up, he healed the blind and the sick by Allah's permission.",
+     "ar": "كانت مريم تحب عبادة الله. فجاءها ملَك بخبر عجيب: سيكون لها ولد من غير أب، وهذا هيّن على الله! وحين سألها الناس تكلم الرضيع عيسى في المهد: إني عبد الله. ولما كبر شفى الأعمى والمريض بإذن الله."
+    },
+    "points": [
+     {
+      "en": "Isa is a prophet and a servant of Allah, not His son.",
+      "ar": "عيسى نبي الله وعبده، وليس ابنًا له."
+     },
+     {
+      "en": "Maryam is one of the best women who ever lived.",
+      "ar": "مريم من خير نساء العالمين."
+     },
+     {
+      "en": "His miracles were by Allah's permission.",
+      "ar": "معجزاته كانت بإذن الله."
+     },
+     {
+      "en": "We love him and believe he will come back.",
+      "ar": "نحبه ونؤمن بأنه سينزل مرة أخرى."
+     }
+    ],
+    "activity": {
+     "en": "Ask a grown-up to read you the story in Surah Maryam.",
+     "ar": "اطلب من شخص كبير أن يقرأ لك القصة من سورة مريم."
+    },
+    "talk": {
+     "en": "What would you say to a friend who asks about Isa?",
+     "ar": "ماذا تقول لصديق يسألك عن عيسى؟"
+    },
+    "verse": {
+     "ref": "19:30",
+     "meaning": {
+      "en": "He said: I am the servant of Allah. He has given me the Book and made me a prophet.",
+      "ar": "أول ما نطق به عيسى وهو في المهد."
+     }
+    },
+    "more": {
+     "en": "Surah Maryam is the only surah named after a woman.",
+     "ar": "سورة مريم هي السورة الوحيدة المسماة باسم امرأة."
+    },
+    "check": {
+     "text": {
+      "en": "Muslims love and respect Isa.",
+      "ar": "المسلمون يحبون عيسى ويحترمونه."
+     },
+     "fact": true,
+     "why": {
+      "en": "He is one of the five greatest messengers.",
+      "ar": "هو أحد أولي العزم الخمسة."
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "question": {
+     "en": "What did Adam and Hawwa do after their mistake?",
+     "ar": "ماذا فعل آدم وحواء بعد خطئهما؟"
+    },
+    "options": [
+     {
+      "en": "They asked Allah to forgive them",
+      "ar": "طلبا المغفرة من الله"
+     },
+     {
+      "en": "They blamed each other",
+      "ar": "تلاوما"
+     },
+     {
+      "en": "They hid forever",
+      "ar": "اختبآ إلى الأبد"
+     },
+     {
+      "en": "They laughed",
+      "ar": "ضحكا"
+     }
+    ],
+    "why": {
+     "en": "Allah taught them the words, and He forgave them.",
+     "ar": "علّمهما الله الكلمات فغفر لهما."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Nuh build?",
+     "ar": "ماذا صنع نوح؟"
+    },
+    "options": [
+     {
+      "en": "A ship",
+      "ar": "سفينة"
+     },
+     {
+      "en": "A tower",
+      "ar": "برجًا"
+     },
+     {
+      "en": "A bridge",
+      "ar": "جسرًا"
+     },
+     {
+      "en": "A wall",
+      "ar": "سورًا"
+     }
+    ],
+    "why": {
+     "en": "He built it by Allah's command.",
+     "ar": "صنعها بأمر الله."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Allah tell the fire to be for Ibrahim?",
+     "ar": "ماذا قال الله للنار؟"
+    },
+    "options": [
+     {
+      "en": "Cool and safe",
+      "ar": "كوني بردًا وسلامًا"
+     },
+     {
+      "en": "Bright and tall",
+      "ar": "كوني مضيئة عالية"
+     },
+     {
+      "en": "Hot and loud",
+      "ar": "كوني حارة صاخبة"
+     },
+     {
+      "en": "Dark and small",
+      "ar": "كوني مظلمة صغيرة"
+     }
+    ],
+    "why": {
+     "en": "Surah Al-Anbiya, verse 69.",
+     "ar": "سورة الأنبياء، الآية ٦٩."
+    }
+   },
+   {
+    "question": {
+     "en": "Who built the Ka'bah with Ibrahim?",
+     "ar": "من بنى الكعبة مع إبراهيم؟"
+    },
+    "options": [
+     {
+      "en": "His son Isma'il",
+      "ar": "ابنه إسماعيل"
+     },
+     {
+      "en": "Musa",
+      "ar": "موسى"
+     },
+     {
+      "en": "Nuh",
+      "ar": "نوح"
+     },
+     {
+      "en": "Yusuf",
+      "ar": "يوسف"
+     }
+    ],
+    "why": {
+     "en": "They prayed: \"Our Lord, accept this from us.\"",
+     "ar": "وكانا يدعوان: ربنا تقبل منا."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Yusuf do when his brothers needed help?",
+     "ar": "ماذا فعل يوسف حين احتاج إخوته إليه؟"
+    },
+    "options": [
+     {
+      "en": "He forgave them",
+      "ar": "سامحهم"
+     },
+     {
+      "en": "He put them in a well",
+      "ar": "ألقاهم في بئر"
+     },
+     {
+      "en": "He sent them away hungry",
+      "ar": "طردهم جائعين"
+     },
+     {
+      "en": "He pretended not to hear",
+      "ar": "تظاهر بأنه لم يسمع"
+     }
+    ],
+    "why": {
+     "en": "\"There is no blame on you today.\"",
+     "ar": "«لا تثريب عليكم اليوم»."
+    }
+   },
+   {
+    "question": {
+     "en": "What happened when Musa struck the sea?",
+     "ar": "ماذا حدث حين ضرب موسى البحر؟"
+    },
+    "options": [
+     {
+      "en": "It opened into a dry road",
+      "ar": "انفتح طريقًا يابسًا"
+     },
+     {
+      "en": "It turned to ice",
+      "ar": "صار ثلجًا"
+     },
+     {
+      "en": "It turned to sand",
+      "ar": "صار رملًا"
+     },
+     {
+      "en": "Nothing",
+      "ar": "لا شيء"
+     }
+    ],
+    "why": {
+     "en": "Allah saved Musa and his people.",
+     "ar": "نجّى الله موسى وقومه."
+    }
+   },
+   {
+    "question": {
+     "en": "What were baby Isa's first words?",
+     "ar": "ما أول ما قاله عيسى في المهد؟"
+    },
+    "options": [
+     {
+      "en": "I am the servant of Allah",
+      "ar": "إني عبد الله"
+     },
+     {
+      "en": "I am hungry",
+      "ar": "أنا جائع"
+     },
+     {
+      "en": "I am a king",
+      "ar": "أنا ملك"
+     },
+     {
+      "en": "Who are you?",
+      "ar": "من أنتم؟"
+     }
+    ],
+    "why": {
+     "en": "Surah Maryam, verse 30.",
+     "ar": "سورة مريم، الآية ٣٠."
+    }
+   },
+   {
+    "question": {
+     "en": "For how many years did Nuh call his people?",
+     "ar": "كم سنة دعا نوح قومه؟"
+    },
+    "options": [
+     {
+      "en": "950",
+      "ar": "٩٥٠"
+     },
+     {
+      "en": "50",
+      "ar": "٥٠"
+     },
+     {
+      "en": "100",
+      "ar": "١٠٠"
+     },
+     {
+      "en": "10",
+      "ar": "١٠"
+     }
+    ],
+    "why": {
+     "en": "Surah Al-Ankabut, verse 14. What patience!",
+     "ar": "سورة العنكبوت، الآية ١٤. ما أعظم صبره!"
+    }
+   }
+  ]
+ },
+ {
+  "id": "heroes",
+  "icon": "shield.fill",
+  "tint": "blue",
+  "title": {
+   "en": "Heroes Around the Prophet ﷺ",
+   "ar": "أبطال حول النبي ﷺ"
+  },
+  "subtitle": {
+   "en": "Friends and family who changed the world",
+   "ar": "أصحاب وأهل غيّروا العالم"
+  },
+  "lessons": [
+   {
+    "id": "abu-bakr",
+    "icon": "checkmark.seal.fill",
+    "title": {
+     "en": "Abu Bakr, the true friend",
+     "ar": "أبو بكر الصديق"
+    },
+    "story": {
+     "en": "When people said, \"Muhammad says he went to Jerusalem and back in one night!\", they thought Abu Bakr would laugh. He answered, \"If he said it, then it is true.\" That is why he is called As-Siddiq, the one who believes the truth. He was with the Prophet ﷺ in the cave and became the first caliph.",
+     "ar": "قال الناس: يزعم محمد أنه ذهب إلى القدس وعاد في ليلة واحدة! وظنوا أن أبا بكر سيضحك، فقال: إن كان قال فقد صدق. ولذلك سُمّي الصدّيق. وكان مع النبي ﷺ في الغار، وصار أول خليفة."
+    },
+    "points": [
+     {
+      "en": "A true friend believes you and stands by you.",
+      "ar": "الصديق الحق يصدّقك ويقف معك."
+     },
+     {
+      "en": "He spent his money to free slaves such as Bilal.",
+      "ar": "أنفق ماله ليعتق العبيد مثل بلال."
+     },
+     {
+      "en": "He was the first man to believe.",
+      "ar": "كان أول من آمن من الرجال."
+     },
+     {
+      "en": "He was gentle, and he cried when he recited the Quran.",
+      "ar": "كان رقيقًا يبكي حين يقرأ القرآن."
+     }
+    ],
+    "activity": {
+     "en": "Be a true friend today: keep a promise you made.",
+     "ar": "كن صديقًا حقًّا اليوم، وأوفِ بوعد وعدته."
+    },
+    "talk": {
+     "en": "What makes someone a true friend?",
+     "ar": "ما الذي يجعل الإنسان صديقًا حقًّا؟"
+    },
+    "verse": {
+     "ref": "39:33",
+     "meaning": {
+      "en": "The one who brought the truth and those who believed in it: they are the people of taqwa.",
+      "ar": "مدح الله من جاء بالصدق ومن صدّق به."
+     }
+    },
+    "more": {
+     "en": "Once he gave all his money for the sake of Allah. When asked what he left for his family, he said, \"Allah and His Messenger\" (At-Tirmidhi).",
+     "ar": "تصدق مرة بماله كله، فلما سُئل ماذا أبقى لأهله قال: الله ورسوله (الترمذي)."
+    },
+    "check": {
+     "text": {
+      "en": "Abu Bakr was the first caliph.",
+      "ar": "أبو بكر أول خليفة."
+     },
+     "fact": true,
+     "why": {
+      "en": "He led the Muslims after the Prophet ﷺ.",
+      "ar": "قاد المسلمين بعد النبي ﷺ."
+     }
+    }
+   },
+   {
+    "id": "umar",
+    "icon": "scalemass.fill",
+    "title": {
+     "en": "Umar, the fair leader",
+     "ar": "عمر بن الخطاب، القائد العادل"
+    },
+    "story": {
+     "en": "Umar was so strong that people stepped aside for him. When he became the leader, he didn't sleep in a palace. At night he walked through the streets to see who needed help. Once he found hungry children, and he carried a sack of flour to them on his own back!",
+     "ar": "كان عمر قويًّا يهابه الناس. فلما صار خليفة لم ينم في قصر، بل كان يمشي ليلًا في الطرقات ليرى من يحتاج إلى مساعدة. ومرة وجد أطفالًا جائعين، فحمل إليهم كيس الدقيق على ظهره!"
+    },
+    "points": [
+     {
+      "en": "Strong people protect the weak.",
+      "ar": "القوي يحمي الضعيف."
+     },
+     {
+      "en": "Being fair means the same rule for everyone.",
+      "ar": "العدل أن تكون القاعدة واحدة للجميع."
+     },
+     {
+      "en": "A leader serves people.",
+      "ar": "القائد يخدم الناس."
+     },
+     {
+      "en": "Umar began the Hijri calendar.",
+      "ar": "بدأ عمر التقويم الهجري."
+     }
+    ],
+    "activity": {
+     "en": "Be the fair one in a game today: play by the rules for everybody.",
+     "ar": "كن عادلًا في لعبة اليوم، والتزم القواعد مع الجميع."
+    },
+    "talk": {
+     "en": "When is it hard to be fair?",
+     "ar": "متى يصعب عليك أن تكون عادلًا؟"
+    },
+    "verse": {
+     "ref": "16:90",
+     "meaning": {
+      "en": "Allah commands justice, doing good and giving to relatives, and He forbids shameful deeds, wrong and oppression. He teaches you so that you may remember.",
+      "ar": "يأمر الله بالعدل والإحسان وينهى عن الظلم."
+     }
+    },
+    "more": {
+     "en": "Before Islam, Umar was angry at the Muslims. Then he heard the Quran and his heart changed.",
+     "ar": "كان عمر قبل الإسلام غاضبًا على المسلمين، ثم سمع القرآن فتغير قلبه."
+    },
+    "check": {
+     "text": {
+      "en": "A strong person never says sorry.",
+      "ar": "القوي لا يعتذر أبدًا."
+     },
+     "fact": false,
+     "why": {
+      "en": "Umar was strong, and he admitted his mistakes.",
+      "ar": "كان عمر قويًّا، وكان يعترف بخطئه."
+     }
+    }
+   },
+   {
+    "id": "uthman-ali",
+    "icon": "gift.fill",
+    "title": {
+     "en": "Uthman the giver, Ali the brave",
+     "ar": "عثمان الكريم وعلي الشجاع"
+    },
+    "story": {
+     "en": "In Madinah there was a well, and its owner sold every drop. Uthman bought it and said, \"It is free for everyone!\" Ali was still a boy when he believed. On the night of the Hijrah he slept in the Prophet's bed, so the enemies outside would think the Prophet ﷺ was still there. One gave his money, and one was ready to give his life.",
+     "ar": "كان في المدينة بئر يبيع صاحبها الماء. فاشتراها عثمان وقال: هي للجميع مجانًا! أما علي فآمن وهو صبي، وفي ليلة الهجرة نام في فراش النبي ﷺ ليظن الأعداء أنه ما زال فيه. أحدهما بذل ماله، والآخر كان مستعدًّا لبذل روحه."
+    },
+    "points": [
+     {
+      "en": "Uthman was generous and very shy.",
+      "ar": "كان عثمان كريمًا شديد الحياء."
+     },
+     {
+      "en": "He sent copies of the Quran to many cities.",
+      "ar": "أرسل نسخ المصحف إلى مدن كثيرة."
+     },
+     {
+      "en": "Ali was brave and full of knowledge.",
+      "ar": "كان علي شجاعًا واسع العلم."
+     },
+     {
+      "en": "Ali married Fatimah, the Prophet's daughter. Their sons are Al-Hasan and Al-Husayn.",
+      "ar": "تزوج علي فاطمة بنت النبي ﷺ، وابناهما الحسن والحسين."
+     }
+    ],
+    "activity": {
+     "en": "Share something you really like, not something you don't want.",
+     "ar": "شارك شيئًا تحبه حقًّا لا شيئًا لا تريده."
+    },
+    "talk": {
+     "en": "Would you rather be generous like Uthman or brave like Ali? Can you be both?",
+     "ar": "أتحب أن تكون كريمًا كعثمان أم شجاعًا كعلي؟ وهل تستطيع الاثنين معًا؟"
+    },
+    "verse": {
+     "ref": "76:8",
+     "meaning": {
+      "en": "They give food, though they love it themselves, to the poor, the orphan and the prisoner.",
+      "ar": "صفة الكرماء الذين يطعمون غيرهم مما يحبون."
+     }
+    },
+    "more": {
+     "en": "Uthman married two daughters of the Prophet ﷺ, one after the other. He is called \"the man of the two lights.\"",
+     "ar": "تزوج عثمان ابنتين للنبي ﷺ واحدة بعد الأخرى، ولُقّب بذي النورين."
+    },
+    "check": {
+     "text": {
+      "en": "Ali became a Muslim when he was a child.",
+      "ar": "أسلم علي وهو صبي."
+     },
+     "fact": true,
+     "why": {
+      "en": "He was about ten years old.",
+      "ar": "كان عمره نحو عشر سنين."
+     }
+    }
+   },
+   {
+    "id": "khadijah-aisha",
+    "icon": "book.fill",
+    "title": {
+     "en": "Khadijah and Aisha",
+     "ar": "خديجة وعائشة"
+    },
+    "story": {
+     "en": "When the Prophet ﷺ came home shaking after the first revelation, Khadijah covered him and said, \"Allah will never let you down!\" She was the first person to believe. Years later Aisha, his clever wife, asked questions about everything. She learned so much that great scholars came to learn from her.",
+     "ar": "عاد النبي ﷺ يرتجف بعد أول الوحي، فغطته خديجة وقالت: والله لا يخزيك الله أبدًا! وكانت أول من آمن. وبعد سنين كانت زوجته الذكية عائشة تسأل عن كل شيء، فتعلمت حتى صار كبار العلماء يتعلمون منها."
+    },
+    "points": [
+     {
+      "en": "Kind words can make someone strong.",
+      "ar": "الكلمة الطيبة تقوّي الإنسان."
+     },
+     {
+      "en": "Khadijah ran a business and used her money for good.",
+      "ar": "كانت خديجة تاجرة وأنفقت مالها في الخير."
+     },
+     {
+      "en": "Aisha taught us thousands of hadiths.",
+      "ar": "علّمتنا عائشة ألوف الأحاديث."
+     },
+     {
+      "en": "The Prophet's wives are called the Mothers of the Believers.",
+      "ar": "زوجات النبي ﷺ أمهات المؤمنين."
+     }
+    ],
+    "activity": {
+     "en": "Say something that makes a worried person feel strong.",
+     "ar": "قل كلمة تقوّي بها شخصًا قلقًا."
+    },
+    "talk": {
+     "en": "What question would you ask Aisha?",
+     "ar": "ما السؤال الذي تود أن تسأله لعائشة؟"
+    },
+    "hadith": {
+     "arabic": "خير نسائها مريم ابنة عمران، وخير نسائها خديجة",
+     "meaning": {
+      "en": "The best of its women was Maryam daughter of Imran, and the best of its women was Khadijah.",
+      "ar": "مدح النبي ﷺ مريم وخديجة، كل واحدة خير نساء زمانها."
+     },
+     "source": {
+      "en": "Al-Bukhari and Muslim",
+      "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "Jibreel brought a salam from Allah to Khadijah, and the news of a house for her in Jannah (Al-Bukhari, Muslim).",
+     "ar": "حمل جبريل إلى خديجة سلامًا من الله وبشرى ببيت في الجنة (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Girls can't become scholars.",
+      "ar": "لا يمكن للبنات أن يصبحن عالمات."
+     },
+     "fact": false,
+     "why": {
+      "en": "Aisha was one of the greatest teachers of all.",
+      "ar": "كانت عائشة من أعظم المعلمين."
+     }
+    }
+   },
+   {
+    "id": "bilal",
+    "icon": "speaker.wave.3.fill",
+    "title": {
+     "en": "Bilal, the voice of the adhan",
+     "ar": "بلال مؤذن الرسول ﷺ"
+    },
+    "story": {
+     "en": "Bilal came from an Ethiopian family and was a slave in Makkah. His master put a heavy rock on his chest in the hot sun to make him leave Islam. Bilal kept saying, \"Ahad! Ahad!\": One! One! Abu Bakr freed him. Later, out of all the people, the Prophet ﷺ chose Bilal to call the adhan.",
+     "ar": "كان بلال من أصل حبشي وعبدًا في مكة. وضع سيده صخرة ثقيلة على صدره في حر الشمس ليترك الإسلام، فظل يقول: أحد! أحد! ثم أعتقه أبو بكر. وبعد ذلك اختاره النبي ﷺ من بين الناس ليرفع الأذان."
+    },
+    "points": [
+     {
+      "en": "In Islam your color doesn't make you better or worse. Your taqwa does.",
+      "ar": "لا يفضلك لونك في الإسلام ولا ينقصك، بل تقواك."
+     },
+     {
+      "en": "Be firm in what is right.",
+      "ar": "اثبت على الحق."
+     },
+     {
+      "en": "Your voice can do great good.",
+      "ar": "صوتك يمكن أن يصنع خيرًا كبيرًا."
+     },
+     {
+      "en": "Bilal called the adhan from the top of the Ka'bah.",
+      "ar": "أذّن بلال فوق الكعبة."
+     }
+    ],
+    "activity": {
+     "en": "Call the adhan at home for one prayer today.",
+     "ar": "ارفع الأذان في البيت لصلاة واحدة اليوم."
+    },
+    "talk": {
+     "en": "What would you do if someone was teased for their color?",
+     "ar": "ماذا تفعل إذا سخر أحد من لون غيره؟"
+    },
+    "verse": {
+     "ref": "49:13",
+     "meaning": {
+      "en": "People, We created you from a male and a female and made you nations and tribes so that you may know one another. The most honored of you with Allah is the one with the most taqwa. Allah is All-Knowing, All-Aware.",
+      "ar": "الناس سواسية، وأكرمهم أتقاهم."
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ heard Bilal's footsteps in Jannah in a dream. Bilal's secret was praying after every wudu (Al-Bukhari, Muslim).",
+     "ar": "سمع النبي ﷺ في منامه صوت نعلي بلال في الجنة، وكان سرّه أنه يصلي بعد كل وضوء (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Some skin colors are better than others.",
+      "ar": "بعض ألوان البشرة أفضل من بعض."
+     },
+     "fact": false,
+     "why": {
+      "en": "Allah looks at our hearts and deeds (Muslim).",
+      "ar": "ينظر الله إلى قلوبنا وأعمالنا (مسلم)."
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "question": {
+     "en": "Why was Abu Bakr called As-Siddiq?",
+     "ar": "لماذا سُمّي أبو بكر الصدّيق؟"
+    },
+    "options": [
+     {
+      "en": "He believed the Prophet ﷺ at once",
+      "ar": "لأنه صدّق النبي ﷺ فورًا"
+     },
+     {
+      "en": "He was very rich",
+      "ar": "لأنه كان غنيًّا جدًّا"
+     },
+     {
+      "en": "He was tall",
+      "ar": "لأنه كان طويلًا"
+     },
+     {
+      "en": "He was a poet",
+      "ar": "لأنه كان شاعرًا"
+     }
+    ],
+    "why": {
+     "en": "\"If he said it, then it is true.\"",
+     "ar": "«إن كان قال فقد صدق»."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Umar carry on his back at night?",
+     "ar": "ماذا حمل عمر على ظهره ليلًا؟"
+    },
+    "options": [
+     {
+      "en": "Flour for hungry children",
+      "ar": "دقيقًا لأطفال جائعين"
+     },
+     {
+      "en": "Gold for himself",
+      "ar": "ذهبًا لنفسه"
+     },
+     {
+      "en": "Swords",
+      "ar": "سيوفًا"
+     },
+     {
+      "en": "Books",
+      "ar": "كتبًا"
+     }
+    ],
+    "why": {
+     "en": "A leader serves people.",
+     "ar": "القائد يخدم الناس."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Uthman do with the well?",
+     "ar": "ماذا فعل عثمان بالبئر؟"
+    },
+    "options": [
+     {
+      "en": "Bought it and made it free for all",
+      "ar": "اشتراها وجعلها للجميع"
+     },
+     {
+      "en": "Closed it",
+      "ar": "أغلقها"
+     },
+     {
+      "en": "Sold the water",
+      "ar": "باع الماء"
+     },
+     {
+      "en": "Kept it for his family",
+      "ar": "جعلها لأسرته"
+     }
+    ],
+    "why": {
+     "en": "That is lasting charity!",
+     "ar": "هذه صدقة جارية!"
+    }
+   },
+   {
+    "question": {
+     "en": "Who slept in the Prophet's bed on the night of the Hijrah?",
+     "ar": "من نام في فراش النبي ﷺ ليلة الهجرة؟"
+    },
+    "options": [
+     {
+      "en": "Ali",
+      "ar": "علي"
+     },
+     {
+      "en": "Umar",
+      "ar": "عمر"
+     },
+     {
+      "en": "Bilal",
+      "ar": "بلال"
+     },
+     {
+      "en": "Salman",
+      "ar": "سلمان"
+     }
+    ],
+    "why": {
+     "en": "He was young and very brave.",
+     "ar": "كان شابًّا شجاعًا جدًّا."
+    }
+   },
+   {
+    "question": {
+     "en": "Who was the first person to believe in the Prophet ﷺ?",
+     "ar": "من أول من آمن بالنبي ﷺ؟"
+    },
+    "options": [
+     {
+      "en": "Khadijah",
+      "ar": "خديجة"
+     },
+     {
+      "en": "Aisha",
+      "ar": "عائشة"
+     },
+     {
+      "en": "Uthman",
+      "ar": "عثمان"
+     },
+     {
+      "en": "Khalid",
+      "ar": "خالد"
+     }
+    ],
+    "why": {
+     "en": "She comforted him with beautiful words.",
+     "ar": "وطمأنته بكلمات جميلة."
+    }
+   },
+   {
+    "question": {
+     "en": "What did Bilal say under the heavy rock?",
+     "ar": "ماذا كان بلال يقول تحت الصخرة؟"
+    },
+    "options": [
+     {
+      "en": "Ahad! Ahad!",
+      "ar": "أحد! أحد!"
+     },
+     {
+      "en": "Help! Help!",
+      "ar": "النجدة! النجدة!"
+     },
+     {
+      "en": "Stop! Stop!",
+      "ar": "توقفوا! توقفوا!"
+     },
+     {
+      "en": "Nothing",
+      "ar": "لا شيء"
+     }
+    ],
+    "why": {
+     "en": "It means: Allah is One.",
+     "ar": "أي: الله واحد."
+    }
+   },
+   {
+    "question": {
+     "en": "What makes one person more honored with Allah?",
+     "ar": "من أكرم الناس عند الله؟"
+    },
+    "options": [
+     {
+      "en": "Taqwa",
+      "ar": "أتقاهم"
+     },
+     {
+      "en": "Skin color",
+      "ar": "أجملهم لونًا"
+     },
+     {
+      "en": "Money",
+      "ar": "أغناهم"
+     },
+     {
+      "en": "Being famous",
+      "ar": "أشهرهم"
+     }
+    ],
+    "why": {
+     "en": "Surah Al-Hujurat, verse 13.",
+     "ar": "سورة الحجرات، الآية ١٣."
+    }
+   },
+   {
+    "question": {
+     "en": "What are the Prophet's wives called?",
+     "ar": "بمَ تُسمّى زوجات النبي ﷺ؟"
+    },
+    "options": [
+     {
+      "en": "Mothers of the Believers",
+      "ar": "أمهات المؤمنين"
+     },
+     {
+      "en": "Queens of Arabia",
+      "ar": "ملكات العرب"
+     },
+     {
+      "en": "Teachers of Makkah",
+      "ar": "معلمات مكة"
+     },
+     {
+      "en": "Sisters of the Caliphs",
+      "ar": "أخوات الخلفاء"
+     }
+    ],
+    "why": {
+     "en": "We love and respect them all.",
+     "ar": "نحبهن ونحترمهن جميعًا."
+    }
+   }
+  ]
+ },
+ {
+  "id": "year",
+  "icon": "moon.stars.fill",
+  "tint": "purple",
+  "title": {
+   "en": "My Muslim Year",
+   "ar": "السنة في حياتي"
+  },
+  "subtitle": {
+   "en": "Moons, seasons and special places",
+   "ar": "أهلّة ومواسم وأماكن مباركة"
+  },
+  "lessons": [
+   {
+    "id": "moon-months",
+    "icon": "moon.fill",
+    "title": {
+     "en": "Twelve moons",
+     "ar": "اثنا عشر شهرًا"
+    },
+    "story": {
+     "en": "Look for the thin new moon after sunset. A new Islamic month has begun! Our year has twelve moon months, from Muharram to Dhul-Hijjah. It is about eleven days shorter than the sun year, so Ramadan travels: sometimes it comes in snow, and sometimes in summer.",
+     "ar": "ابحث عن الهلال الرفيع بعد غروب الشمس. لقد بدأ شهر هجري جديد! سنتنا اثنا عشر شهرًا قمريًّا من المحرم إلى ذي الحجة. وهي أقصر من السنة الشمسية بنحو أحد عشر يومًا، لذلك يتنقل رمضان: مرة في الثلج ومرة في الصيف."
+    },
+    "points": [
+     {
+      "en": "The Hijri year counts from the Prophet's journey to Madinah.",
+      "ar": "تبدأ السنة الهجرية من هجرة النبي ﷺ إلى المدينة."
+     },
+     {
+      "en": "Ramadan is month nine.",
+      "ar": "رمضان هو الشهر التاسع."
+     },
+     {
+      "en": "Hajj is in month twelve.",
+      "ar": "الحج في الشهر الثاني عشر."
+     },
+     {
+      "en": "Four months are sacred: Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab.",
+      "ar": "الأشهر الحرم أربعة: ذو القعدة وذو الحجة والمحرم ورجب."
+     }
+    ],
+    "activity": {
+     "en": "Draw the moon every night for one week.",
+     "ar": "ارسم القمر كل ليلة لمدة أسبوع."
+    },
+    "talk": {
+     "en": "In which season is Ramadan this year where you live?",
+     "ar": "في أيّ فصل يأتي رمضان هذا العام في بلدك؟"
+    },
+    "verse": {
+     "ref": "10:5",
+     "meaning": {
+      "en": "He is the One who made the sun a shining light and the moon a glow, and set phases for it so that you may know the number of years and how to count. Allah created this only for a true purpose. He explains the signs to people who know.",
+      "ar": "جعل الله القمر منازل لنعرف السنين والحساب."
+     }
+    },
+    "more": {
+     "en": "When we see the new moon, we say a dua and ask Allah for safety, peace and faith.",
+     "ar": "إذا رأينا الهلال دعونا الله بالأمن والسلامة والإيمان."
+    },
+    "check": {
+     "text": {
+      "en": "Ramadan is always in summer.",
+      "ar": "يأتي رمضان دائمًا في الصيف."
+     },
+     "fact": false,
+     "why": {
+      "en": "It moves about eleven days earlier each year.",
+      "ar": "يتقدم نحو أحد عشر يومًا كل سنة."
+     }
+    }
+   },
+   {
+    "id": "ramadan-nights",
+    "icon": "star.fill",
+    "title": {
+     "en": "The best night of the year",
+     "ar": "خير ليلة في السنة"
+    },
+    "story": {
+     "en": "One night is better than a thousand months! That is more than 83 years. It is Laylat al-Qadr, the night when the Quran began to come down. It hides in the last ten nights of Ramadan like a treasure, and we look for it with prayer, Quran and dua.",
+     "ar": "ليلة واحدة خير من ألف شهر! أي أكثر من ثلاث وثمانين سنة. إنها ليلة القدر، وفيها بدأ نزول القرآن. وهي مخبأة في العشر الأواخر من رمضان كالكنز، ونبحث عنها بالصلاة والقرآن والدعاء."
+    },
+    "points": [
+     {
+      "en": "Look for it in the odd nights: 21, 23, 25, 27, 29.",
+      "ar": "نلتمسها في الليالي الوتر: ٢١ و٢٣ و٢٥ و٢٧ و٢٩."
+     },
+     {
+      "en": "The angels come down in it.",
+      "ar": "تنزل فيها الملائكة."
+     },
+     {
+      "en": "It is peace until dawn.",
+      "ar": "هي سلام حتى مطلع الفجر."
+     },
+     {
+      "en": "Our dua: O Allah, You are forgiving and love to forgive, so forgive me.",
+      "ar": "دعاؤنا: اللهم إنك عفو تحب العفو فاعف عني."
+     }
+    ],
+    "activity": {
+     "en": "Make a list of ten duas for the last ten nights.",
+     "ar": "اكتب عشرة أدعية لليالي العشر الأواخر."
+    },
+    "talk": {
+     "en": "What is the biggest thing you want to ask Allah for?",
+     "ar": "ما أكبر شيء تريد أن تطلبه من الله؟"
+    },
+    "verse": {
+     "ref": "97:1-3",
+     "meaning": {
+      "en": "We sent it down on the Night of Decree. What will make you know what the Night of Decree is? The Night of Decree is better than a thousand months.",
+      "ar": "أنزل الله القرآن في ليلة القدر، وهي خير من ألف شهر."
+     }
+    },
+    "more": {
+     "en": "We don't know exactly which night it is, so that we try hard on all of them.",
+     "ar": "لا نعلم أيّ ليلة هي بالتحديد، لكي نجتهد في الليالي كلها."
+    },
+    "check": {
+     "text": {
+      "en": "Laylat al-Qadr comes every year.",
+      "ar": "تأتي ليلة القدر كل سنة."
+     },
+     "fact": true,
+     "why": {
+      "en": "It is a yearly treasure in Ramadan.",
+      "ar": "هي كنز كل عام في رمضان."
+     }
+    }
+   },
+   {
+    "id": "two-eids",
+    "icon": "gift.fill",
+    "title": {
+     "en": "Two happy Eids",
+     "ar": "عيدان سعيدان"
+    },
+    "story": {
+     "en": "Allahu akbar, Allahu akbar! Wake up, it's Eid! Take a bath, wear your best clothes and eat a few dates before the prayer of Eid al-Fitr. After Ramadan we celebrate Eid al-Fitr. In the days of Hajj we celebrate Eid al-Adha and remember Ibrahim. Eid is for everyone, so nobody should be left alone or hungry.",
+     "ar": "الله أكبر، الله أكبر! استيقظ، اليوم عيد! اغتسل والبس أجمل ثيابك، وكُل تمرات قبل صلاة عيد الفطر. بعد رمضان نحتفل بعيد الفطر، وفي أيام الحج نحتفل بعيد الأضحى ونتذكر إبراهيم. والعيد للجميع، فلا نترك أحدًا وحيدًا أو جائعًا."
+    },
+    "points": [
+     {
+      "en": "We say takbir on the way to the prayer.",
+      "ar": "نكبّر في الطريق إلى الصلاة."
+     },
+     {
+      "en": "Zakat al-fitr feeds the poor before Eid al-Fitr.",
+      "ar": "زكاة الفطر تطعم الفقراء قبل عيد الفطر."
+     },
+     {
+      "en": "On Eid al-Adha we share the meat of the sacrifice.",
+      "ar": "في عيد الأضحى نتقاسم لحم الأضحية."
+     },
+     {
+      "en": "We visit family and make each other happy.",
+      "ar": "نزور الأهل ونُدخل السرور على بعضنا."
+     }
+    ],
+    "activity": {
+     "en": "Make an Eid card for a neighbor or someone who lives alone.",
+     "ar": "اصنع بطاقة عيد لجار أو لشخص يعيش وحده."
+    },
+    "talk": {
+     "en": "What is your favorite Eid memory?",
+     "ar": "ما أجمل ذكرى لك في العيد؟"
+    },
+    "verse": {
+     "ref": "108:1-2",
+     "meaning": {
+      "en": "We have given you abundance. So pray to your Lord and sacrifice.",
+      "ar": "أمر الله نبيه ﷺ بالصلاة والنحر شكرًا على نعمه."
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ went to the Eid prayer by one road and came home by another (Al-Bukhari).",
+     "ar": "كان النبي ﷺ يذهب إلى صلاة العيد من طريق ويرجع من آخر (البخاري)."
+    },
+    "check": {
+     "text": {
+      "en": "We fast on the day of Eid.",
+      "ar": "نصوم يوم العيد."
+     },
+     "fact": false,
+     "why": {
+      "en": "Eid is for eating and being thankful, and fasting on it is not allowed.",
+      "ar": "العيد للأكل والشكر، ولا يجوز صومه."
+     }
+    }
+   },
+   {
+    "id": "three-mosques",
+    "icon": "building.columns.fill",
+    "title": {
+     "en": "Three special mosques",
+     "ar": "ثلاثة مساجد عظيمة"
+    },
+    "story": {
+     "en": "Every mosque is a house of Allah, but three are extra special. Al-Masjid al-Haram in Makkah has the Ka'bah, and we all turn toward it in prayer. The Prophet's Mosque is in Madinah. Al-Masjid al-Aqsa is in Jerusalem, where the Prophet ﷺ was taken on the Night Journey.",
+     "ar": "كل مسجد بيت من بيوت الله، لكن ثلاثة منها لها مكانة خاصة. المسجد الحرام في مكة وفيه الكعبة التي نستقبلها في صلاتنا، والمسجد النبوي في المدينة، والمسجد الأقصى في القدس، وإليه أُسري بالنبي ﷺ."
+    },
+    "points": [
+     {
+      "en": "Al-Aqsa was the first qiblah.",
+      "ar": "المسجد الأقصى أولى القبلتين."
+     },
+     {
+      "en": "Prayer in these mosques has a much bigger reward.",
+      "ar": "الصلاة في هذه المساجد أجرها مضاعف."
+     },
+     {
+      "en": "Your own mosque is special too: keep it clean and quiet.",
+      "ar": "ومسجدك أيضًا غالٍ: حافظ على نظافته وهدوئه."
+     },
+     {
+      "en": "Enter with the right foot and pray two rakahs.",
+      "ar": "ادخل برجلك اليمنى وصلّ ركعتين."
+     }
+    ],
+    "activity": {
+     "en": "Find Makkah, Madinah and Jerusalem on a map.",
+     "ar": "ابحث عن مكة والمدينة والقدس على الخريطة."
+    },
+    "talk": {
+     "en": "How can you help your mosque this week?",
+     "ar": "كيف تساعد مسجدك هذا الأسبوع؟"
+    },
+    "verse": {
+     "ref": "17:1",
+     "meaning": {
+      "en": "Glory to the One who took His servant by night from Al-Masjid al-Haram to Al-Masjid al-Aqsa, whose surroundings We blessed, to show him some of Our signs. He is the All-Hearing, the All-Seeing.",
+      "ar": "رحلة الإسراء من المسجد الحرام إلى المسجد الأقصى."
+     }
+    },
+    "more": {
+     "en": "Whoever builds a mosque for Allah, even a tiny one, Allah builds a house for him in Jannah (Al-Bukhari, Muslim).",
+     "ar": "من بنى لله مسجدًا ولو صغيرًا بنى الله له بيتًا في الجنة (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "All Muslims pray toward the Ka'bah.",
+      "ar": "يصلي المسلمون كلهم نحو الكعبة."
+     },
+     "fact": true,
+     "why": {
+      "en": "From every country, in one direction.",
+      "ar": "من كل بلد إلى جهة واحدة."
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "question": {
+     "en": "How many months are in the Islamic year?",
+     "ar": "كم شهرًا في السنة الهجرية؟"
+    },
+    "options": [
+     {
+      "en": "Twelve",
+      "ar": "اثنا عشر"
+     },
+     {
+      "en": "Ten",
+      "ar": "عشرة"
+     },
+     {
+      "en": "Nine",
+      "ar": "تسعة"
+     },
+     {
+      "en": "Thirteen",
+      "ar": "ثلاثة عشر"
+     }
+    ],
+    "why": {
+     "en": "They follow the moon.",
+     "ar": "وهي تتبع القمر."
+    }
+   },
+   {
+    "question": {
+     "en": "Which event does the Hijri calendar start from?",
+     "ar": "من أيّ حدث يبدأ التقويم الهجري؟"
+    },
+    "options": [
+     {
+      "en": "The Hijrah to Madinah",
+      "ar": "الهجرة إلى المدينة"
+     },
+     {
+      "en": "The birth of Musa",
+      "ar": "ميلاد موسى"
+     },
+     {
+      "en": "The battle of Badr",
+      "ar": "غزوة بدر"
+     },
+     {
+      "en": "The building of the Ka'bah",
+      "ar": "بناء الكعبة"
+     }
+    ],
+    "why": {
+     "en": "That is why it is called Hijri.",
+     "ar": "ولذلك سُمّي هجريًّا."
+    }
+   },
+   {
+    "question": {
+     "en": "Laylat al-Qadr is better than…",
+     "ar": "ليلة القدر خير من…"
+    },
+    "options": [
+     {
+      "en": "A thousand months",
+      "ar": "ألف شهر"
+     },
+     {
+      "en": "Ten days",
+      "ar": "عشرة أيام"
+     },
+     {
+      "en": "One year",
+      "ar": "سنة واحدة"
+     },
+     {
+      "en": "A hundred hours",
+      "ar": "مئة ساعة"
+     }
+    ],
+    "why": {
+     "en": "Surah Al-Qadr, verse 3.",
+     "ar": "سورة القدر، الآية ٣."
+    }
+   },
+   {
+    "question": {
+     "en": "When do we look for Laylat al-Qadr?",
+     "ar": "متى نلتمس ليلة القدر؟"
+    },
+    "options": [
+     {
+      "en": "The last ten nights of Ramadan",
+      "ar": "في العشر الأواخر من رمضان"
+     },
+     {
+      "en": "The first night of Muharram",
+      "ar": "في أول ليلة من المحرم"
+     },
+     {
+      "en": "The night of Eid",
+      "ar": "في ليلة العيد"
+     },
+     {
+      "en": "Every Friday",
+      "ar": "كل جمعة"
+     }
+    ],
+    "why": {
+     "en": "Especially the odd nights.",
+     "ar": "وخاصة الليالي الوتر."
+    }
+   },
+   {
+    "question": {
+     "en": "Which Eid comes right after Ramadan?",
+     "ar": "أيّ عيد يأتي بعد رمضان؟"
+    },
+    "options": [
+     {
+      "en": "Eid al-Fitr",
+      "ar": "عيد الفطر"
+     },
+     {
+      "en": "Eid al-Adha",
+      "ar": "عيد الأضحى"
+     },
+     {
+      "en": "The day of Ashura",
+      "ar": "يوم عاشوراء"
+     },
+     {
+      "en": "The day of Arafah",
+      "ar": "يوم عرفة"
+     }
+    ],
+    "why": {
+     "en": "Fitr means breaking the fast.",
+     "ar": "الفطر ضد الصيام."
+    }
+   },
+   {
+    "question": {
+     "en": "Whose story do we remember on Eid al-Adha?",
+     "ar": "قصة من نتذكر في عيد الأضحى؟"
+    },
+    "options": [
+     {
+      "en": "Ibrahim's",
+      "ar": "إبراهيم"
+     },
+     {
+      "en": "Yunus's",
+      "ar": "يونس"
+     },
+     {
+      "en": "Yusuf's",
+      "ar": "يوسف"
+     },
+     {
+      "en": "Adam's",
+      "ar": "آدم"
+     }
+    ],
+    "why": {
+     "en": "He trusted Allah completely.",
+     "ar": "كان واثقًا بالله ثقة كاملة."
+    }
+   },
+   {
+    "question": {
+     "en": "Where is Al-Masjid al-Aqsa?",
+     "ar": "أين المسجد الأقصى؟"
+    },
+    "options": [
+     {
+      "en": "Jerusalem",
+      "ar": "القدس"
+     },
+     {
+      "en": "Makkah",
+      "ar": "مكة"
+     },
+     {
+      "en": "Madinah",
+      "ar": "المدينة"
+     },
+     {
+      "en": "Cairo",
+      "ar": "القاهرة"
+     }
+    ],
+    "why": {
+     "en": "It was the first qiblah.",
+     "ar": "وهو أولى القبلتين."
+    }
+   },
+   {
+    "question": {
+     "en": "What do we do when we enter a mosque?",
+     "ar": "ماذا نفعل حين ندخل المسجد؟"
+    },
+    "options": [
+     {
+      "en": "Right foot first, then two rakahs",
+      "ar": "نقدم الرجل اليمنى ثم نصلي ركعتين"
+     },
+     {
+      "en": "Run and shout",
+      "ar": "نجري ونصيح"
+     },
+     {
+      "en": "Eat a snack",
+      "ar": "نأكل وجبة خفيفة"
+     },
+     {
+      "en": "Keep our shoes on the carpet",
+      "ar": "نمشي بالحذاء على السجاد"
+     }
+    ],
+    "why": {
+     "en": "The mosque is Allah's house, so we enter with good manners.",
+     "ar": "المسجد بيت الله فندخله بأدب."
+    }
+   }
+  ]
+ },
+ {
+  "id": "fair",
+  "icon": "scalemass.fill",
+  "tint": "green",
+  "title": {
+   "en": "Fair and Square",
+   "ar": "المعاملة الحسنة"
+  },
+  "subtitle": {
+   "en": "Money, sharing and living with others",
+   "ar": "المال والمشاركة والعيش مع الناس"
+  },
+  "lessons": [
+   {
+    "id": "not-mine",
+    "icon": "magnifyingglass",
+    "title": {
+     "en": "It's not mine",
+     "ar": "ليس لي"
+    },
+    "story": {
+     "en": "Zainab found a shiny watch on the playground. Nobody was looking. It fit her wrist perfectly! But her heart said, \"Someone is searching for this.\" She took it to the school office. The next day a girl hugged her with tears in her eyes: it was her grandmother's watch.",
+     "ar": "وجدت زينب ساعة لامعة في الملعب، ولم يكن أحد ينظر. وكانت على مقاس معصمها تمامًا! لكن قلبها قال: هناك من يبحث عنها. فأخذتها إلى إدارة المدرسة. وفي اليوم التالي عانقتها فتاة ودموعها في عينيها: كانت ساعة جدتها."
+    },
+    "points": [
+     {
+      "en": "Taking without asking is stealing, even small things.",
+      "ar": "أخذ الشيء دون إذن سرقة ولو كان صغيرًا."
+     },
+     {
+      "en": "When we find something, we look for the owner.",
+      "ar": "إذا وجدنا شيئًا بحثنا عن صاحبه."
+     },
+     {
+      "en": "Ask first: \"May I use this?\"",
+      "ar": "نستأذن أولًا: هل يمكنني استعماله؟"
+     },
+     {
+      "en": "Allah sees us when nobody else does.",
+      "ar": "الله يرانا حين لا يرانا أحد."
+     }
+    ],
+    "activity": {
+     "en": "Look in your room for something that belongs to someone else, and give it back.",
+     "ar": "ابحث في غرفتك عن شيء لغيرك وأعده إليه."
+    },
+    "talk": {
+     "en": "How would you feel if someone kept your lost toy?",
+     "ar": "كيف تشعر لو احتفظ أحد بلعبتك الضائعة؟"
+    },
+    "hadith": {
+     "arabic": "كل المسلم على المسلم حرام: دمه وماله وعرضه",
+     "meaning": {
+      "en": "Everything of a Muslim is sacred to another Muslim: his life, his property and his honor.",
+      "ar": "لا يجوز أن نؤذي أحدًا في نفسه أو ماله أو سمعته."
+     },
+     "source": {
+      "en": "Sahih Muslim",
+      "ar": "رواه مسلم"
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ found a date on the road and didn't eat it, because it might have been charity for others (Al-Bukhari, Muslim).",
+     "ar": "وجد النبي ﷺ تمرة في الطريق فلم يأكلها خشية أن تكون من الصدقة (البخاري ومسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Finders keepers!",
+      "ar": "من وجد شيئًا فهو له!"
+     },
+     "fact": false,
+     "why": {
+      "en": "We look for the owner first.",
+      "ar": "نبحث عن صاحبه أولًا."
+     }
+    }
+   },
+   {
+    "id": "honest-seller",
+    "icon": "bag.fill",
+    "title": {
+     "en": "The honest seller",
+     "ar": "البائع الصادق"
+    },
+    "story": {
+     "en": "Hamza opened a lemonade stand. One jug fell in the dirt. \"Just put it back,\" said his friend. \"No one will know!\" Hamza poured it out. \"Allah knows,\" he said, \"and I wouldn't want to drink it.\" He sold fewer cups that day, and he went home happy.",
+     "ar": "فتح حمزة ركنًا لبيع عصير الليمون، فوقع إبريق في التراب. قال صديقه: أعده فحسب، لن يعلم أحد! فسكبه حمزة وقال: الله يعلم، وأنا لا أحب أن أشربه. باع أكوابًا أقل ذلك اليوم، وعاد إلى بيته سعيدًا."
+    },
+    "points": [
+     {
+      "en": "Tell the truth about what you sell.",
+      "ar": "نقول الصدق عما نبيع."
+     },
+     {
+      "en": "Don't hide what is broken or dirty.",
+      "ar": "لا نخفي الشيء المكسور أو المتسخ."
+     },
+     {
+      "en": "Give the full amount.",
+      "ar": "نعطي الكمية كاملة."
+     },
+     {
+      "en": "Honest money has blessing in it.",
+      "ar": "المال الحلال فيه بركة."
+     }
+    ],
+    "activity": {
+     "en": "Play shop at home and be the most honest seller.",
+     "ar": "العب لعبة المتجر في البيت، وكن أصدق بائع."
+    },
+    "talk": {
+     "en": "Is copying answers in a test cheating too?",
+     "ar": "هل نسخ الإجابات في الاختبار غش أيضًا؟"
+    },
+    "hadith": {
+     "arabic": "من غشنا فليس منا",
+     "meaning": {
+      "en": "Whoever cheats us is not one of us.",
+      "ar": "الغش ليس من أخلاق المسلمين."
+     },
+     "source": {
+      "en": "Sahih Muslim",
+      "ar": "رواه مسلم"
+     }
+    },
+    "more": {
+     "en": "Honest traders have a special place with Allah. Our Prophet ﷺ was one of them.",
+     "ar": "للتاجر الصادق منزلة عند الله، وكان نبينا ﷺ تاجرًا أمينًا."
+    },
+    "check": {
+     "text": {
+      "en": "We should show a buyer the scratch on a toy.",
+      "ar": "نُري المشتري الخدش الذي في اللعبة."
+     },
+     "fact": true,
+     "why": {
+      "en": "Honest money has blessing in it.",
+      "ar": "المال الحلال فيه بركة."
+     }
+    }
+   },
+   {
+    "id": "borrow-return",
+    "icon": "books.vertical.fill",
+    "title": {
+     "en": "Borrow, care, return",
+     "ar": "أستعير وأحافظ وأردّ"
+    },
+    "story": {
+     "en": "Layla borrowed a book from Maryam and spilled juice on page ten. She wanted to hide it behind the sofa. Instead she took a deep breath and called: \"I'm sorry. I'll use my allowance to buy you a new one.\" Maryam said, \"Thank you for telling me.\" And they stayed friends.",
+     "ar": "استعارت ليلى كتابًا من مريم فانسكب العصير على الصفحة العاشرة. أرادت أن تخفيه خلف الأريكة، لكنها أخذت نفسًا عميقًا واتصلت: آسفة، سأشتري لك كتابًا جديدًا من مصروفي. فقالت مريم: شكرًا لأنك أخبرتني. وبقيتا صديقتين."
+    },
+    "points": [
+     {
+      "en": "A borrowed thing is an amanah, a trust.",
+      "ar": "الشيء المستعار أمانة."
+     },
+     {
+      "en": "Take better care of it than of your own.",
+      "ar": "نحافظ عليه أكثر من أشيائنا."
+     },
+     {
+      "en": "Return it on time and say thank you.",
+      "ar": "نعيده في موعده ونشكر صاحبه."
+     },
+     {
+      "en": "If it breaks, tell the truth and fix it.",
+      "ar": "إذا تلف نقول الصدق ونصلحه."
+     }
+    ],
+    "activity": {
+     "en": "Return one borrowed thing today, with a thank-you note.",
+     "ar": "أعد اليوم شيئًا استعرته ومعه ورقة شكر."
+    },
+    "talk": {
+     "en": "What do you do when you break something by accident?",
+     "ar": "ماذا تفعل إذا كسرت شيئًا دون قصد؟"
+    },
+    "verse": {
+     "ref": "4:58",
+     "meaning": {
+      "en": "Allah commands you to return trusts to their owners and, when you judge between people, to judge with justice. What Allah teaches you is excellent. Allah hears and sees everything.",
+      "ar": "يأمرنا الله برد الأمانات إلى أصحابها وبالعدل."
+     }
+    },
+    "more": {
+     "en": "A secret that a friend tells you is an amanah too. Keep it safe, unless someone is in danger.",
+     "ar": "السر الذي يخبرك به صديقك أمانة أيضًا، فاحفظه إلا إذا كان أحد في خطر."
+    },
+    "check": {
+     "text": {
+      "en": "If the owner forgot, I can keep it.",
+      "ar": "إذا نسي صاحب الشيء أمكنني أن أحتفظ به."
+     },
+     "fact": false,
+     "why": {
+      "en": "It is still theirs, so remind them.",
+      "ar": "ما زال ملكه، فذكّره به."
+     }
+    }
+   },
+   {
+    "id": "neighbors",
+    "icon": "house.fill",
+    "title": {
+     "en": "Good neighbors",
+     "ar": "الجيران الطيبون"
+    },
+    "story": {
+     "en": "The new family next door didn't know anyone. Adam's mother cooked a big pot of soup. \"Add more water,\" she smiled, \"there's enough for the neighbors!\" Adam knocked on their door with a warm bowl. That is how he met his best friend, Lucas.",
+     "ar": "لم تكن الأسرة الجديدة المجاورة تعرف أحدًا. فطبخت أم آدم قدرًا كبيرًا من الحساء وقالت مبتسمة: نزيد الماء قليلًا ليكفي الجيران! فطرق آدم بابهم ومعه وعاء دافئ. وهكذا تعرّف إلى أعز أصدقائه لوكاس."
+    },
+    "points": [
+     {
+      "en": "Be kind to every neighbor, Muslim or not.",
+      "ar": "نحسن إلى كل جار مسلمًا كان أو غير مسلم."
+     },
+     {
+      "en": "Don't bother them with noise or trash.",
+      "ar": "لا نؤذيهم بالضجيج أو القمامة."
+     },
+     {
+      "en": "Share food and help carry things.",
+      "ar": "نشاركهم الطعام ونساعدهم في حمل الأشياء."
+     },
+     {
+      "en": "Jibreel spoke about neighbors to the Prophet ﷺ again and again.",
+      "ar": "كان جبريل يوصي النبي ﷺ بالجار مرة بعد مرة."
+     }
+    ],
+    "activity": {
+     "en": "Take something nice to a neighbor with a grown-up.",
+     "ar": "خذ شيئًا لطيفًا إلى جار مع أحد الكبار."
+    },
+    "talk": {
+     "en": "Do you know the names of your neighbors?",
+     "ar": "هل تعرف أسماء جيرانك؟"
+    },
+    "hadith": {
+     "arabic": "ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه",
+     "meaning": {
+      "en": "Jibreel kept telling me to be good to the neighbor, until I thought he would give him a share of the inheritance.",
+      "ar": "حق الجار عظيم في الإسلام."
+     },
+     "source": {
+      "en": "Al-Bukhari and Muslim",
+      "ar": "متفق عليه"
+     }
+    },
+    "more": {
+     "en": "The Prophet ﷺ told a companion to add more water to the soup so the neighbors could have some (Muslim).",
+     "ar": "أوصى النبي ﷺ أحد أصحابه أن يزيد ماء المرق ليعطي جيرانه (مسلم)."
+    },
+    "check": {
+     "text": {
+      "en": "Loud noise at night can hurt our neighbors.",
+      "ar": "الضجيج ليلًا قد يؤذي جيراننا."
+     },
+     "fact": true,
+     "why": {
+      "en": "A good neighbor thinks about others.",
+      "ar": "الجار الطيب يفكر في غيره."
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "question": {
+     "en": "You find money in the school hallway. What do you do?",
+     "ar": "وجدت مالًا في ممر المدرسة. ماذا تفعل؟"
+    },
+    "options": [
+     {
+      "en": "Take it to a teacher",
+      "ar": "أعطيه للمعلم"
+     },
+     {
+      "en": "Keep it",
+      "ar": "أحتفظ به"
+     },
+     {
+      "en": "Buy candy",
+      "ar": "أشتري حلوى"
+     },
+     {
+      "en": "Hide it",
+      "ar": "أخفيه"
+     }
+    ],
+    "why": {
+     "en": "Someone is looking for it.",
+     "ar": "هناك من يبحث عنه."
+    }
+   },
+   {
+    "question": {
+     "en": "Your brother's toy is on the floor and you want it. What comes first?",
+     "ar": "لعبة أخيك على الأرض وتريد أن تلعب بها. ماذا تفعل أولًا؟"
+    },
+    "options": [
+     {
+      "en": "Ask him",
+      "ar": "أستأذنه"
+     },
+     {
+      "en": "Take it quickly",
+      "ar": "آخذها بسرعة"
+     },
+     {
+      "en": "Hide it",
+      "ar": "أخفيها"
+     },
+     {
+      "en": "Say it's mine",
+      "ar": "أقول إنها لي"
+     }
+    ],
+    "why": {
+     "en": "Asking shows respect.",
+     "ar": "الاستئذان احترام."
+    }
+   },
+   {
+    "question": {
+     "en": "What did the Prophet ﷺ say about cheating?",
+     "ar": "ماذا قال النبي ﷺ عن الغش؟"
+    },
+    "options": [
+     {
+      "en": "Whoever cheats us is not one of us",
+      "ar": "من غشنا فليس منا"
+     },
+     {
+      "en": "Small cheating is fine",
+      "ar": "الغش الصغير لا بأس به"
+     },
+     {
+      "en": "Cheat only in games",
+      "ar": "نغش في اللعب فقط"
+     },
+     {
+      "en": "It is a good trick",
+      "ar": "هو حيلة جيدة"
+     }
+    ],
+    "why": {
+     "en": "Sahih Muslim.",
+     "ar": "رواه مسلم."
+    }
+   },
+   {
+    "question": {
+     "en": "What is an amanah?",
+     "ar": "ما الأمانة؟"
+    },
+    "options": [
+     {
+      "en": "Something you are trusted with",
+      "ar": "شيء ائتُمنت عليه"
+     },
+     {
+      "en": "A kind of food",
+      "ar": "نوع من الطعام"
+     },
+     {
+      "en": "A game",
+      "ar": "لعبة"
+     },
+     {
+      "en": "A mountain",
+      "ar": "جبل"
+     }
+    ],
+    "why": {
+     "en": "Borrowed things and secrets are both an amanah.",
+     "ar": "الأشياء المستعارة والأسرار أمانة."
+    }
+   },
+   {
+    "question": {
+     "en": "You broke a borrowed toy by accident. What is best?",
+     "ar": "كسرت لعبة استعرتها دون قصد. ما الأفضل؟"
+    },
+    "options": [
+     {
+      "en": "Tell the owner and fix or replace it",
+      "ar": "أخبر صاحبها وأصلحها أو أعوّضه"
+     },
+     {
+      "en": "Say the cat did it",
+      "ar": "أقول إن القطة كسرتها"
+     },
+     {
+      "en": "Hide it",
+      "ar": "أخفيها"
+     },
+     {
+      "en": "Stop being friends",
+      "ar": "أترك صداقته"
+     }
+    ],
+    "why": {
+     "en": "Truth keeps friendships alive.",
+     "ar": "الصدق يحفظ الصداقة."
+    }
+   },
+   {
+    "question": {
+     "en": "Which neighbors should we be kind to?",
+     "ar": "إلى أيّ الجيران نحسن؟"
+    },
+    "options": [
+     {
+      "en": "All of them",
+      "ar": "كلهم"
+     },
+     {
+      "en": "Only Muslims",
+      "ar": "المسلمين فقط"
+     },
+     {
+      "en": "Only rich ones",
+      "ar": "الأغنياء فقط"
+     },
+     {
+      "en": "Only those we know",
+      "ar": "من نعرفهم فقط"
+     }
+    ],
+    "why": {
+     "en": "Every neighbor has a right.",
+     "ar": "لكل جار حق."
+    }
+   },
+   {
+    "question": {
+     "en": "Which angel kept reminding the Prophet ﷺ about neighbors?",
+     "ar": "أيّ ملَك كان يوصي النبي ﷺ بالجار؟"
+    },
+    "options": [
+     {
+      "en": "Jibreel",
+      "ar": "جبريل"
+     },
+     {
+      "en": "Israfil",
+      "ar": "إسرافيل"
+     },
+     {
+      "en": "Malik",
+      "ar": "مالك"
+     },
+     {
+      "en": "Mikail",
+      "ar": "ميكائيل"
+     }
+    ],
+    "why": {
+     "en": "Al-Bukhari and Muslim.",
+     "ar": "متفق عليه."
+    }
+   },
+   {
+    "question": {
+     "en": "Why does an honest seller go home happy?",
+     "ar": "لماذا يعود البائع الصادق سعيدًا؟"
+    },
+    "options": [
+     {
+      "en": "His money has blessing",
+      "ar": "لأن في ماله بركة"
+     },
+     {
+      "en": "He tricked everyone",
+      "ar": "لأنه خدع الجميع"
+     },
+     {
+      "en": "He sold dirty juice",
+      "ar": "لأنه باع عصيرًا متسخًا"
+     },
+     {
+      "en": "He closed early",
+      "ar": "لأنه أغلق مبكرًا"
+     }
+    ],
+    "why": {
+     "en": "Allah is pleased with honest people.",
+     "ar": "الله يرضى عن الصادقين."
     }
    }
   ]

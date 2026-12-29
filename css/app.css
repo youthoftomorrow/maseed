@@ -568,6 +568,7 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 .youth-item { padding: 11px 0; border-top: 1px solid var(--line); break-inside: avoid; } .youth-item:first-of-type { border-top: 0; padding-top: 0; }
 .youth-item .game-picks { margin: 9px 0 0; } .youth-item p { margin: 8px 0 0; } .youth-item .chip { min-height: 44px; padding: 8px 18px; }
 .youth-item .chip.won { background: var(--good); border-color: var(--good); color: #fff; } .youth-item .chip.miss { border-color: var(--bad); color: var(--bad); }
+.youth-guide h3 { margin: 16px 0 0; font-size: 16px; } .youth-guide h2 + h3 { margin-top: 0; }
 .youth-box b.good { color: var(--good); } .youth-box b.try { color: var(--coral); } .youth-box .feedback { margin: 0 4px 6px; }
 .youth-box .stack { margin-top: 10px; } .youth-box .stack > * + * { margin-top: 0; } .youth-box .flip-cards { display: flex; flex-wrap: wrap; } .youth-box .flip-card { flex: 1 1 130px; } .learn[lang="ar"] .youth-order ol { list-style: arabic-indic; } .flip-card .front-word { font-weight: 700; font-size: 18px; }
 .youth-box .plan-row.on b { text-decoration: none; } .learn-box > .game-num { color: var(--ink); } .youth-order ol { margin: 0; padding-inline-start: 24px; } .youth-order ol li { display: list-item; margin: 6px 0; }
