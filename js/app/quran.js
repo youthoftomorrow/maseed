@@ -1,5 +1,5 @@
 // Quran: surah/juz/bookmark home, translated reader with recitation, word by word, tafsir, compare and hifz mode, and the Mushaf.
-import { loadHafs, ayahEnd, canvasQuranFont, textSheet } from "./script.js";
+import { loadHafs, hafsWords, ayahEnd, canvasQuranFont, textSheet } from "./script.js";
 import { C, SURAHS, store, t, isAr, esc, icon, head, getJSON, toast, modal, player, copyText, shareImage, nf, render, $, $$ } from "./core.js";
 
 const JUZ = ["1:1", "2:142", "2:253", "3:93", "4:24", "4:148", "5:82", "6:111", "7:88", "8:41", "9:93", "11:6", "12:53", "15:1", "17:1",
@@ -248,8 +248,8 @@ async function wordByWord(s, a) {
     async onMount(m) {
       try {
         const body = await getJSON(`https://api.quran.com/api/v4/verses/by_key/${s}:${a}?words=true&word_fields=text_uthmani&language=en`);
-        const words = body.verse.words.filter((w) => w.char_type_name !== "end");
-        $("[data-body]", m).innerHTML = `<div class="words">${words.map((w) => `<button class="word" data-audio="${esc(w.audio_url || "")}"><div class="w">${esc(w.text_uthmani)}</div><small>${esc(w.transliteration?.text || "")}</small><small><b>${esc(w.translation?.text || "")}</b></small></button>`).join("")}</div><p class="small muted">${esc(isAr() ? "انقر الكلمة لسماعها." : "Tap a word to hear it.")} Quran.com</p>`;
+        const words = body.verse.words.filter((w) => w.char_type_name !== "end"), hw = await hafsWords(s, a, words.length);
+        $("[data-body]", m).innerHTML = `<div class="words">${words.map((w, i) => `<button class="word" data-audio="${esc(w.audio_url || "")}"><div class="w${hw ? " hafs" : ""}">${esc(hw ? hw[i] : w.text_uthmani)}</div><small>${esc(w.transliteration?.text || "")}</small><small><b>${esc(w.translation?.text || "")}</b></small></button>`).join("")}</div><p class="small muted">${esc(isAr() ? "انقر الكلمة لسماعها." : "Tap a word to hear it.")} Quran.com</p>`;
         m.addEventListener("click", (e) => { const w = e.target.closest("[data-audio]"); if (w?.dataset.audio) new Audio(`https://verses.quran.com/${w.dataset.audio}`).play(); });
       } catch { $("[data-body]", m).innerHTML = `<p>${esc(t("Couldn't load. Check your connection."))}</p>`; }
     },

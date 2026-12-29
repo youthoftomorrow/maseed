@@ -1,6 +1,6 @@
 // Knowledge hub: pillars, Islam & Sunnah, prophets (Muhammad ﷺ first) and their family tree, caliphs and companions,
 // step-by-step guides with Tawaf/Sa'i counters, New to Islam, hadith collections and the 99 Names.
-import { C, SURAHS, store, t, isAr, esc, icon, head, player, copyText, shareImage, nf, dayOfYearSeed, modal, $, $$ } from "./core.js";
+import { C, SURAHS, kn, store, t, isAr, esc, icon, head, player, copyText, shareImage, nf, dayOfYearSeed, modal, $, $$ } from "./core.js";
 import { courseTiles } from "./learn.js";
 import { schoolCard } from "./school.js";
 import { circlesCard } from "./circles.js";
@@ -15,12 +15,12 @@ export const hadithOfTheDay = () => C.hadith[dayOfYearSeed() % C.hadith.length];
 
 function articleTile(a, i, href = `#/article/${a.id}`) {
   return `<a class="tile" href="${href}" style="--c:${COLORS[i % COLORS.length]}"><span class="ico" style="font:700 22px var(--arabic)">${esc(a.ar.replace(/^(سيدنا |ال)/, "").trim().slice(0, 1))}</span>
-    <div><b>${esc(isAr() ? a.ar : a.title)}</b>${isAr() ? "" : `<div class="ar">${esc(a.ar)}</div>`}</div><p>${esc(a.subtitle)}</p></a>`;
+    <div><b>${esc(isAr() ? a.ar : a.title)}</b>${isAr() ? "" : `<div class="ar">${esc(a.ar)}</div>`}</div><p>${esc(kn(a.subtitle))}</p></a>`;
 }
 function muhammadCard() {
   const m = muhammad();
   return `<a class="hero-card row" href="#/article/${m.id}" style="gap:18px"><span class="star">ﷺ</span>
-    <div><div class="big">مُحَمَّدٌ رَسُولُ اللَّهِ</div><b>${esc(isAr() ? "خاتم النبيين" : "The Seal of the Prophets · خاتم النبيين")}</b><p>${esc(m.subtitle)}</p></div></a>`;
+    <div><div class="big">مُحَمَّدٌ رَسُولُ اللَّهِ</div><b>${esc(isAr() ? "خاتم النبيين" : "The Seal of the Prophets · خاتم النبيين")}</b><p>${esc(kn(m.subtitle))}</p></div></a>`;
 }
 
 export async function knowledgeHome() {
@@ -38,7 +38,7 @@ export async function knowledgeHome() {
     <h2 class="sec">${esc(isAr() ? "أركان الإسلام الخمسة" : "5 Pillars of Islam")}</h2>
     <div class="grid" style="--min:180px">${C.pillars.map((a, i) => articleTile(a, i)).join("")}</div>
     <h2 class="sec">${esc(t("Guides"))} <span class="ar">الأدلة</span></h2>
-    <div class="grid" style="--min:180px">${C.guides.map((g, i) => `<a class="tile" href="#/guide/${g.id}" style="--c:${COLORS[(i + 2) % COLORS.length]}"><span class="ico">${icon(GUIDE_ICON[g.id] || "book")}</span><div><b>${esc(isAr() ? GUIDE_AR[g.id] || g.title : g.title)}</b></div><p>${esc(g.subtitle)}</p></a>`).join("")}
+    <div class="grid" style="--min:180px">${C.guides.map((g, i) => `<a class="tile" href="#/guide/${g.id}" style="--c:${COLORS[(i + 2) % COLORS.length]}"><span class="ico">${icon(GUIDE_ICON[g.id] || "book")}</span><div><b>${esc(isAr() ? GUIDE_AR[g.id] || kn(g.title) : g.title)}</b></div><p>${esc(kn(g.subtitle))}</p></a>`).join("")}
       <a class="tile" href="#/new-muslim" style="--c:#2a8c8c"><span class="ico">${icon("heart")}</span><div><b>${esc(t("New to Islam"))}</b>${isAr() ? "" : `<div class="ar">مسلم جديد</div>`}</div><p>${esc(isAr() ? "خطوات بسيطة وتعليم الأساسيات" : "Simple first steps, and how to teach the basics")}</p></a></div>
     <h2 class="sec">${esc(t("Prophets"))} <span class="ar">قصص الأنبياء</span><a href="#/prophets">${esc(isAr() ? "الكل" : "All 25")} ›</a></h2>
     ${muhammadCard()}
@@ -54,7 +54,7 @@ export async function knowledgeHome() {
     <h2 class="sec">${esc(isAr() ? "الإسلام والسنة" : "Islam & Sunnah")}</h2>
     <div class="grid" style="--min:220px">${C.islamSunnah.map((a, i) => articleTile(a, i + 3)).join("")}</div>
     <h2 class="sec">${esc(t("Popular surahs"))} <span class="ar">سور مختارة</span></h2>
-    <div class="list">${C.popularSurahs.map((p) => `<a class="item" href="#/surah/${p.surah}${p.ayah ? `?ayah=${p.ayah}` : ""}"><span class="num">${nf(p.surah)}</span><div><div class="t">${esc(p.title)}</div><div class="s">${esc(p.note)}</div></div><div class="end"><span class="ar">${esc(p.ar)}</span></div></a>`).join("")}</div>`;
+    <div class="list">${C.popularSurahs.map((p) => `<a class="item" href="#/surah/${p.surah}${p.ayah ? `?ayah=${p.ayah}` : ""}"><span class="num">${nf(p.surah)}</span><div><div class="t">${esc(isAr() ? p.ar : p.title)}</div><div class="s">${esc(kn(p.note))}</div></div>${isAr() ? "" : `<div class="end"><span class="ar">${esc(p.ar)}</span></div>`}</a>`).join("")}</div>`;
   return { title: "Knowledge", html, mount(root) { bindDuaCards(root, C.duas); } };
 }
 
@@ -63,10 +63,10 @@ export async function articleView({ id }) {
   if (!a) return { html: `<div class="empty">404</div>` };
   const back = C.prophets.includes(a) ? "#/prophets" : C.khulafa.includes(a) || C.companions.includes(a) ? "#/companions" : "#/knowledge";
   const html = `${head(a.title, a.ar, { back })}
-    <p class="muted" style="margin-top:-10px">${esc(a.subtitle)}</p>
-    ${a.keyAr ? `<div class="keyverse"><div class="arabic">${esc(a.keyAr)}</div>${a.keyMeaning ? `<p style="margin:8px 0 0">${esc(a.keyMeaning)}</p>` : ""}${a.keyRef ? `<div class="small muted">${esc(a.keyRef)}</div>` : ""}</div>` : ""}
-    <div class="prose">${a.sections.map((s) => `${s.h ? `<h3>${esc(s.h)}</h3>` : ""}<p>${esc(s.b)}</p>`).join("")}</div>
-    ${a.refs.length ? `<div class="refs"><b>${esc(t("Sources"))}</b><ul>${a.refs.map((r) => `<li>${esc(r)}</li>`).join("")}</ul></div>` : ""}`;
+    <p class="muted" style="margin-top:-10px">${esc(kn(a.subtitle))}</p>
+    ${a.keyAr ? `<div class="keyverse"><div class="arabic">${esc(a.keyAr)}</div>${a.keyMeaning && !isAr() ? `<p style="margin:8px 0 0">${esc(a.keyMeaning)}</p>` : ""}${a.keyRef ? `<div class="small muted">${esc(kn(a.keyRef))}</div>` : ""}</div>` : ""}
+    <div class="prose">${a.sections.map((s) => `${s.h ? `<h3>${esc(kn(s.h))}</h3>` : ""}<p>${esc(kn(s.b))}</p>`).join("")}</div>
+    ${a.refs.length ? `<div class="refs"><b>${esc(t("Sources"))}</b><ul>${a.refs.map((r) => `<li>${esc(kn(r))}</li>`).join("")}</ul></div>` : ""}`;
   return { title: a.title, html };
 }
 
@@ -81,7 +81,7 @@ export async function treeView() {
   const node = (n) => `<li class="${n.generations ? "gen" : ""}">
       <${n.prophet ? `a href="#/article/${n.id}"` : "span"} class="node ${n.id === "muhammad" ? "muhammad" : ""}">
         <b>${esc(isAr() ? n.ar : n.name)}</b>${isAr() ? "" : `<span class="ar">${esc(n.ar)}</span>`}
-        <span class="small" style="opacity:.75">${esc(n.relation)}</span><span class="badge ${n.source === "Quran" ? "indigo" : n.source === "Hadith" ? "coral" : ""}">${esc(n.source)}</span>
+        <span class="small" style="opacity:.75">${esc(kn(n.relation))}</span><span class="badge ${n.source === "Quran" ? "indigo" : n.source === "Hadith" ? "coral" : ""}">${esc(kn(n.source))}</span>
       </${n.prophet ? "a" : "span"}>${n.children.length ? `<ul>${n.children.map(node).join("")}</ul>` : ""}</li>`;
   const html = `${head("Family tree of the prophets", "شجرة الأنبياء", { back: "#/prophets" })}
     <div class="notice indigo">${icon("info")}<div>${esc(isAr() ? "الخط المتصل: أب وابن أو أخ. المتقطع: بينهما أجيال كثيرة. الشارة تبيّن المصدر: القرآن والحديث يقين، وأنساب المؤرخين تقريبية." : "Solid line: parent and child (or siblings). Dashed: many generations between. The badge shows the source: Quran and hadith are certain; historians' genealogies are approximate.")}</div></div>
@@ -96,8 +96,8 @@ export async function companionsView() {
     <h2 class="sec">${esc(t("Companions"))} <span class="ar">من أعلام الصحابة</span></h2>
     <div class="grid" style="--min:200px">${C.companions.map((a, i) => articleTile(a, i + 2)).join("")}</div>
     <h2 class="sec">${esc(t("The ten promised Paradise"))} <span class="ar">العشرة المبشرون بالجنة</span></h2>
-    <div class="list">${C.tenPromised.map((p, i) => `<${p.article ? `a href="#/article/${p.article}"` : "div"} class="item"><span class="num">${nf(i + 1)}</span><div class="grow"><div class="t">${esc(isAr() ? p.ar : p.name)}</div>${p.note ? `<div class="s">${esc(p.note)}</div>` : ""}</div>${isAr() ? "" : `<div class="end"><span class="ar">${esc(p.ar)}</span></div>`}</${p.article ? "a" : "div"}>`).join("")}</div>
-    <div class="refs"><b>${esc(t("Sources"))}</b><ul>${C.tenPromisedRefs.map((r) => `<li>${esc(r)}</li>`).join("")}</ul></div>`;
+    <div class="list">${C.tenPromised.map((p, i) => `<${p.article ? `a href="#/article/${p.article}"` : "div"} class="item"><span class="num">${nf(i + 1)}</span><div class="grow"><div class="t">${esc(isAr() ? p.ar : p.name)}</div>${p.note ? `<div class="s">${esc(kn(p.note))}</div>` : ""}</div>${isAr() ? "" : `<div class="end"><span class="ar">${esc(p.ar)}</span></div>`}</${p.article ? "a" : "div"}>`).join("")}</div>
+    <div class="refs"><b>${esc(t("Sources"))}</b><ul>${C.tenPromisedRefs.map((r) => `<li>${esc(kn(r))}</li>`).join("")}</ul></div>`;
   return { title: "Companions", html };
 }
 
@@ -106,9 +106,9 @@ export async function guideView({ id }) {
   if (!g) return { html: `<div class="empty">404</div>` };
   let lastStage = null;
   const steps = g.steps.map((s, i) => {
-    const stage = s.stage && s.stage !== lastStage ? `<span class="badge coral stage">${esc(s.stage)}</span>` : ""; lastStage = s.stage || lastStage;
-    return `<div class="step" data-n="${nf(i + 1)}">${stage}<div class="card"><b>${esc(s.title)}</b><p style="margin:6px 0 0;white-space:pre-line">${esc(s.detail)}</p>
-      ${s.ar ? `<div class="keyverse" style="margin:12px 0 0"><div class="arabic" style="font-family:var(--arabic);font-size:22px">${esc(s.ar)}</div>${s.meaning ? `<p class="small" style="margin:6px 0 0">${esc(s.meaning)}</p>` : ""}</div>` : ""}</div></div>`;
+    const stage = s.stage && s.stage !== lastStage ? `<span class="badge coral stage">${esc(kn(s.stage))}</span>` : ""; lastStage = s.stage || lastStage;
+    return `<div class="step" data-n="${nf(i + 1)}">${stage}<div class="card"><b>${esc(kn(s.title))}</b><p style="margin:6px 0 0;white-space:pre-line">${esc(kn(s.detail))}</p>
+      ${s.ar ? `<div class="keyverse" style="margin:12px 0 0"><div class="arabic" style="font-family:var(--arabic);font-size:22px">${esc(s.ar)}</div>${s.meaning && !isAr() ? `<p class="small" style="margin:6px 0 0">${esc(s.meaning)}</p>` : ""}</div>` : ""}</div></div>`;
   }).join("");
   const counter = (key, label, total) => `<div class="card center" data-counter="${key}" data-total="${total}"><div class="label">${esc(label)}</div>
       <div class="counter-big" data-v>0</div><div class="muted small">/ ${nf(total)}</div>
@@ -117,12 +117,12 @@ export async function guideView({ id }) {
   const tools = [];
   if (g.tools.includes("tawafCounter")) tools.push(counter(`tawaf-${id}`, isAr() ? "عداد الطواف" : "Tawaf counter", 7));
   if (g.tools.includes("saiCounter")) tools.push(counter(`sai-${id}`, isAr() ? "عداد السعي" : "Sa'i counter", 7));
-  if (g.tools.includes("ihramChecklist")) tools.push(`<div class="card"><div class="label">${esc(isAr() ? "محظورات الإحرام" : "Ihram checklist: avoid while in ihram")}</div>${C.ihramProhibitions.map((p, i) => `<label class="check"><input type="checkbox" data-ihram="${i}"><span>${esc(p)}</span></label>`).join("")}</div>`);
+  if (g.tools.includes("ihramChecklist")) tools.push(`<div class="card"><div class="label">${esc(isAr() ? "محظورات الإحرام" : "Ihram checklist: avoid while in ihram")}</div>${C.ihramProhibitions.map((p, i) => `<label class="check"><input type="checkbox" data-ihram="${i}"><span>${esc(kn(p))}</span></label>`).join("")}</div>`);
   const html = `${head(g.title, GUIDE_AR[g.id], { back: "#/knowledge" })}
-    <p class="muted" style="margin-top:-10px">${esc(g.subtitle)}</p>
+    <p class="muted" style="margin-top:-10px">${esc(kn(g.subtitle))}</p>
     ${tools.length ? `<div class="grid" style="--min:240px;margin-bottom:20px">${tools.join("")}</div>` : ""}
     <div class="timeline">${steps}</div>
-    ${g.notes.length ? `<div class="refs"><b>${esc(isAr() ? "ملاحظات ومصادر" : "Notes & sources")}</b><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}`;
+    ${g.notes.length ? `<div class="refs"><b>${esc(isAr() ? "ملاحظات ومصادر" : "Notes & sources")}</b><ul>${g.notes.map((n) => `<li>${esc(kn(n))}</li>`).join("")}</ul></div>` : ""}`;
   return { title: g.title, html, mount(root) {
     $$("[data-counter]", root).forEach((box) => {
       const key = box.dataset.counter, total = Number(box.dataset.total);
@@ -136,22 +136,22 @@ export async function guideView({ id }) {
 
 export async function newMuslimView({ mode = "new" }) {
   const N = C.newMuslim;
-  const steps = (list) => `<div class="timeline">${list.map((s, i) => `<div class="step" data-n="${nf(i + 1)}"><div class="card"><b>${esc(s.title)}</b><p style="margin:6px 0 0">${esc(s.detail)}</p></div></div>`).join("")}</div>`;
-  const refs = (list) => `<div class="refs"><ul>${[].concat(list).map((r) => `<li>${esc(r)}</li>`).join("")}</ul></div>`;
+  const steps = (list) => `<div class="timeline">${list.map((s, i) => `<div class="step" data-n="${nf(i + 1)}"><div class="card"><b>${esc(kn(s.title))}</b><p style="margin:6px 0 0">${esc(kn(s.detail))}</p></div></div>`).join("")}</div>`;
+  const refs = (list) => `<div class="refs"><ul>${[].concat(list).map((r) => `<li>${esc(kn(r))}</li>`).join("")}</ul></div>`;
   const newer = `
-    <div class="hero-card" style="text-align:center"><div class="big">${esc(N.shahadah.ar)}</div><p style="font-style:italic">${esc(N.shahadah.tr)}</p><p>${esc(N.shahadah.en)}</p>
+    <div class="hero-card" style="text-align:center"><div class="big">${esc(N.shahadah.ar)}</div>${isAr() ? "" : `<p style="font-style:italic">${esc(N.shahadah.tr)}</p><p>${esc(N.shahadah.en)}</p>`}
       <button class="btn" style="background:#f2c066;color:#2b2470;margin-top:12px" data-shahadah>${icon("volume")}${esc(isAr() ? "استمع" : "Listen")}</button>
       <p class="small" style="opacity:.75">${esc(isAr() ? "الشهادتان كما يرفعهما المؤذن في الأذان (عاقب عزيز)." : "The two testimonies as the muezzin calls them in the Adhan (Aaqib Azeez).")}</p></div>
     <h2 class="sec">${esc(isAr() ? "كيف تصبح مسلمًا" : "Becoming Muslim")}</h2>${steps(N.becoming)}${refs(N.becomingRefs)}
     <h2 class="sec">${esc(isAr() ? "خطة الأشهر الأولى" : "Your first months")}</h2>
-    <div class="grid" style="--min:240px">${N.plan.map((p) => `<div class="card"><span class="badge coral">${esc(p.period)}</span><ul style="margin:10px 0 0;padding-inline-start:18px">${p.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>`).join("")}</div>
+    <div class="grid" style="--min:240px">${N.plan.map((p) => `<div class="card"><span class="badge coral">${esc(kn(p.period))}</span><ul style="margin:10px 0 0;padding-inline-start:18px">${p.steps.map((s) => `<li>${esc(kn(s))}</li>`).join("")}</ul></div>`).join("")}</div>
     <div class="row wrap" style="margin-top:12px"><a class="btn soft" href="#/guide/wudu">${esc(isAr() ? "دليل الوضوء" : "Wudu guide")}</a><a class="btn soft" href="#/guide/salah">${esc(isAr() ? "دليل الصلاة" : "Salah guide")}</a></div>${refs(N.planRef)}
     <h2 class="sec">${esc(isAr() ? "أركان الإيمان الستة" : "Six pillars of faith")}</h2>
-    <div class="grid" style="--min:200px">${N.iman.map((p, i) => `<div class="tile" style="--c:${COLORS[i % COLORS.length]}"><span class="ico" style="font:16px var(--arabic)">${nf(i + 1)}</span><div><b>${esc(p.title)}</b><div class="ar">${esc(p.ar)}</div></div><p>${esc(p.detail)}</p></div>`).join("")}</div>${refs(N.imanRef)}
+    <div class="grid" style="--min:200px">${N.iman.map((p, i) => `<div class="tile" style="--c:${COLORS[i % COLORS.length]}"><span class="ico" style="font:16px var(--arabic)">${nf(i + 1)}</span><div><b>${esc(isAr() ? p.ar : p.title)}</b>${isAr() ? "" : `<div class="ar">${esc(p.ar)}</div>`}</div><p>${esc(kn(p.detail))}</p></div>`).join("")}</div>${refs(N.imanRef)}
     <h2 class="sec">${esc(isAr() ? "أركان الإسلام الخمسة" : "Five pillars of Islam")}</h2>
     <div class="grid" style="--min:180px">${C.pillars.map((a, i) => articleTile(a, i)).join("")}</div>
     <h2 class="sec">${esc(isAr() ? "عبارات يومية" : "Everyday phrases")}</h2>
-    <div class="list">${N.phrases.map((p, i) => `<div class="item"><button class="iconbtn sm play" data-phrase="${i}" aria-label="${esc(t("Play"))}">${icon("play")}</button><div class="grow"><div class="t">${esc(p.tr)} — ${esc(p.en)}</div><div class="s">${esc(p.when)}</div></div><div class="end"><span class="ar">${esc(p.ar)}</span></div></div>`).join("")}</div>
+    <div class="list">${N.phrases.map((p, i) => `<div class="item"><button class="iconbtn sm play" data-phrase="${i}" aria-label="${esc(t("Play"))}">${icon("play")}</button><div class="grow">${isAr() ? "" : `<div class="t">${esc(p.tr)} — ${esc(p.en)}</div>`}<div class="s">${esc(kn(p.when))}</div></div><div class="end"><span class="ar">${esc(p.ar)}</span></div></div>`).join("")}</div>
     <h2 class="sec">${esc(isAr() ? "الحلال والحرام" : "Halal and haram basics")}</h2>${steps(N.halalHaram)}${refs(N.halalHaramRefs)}`;
   const helper = `<div class="notice indigo">${icon("heart")}<div>${esc(isAr() ? "علّم كما علّم النبي ﷺ: بالرفق والتيسير والتدرج." : "Teach the way the Prophet ﷺ taught: gently, making things easy, one step at a time.")}</div></div>
     <h2 class="sec">${esc(isAr() ? "كيف تعلّم الأساسيات" : "How to teach the basics")}</h2>${steps(N.teaching)}${refs(N.teachingRefs)}`;

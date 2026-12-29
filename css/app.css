@@ -696,3 +696,7 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 }
 .circle-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; } .circle-part { scroll-margin-top: 80px; }
 @media print { .circle-notes { grid-template-columns: 1fr 1fr; } .one-page { zoom: .82; } .one-page h3 { margin: 12px 0 4px; } .one-page p { margin: 6px 0; } .one-page .keyverse { padding: 8px 14px; margin: 8px 0; } .one-page .keyverse .arabic { font-size: 21px; line-height: 1.8; } .one-page .write-line { height: 25px; } .one-page .circle-note { margin: 4px 0 8px; } .one-page .circle-ticks li { margin: 5px 0; } }
+
+/* Verses quoted inside other text */
+.hafs.quoted { font-size: 1.25em; line-height: 1.7; }
+.list .item .ar.hafs, .words .w.hafs { font-family: "MASEED Hafs"; }

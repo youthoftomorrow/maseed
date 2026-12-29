@@ -52,7 +52,7 @@ const webAr = {
   "Open in the app": "افتح في التطبيق", "Get the app": "حمّل التطبيق", "Start compass": "شغّل البوصلة",
   "Turn until the arrow points up": "استدر حتى يشير السهم إلى الأعلى", "You are facing the Qibla": "أنت متجه إلى القبلة",
   "from true north": "من الشمال الحقيقي", "Distance to the Kaaba": "المسافة إلى الكعبة", "km": "كم",
-  "Reset": "تصفير", "Youth Circles": "حلقات الشباب", "Islam for Youth": "الإسلام للشباب", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة", "Kids": "الأطفال", "Classes": "الدروس", "Muslim Teens": "الشباب المسلم", "Mushaf style": "شكل المصحف", "Kids & teens": "الأطفال والشباب",
+  "Reset": "تصفير", "Youth Circles": "حلقات الشباب", "Islam for Youth": "الإسلام للشباب", "Back": "رجوع", "Islamic Knowledge": "المعرفة الإسلامية", "Prayer times": "مواقيت الصلاة", "Morning & Evening": "أذكار الصباح والمساء", "Anxious": "قلق", "Sad": "حزين", "Afraid": "خائف", "Sick": "مريض", "Guilty": "مذنب", "Grateful": "شاكر", "Travelling": "مسافر", "Tired": "متعب", "Hungry": "جائع", "In debt": "مدين", "Live Quran radio": "إذاعات القرآن", "Nearby mosques": "المساجد القريبة", "99 Names": "الأسماء الحسنى", "99 Names of Allah": "أسماء الله الحسنى", "Hajj & Umrah": "الحج والعمرة", "Target": "الهدف", "Lifetime": "المجموع", "Share image": "صورة للمشاركة", "Kids": "الأطفال", "Parents": "للوالدين", "Classes": "الدروس", "Muslim Teens": "الشباب المسلم", "Mushaf style": "شكل المصحف", "Kids & teens": "الأطفال والشباب",
 };
 export const lang = () => document.documentElement.lang === "ar" ? "ar" : "en";
 export const isAr = () => lang() === "ar";
@@ -75,13 +75,17 @@ export function applyTheme() {
 // ---------- Content ----------
 export let C = null;
 export let SURAHS = [];
+/** Arabic of the Knowledge sections (exact English → Arabic), Hafs forms of quoted verses, and the parents' guide. */
+export let KA = { text: {}, hafs: {}, parents: null };
+export const kn = (text) => isAr() ? KA.text[text] ?? text : text;
 export async function loadContent() {
-  const [content, surahs, ar] = await Promise.all([
+  const [content, surahs, ar, knowledge] = await Promise.all([
     fetch("data/content.json").then((r) => r.json()),
     fetch("data/surahs.json").then((r) => r.json()),
     fetch("data/ar.json").then((r) => r.json()).catch(() => ({})),
+    fetch("data/knowledge_ar.json").then((r) => r.json()),
   ]);
-  C = content; SURAHS = surahs; arDict = ar;
+  C = content; SURAHS = surahs; arDict = ar; KA = knowledge;
 }
 
 // ---------- HTML helpers ----------
@@ -220,6 +224,10 @@ export async function shareText(title, text) {
 
 /** Share card with the MASEED mark: Arabic, meaning and source on a dusk gradient. */
 export async function shareImage({ arabic, english, source, arabicFont }) {
+  if (arabic && !arabicFont) {
+    const script = await import("./script.js"), verse = script.hafsQuote(arabic);
+    if (verse && await script.loadHafs()) { arabic = verse; arabicFont = script.canvasQuranFont(52, true); }
+  }
   const W = 1080, H = 1350, c = document.createElement("canvas");
   c.width = W; c.height = H;
   const g = c.getContext("2d");

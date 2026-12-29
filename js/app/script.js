@@ -1,7 +1,7 @@
 // How Quran text is drawn. "madinah" pairs the King Fahd Complex's Hafs font with the Complex's own text (data/quran_hafs.txt);
 // "system" draws the AlQuran Cloud text in the device's Arabic font. Font and text stay paired: the two editions encode
 // sukun, tanween and pause marks differently.
-import { store, modal, esc, t, isAr, $, $$ } from "./core.js";
+import { KA, store, modal, esc, t, isAr, $, $$ } from "./core.js";
 
 export const SCRIPTS = [["madinah", "Madinah Mushaf", "مصحف المدينة"], ["system", "Device font", "خط الجهاز"]];
 export const quranScript = () => store.get("quranScript", "madinah");
@@ -40,4 +40,51 @@ export function textSheet(onChange) {
       $("[data-size]", m).addEventListener("input", (e) => { store.set("quranSize", Number(e.target.value)); document.documentElement.style.setProperty("--quran-size", `${e.target.value}px`); });
     },
   });
+}
+
+// ---------- Quran quoted inside any other text ----------
+/** Base letters only, so spelling marks don't matter. Same rule in design/knowledge/build_knowledge.py. */
+const quoteKey = (text) => text.replace(/[^\u0621-\u063a\u0641-\u064a\u0671]/g, "");
+export const hafsQuote = (text) => KA.hafs[quoteKey(text)] || null;
+
+/** Draws every verse on the page in the Madinah letters: a whole Arabic block that is a verse, and quotations in ﴿ ﴾. */
+function decorate(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), found = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode, box = node.parentElement;
+    if (!box || node.data.length < 6 || box.closest(".hafs, .hafs-page, .paper, textarea, script, style")) continue;
+    if (box.matches(".arabic, .ar, .w") && box.childNodes.length === 1) {
+      const verse = hafsQuote(node.data);
+      if (verse) { found.push([node, null, verse]); continue; }
+    }
+    if (node.data.includes("﴿")) found.push([node]);
+  }
+  for (const [node, , whole] of found) {
+    if (whole) { node.data = whole; node.parentElement.classList.add("hafs"); continue; }
+    const parts = node.data.split(/(﴿[^﴿﴾]+﴾)/);
+    if (!parts.some((p) => p[0] === "﴿" && hafsQuote(p))) continue;
+    const out = document.createDocumentFragment();
+    for (const p of parts) {
+      const verse = p[0] === "﴿" && hafsQuote(p);
+      if (!verse) { out.append(p); continue; }
+      const span = document.createElement("span");
+      span.className = "hafs quoted"; span.lang = "ar"; span.dir = "rtl"; span.textContent = verse;
+      out.append("﴿", span, "﴾");
+    }
+    node.replaceWith(out);
+  }
+}
+/** Keeps doing so for everything shown later: new pages, sheets and lists loaded from the network. */
+export async function watchQuotes() {
+  if (!(await loadHafs())) return;
+  decorate(document.body);
+  new MutationObserver((changes) => {
+    if (quranScript() !== "madinah") return;
+    for (const c of changes) for (const n of c.addedNodes) if (n.nodeType === 1 && n.isConnected) decorate(n);
+  }).observe(document.body, { childList: true, subtree: true });
+}
+/** The ayah's words in the Hafs text when they pair one to one with a list of `count` words; null otherwise. */
+export async function hafsWords(surah, ayah, count) {
+  const words = (await loadHafs())?.get(`${surah}:${ayah}`)?.text.split(" ").filter((w) => quoteKey(w));
+  return words?.length === count ? words : null;
 }
