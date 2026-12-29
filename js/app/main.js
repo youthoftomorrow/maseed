@@ -12,7 +12,7 @@ import { moreView, trackerView, calendarView, ramadanView, khatmahView, zakatVie
 const TABS = [["#/prayer", "Prayer", "mosque"], ["#/quran", "Quran", "book"], ["#/duas", "Duas", "hands"], ["#/knowledge", "Knowledge", "star"], ["#/more", "More", "grid"]];
 const RAIL = [
   [null, "Worship"], ["#/qibla", "Qibla", "compass"], ["#/tracker", "Tracker", "tracker"], ["#/tasbih", "Tasbih", "beads"], ["#/calendar", "Calendar", "calendar"], ["#/ramadan", "Ramadan", "moon"],
-  [null, "Learn"], ["#/school", "Classes", "tree"], ["#/kids", "Kids", "sparkle"], ["#/teens", "Muslim Teens", "people"], ["#/circles", "Youth Circles", "chat"], ["#/hisn", "Hisn al-Muslim", "shield"], ["#/ruqyah", "Ruqyah", "kaaba"], ["#/hadith/nawawi", "Hadith", "scroll"], ["#/names", "Names of Allah", "star"], ["#/new-muslim", "New to Islam", "heart"],
+  [null, "Learn"], ["#/school", "Classes", "tree"], ["#/kids", "Kids", "sparkle"], ["#/youth", "Islam for Youth", "moon"], ["#/teens", "Muslim Teens", "people"], ["#/circles", "Youth Circles", "chat"], ["#/hisn", "Hisn al-Muslim", "shield"], ["#/ruqyah", "Ruqyah", "kaaba"], ["#/hadith/nawawi", "Hadith", "scroll"], ["#/names", "Names of Allah", "star"], ["#/new-muslim", "New to Islam", "heart"],
   [null, "Tools"], ["#/khatmah", "Khatmah", "book"], ["#/zakat", "Zakat", "calc"], ["#/mosques", "Mosques", "map"], ["#/live", "Live radio", "radio"],
 ];
 
