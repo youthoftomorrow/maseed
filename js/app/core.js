@@ -289,7 +289,7 @@ export const player = (() => {
     else { emit(); }
   });
   ["play", "pause", "timeupdate", "ratechange"].forEach((ev) => audio.addEventListener(ev, emit));
-  audio.addEventListener("error", () => { if (index + 1 < queue.length) load(index + 1); else emit(); });
+  audio.addEventListener("error", () => { if (queue[index]?.stopOnError) { toast(isAr() ? "تعذّر تشغيل التلاوة. تحقق من اتصالك." : "Couldn't play the recitation. Check your connection."); emit(); return; } if (index + 1 < queue.length) load(index + 1); else emit(); });
   if ("mediaSession" in navigator) {
     navigator.mediaSession.setActionHandler("play", () => audio.play());
     navigator.mediaSession.setActionHandler("pause", () => audio.pause());

@@ -31,7 +31,23 @@ export async function chapterAudio(s, rec = reciter()) {
       return { url: f.audio_url, timings: (f.timestamps || []).map((x) => ({ ayah: Number(x.verse_key.split(":")[1]), start: x.timestamp_from / 1000, end: x.timestamp_to / 1000 })) };
     } catch { /* fall back to the CDN copy */ }
   }
-  return { url: `${rec.cdn}${pad3(s)}.mp3`, timings: [] };
+  return { url: chapterURL(rec, s), timings: await ayahTimings(rec, s) };
+}
+const chapterURL = (rec, s) => `${rec.cdn}${pad3(s)}.mp3`;
+/** Each reciter's recording in mp3quran's ayah timings (the same files as `cdn`). */
+const TIMING_ID = { alafasy: 123, sudais: 54, muaiqly: 102, ghamdi: 30, dosari: 92, shuraim: 31, alzain: 13, noreen: 138, sufi: 258, huthaify: 74 };
+const timingCache = new Map();
+/** Where each ayah starts in the CDN recording; empty when unknown or when the reading numbers the ayahs differently (al-Duri). */
+async function ayahTimings(rec, s) {
+  const key = `${rec.id}-${s}`;
+  if (timingCache.has(key)) return timingCache.get(key);
+  if (!TIMING_ID[rec.id]) return [];
+  try {
+    const list = (await getJSON(`https://www.mp3quran.net/api/v3/ayat_timing?surah=${s}&read=${TIMING_ID[rec.id]}`)).filter((x) => x.ayah > 0);
+    const same = list.length === surahName(s).numberOfAyahs && list.every((x, i) => x.ayah === i + 1);
+    timingCache.set(key, same ? list.map((x) => ({ ayah: x.ayah, start: x.start_time / 1000, end: x.end_time / 1000 })) : []);
+    return timingCache.get(key);
+  } catch { return []; }
 }
 export function reciterStrip(selected = reciter().id) {
   return `<div class="reciters" role="listbox" aria-label="${esc(t("Reciter"))}">${C.reciters.map((r, i) => {
@@ -296,6 +312,32 @@ export async function mushafData() {
   for (const surah of body.data.surahs) for (const a of surah.ayahs) pages[a.page].push({ s: surah.number, n: a.numberInSurah, text: a.text, juz: a.juz });
   return (quranText[key] = { pages, surahs: body.data.surahs, hafs: false });
 }
+/** Recitation from the Mushaf: whole surahs by the chosen reciter, from any ayah to the end of the Quran. */
+const recital = { page: 0, resume: null };
+const mushafItem = () => { const item = player.state().item; return item?.group === "mushaf" ? item : null; };
+function recitedAyah(st) {
+  if (st.item?.group !== "mushaf") return null;
+  const list = timingCache.get(`${st.item.rec}-${st.item.surah}`);
+  if (!list?.length) return null;
+  let ayah = 1;
+  for (const x of list) if (x.start <= st.time + 0.05) ayah = x.ayah; else break;
+  return { s: st.item.surah, n: ayah };
+}
+async function recite(data, s, n) {
+  const rec = reciter(), timings = await ayahTimings(rec, s);
+  recital.resume = null; recital.page = pageOf(s, n);
+  const items = [];
+  for (let x = s; x <= 114; x++) items.push({ url: chapterURL(rec, x), title: `${surahName(x).englishName} · ${surahName(x).name.replace(/^سُورَةُ\s*/, "")}`, sub: isAr() ? rec.ar : rec.name, group: "mushaf", surah: x, rec: rec.id, stopOnError: true });
+  // From ayah 1 the surah starts at its basmala.
+  items[0].start = n === 1 ? 0 : timings.find((x) => x.ayah === n)?.start ?? 0;
+  player.play(items);
+  if (!timings.length && n > 1) {
+    // No matching timings: start at the same share of the text.
+    const text = data.surahs[s - 1].ayahs, size = (list) => list.reduce((sum, a) => sum + a.text.length, 0);
+    player.audio.addEventListener("loadedmetadata", () => { if (mushafItem()?.surah === s) player.seek(size(text.slice(0, n - 1)) / size(text)); }, { once: true });
+  }
+  if (s < 114) ayahTimings(rec, s + 1);
+}
 export async function mushafView({ page }) {
   const p = Math.min(604, Math.max(1, Number(page) || 1));
   const data = await mushafData();
@@ -314,11 +356,14 @@ export async function mushafView({ page }) {
     <div class="row wrap" style="justify-content:space-between;margin-bottom:12px">
       <a class="back" href="#/quran" style="margin:0">${icon("chevron-left", "flip")}${esc(t("Quran"))}</a>
       <div class="row">
-        <button class="iconbtn play" data-play-page aria-label="${esc(t("Play"))}">${icon("play")}</button>
         <button class="iconbtn" data-style title="${esc(t("Mushaf style"))}" aria-label="${esc(t("Mushaf style"))}">Aa</button>
         <button class="iconbtn" data-size="-2" aria-label="A-">${icon("minus")}</button><button class="iconbtn" data-size="2" aria-label="A+">${icon("plus")}</button>
         <button class="iconbtn" data-jump aria-label="${esc(t("Page"))}">${icon("list")}</button>
       </div>
+    </div>
+    <div class="reader-bar mushaf-bar">
+      <button class="btn coral sm" data-play-page></button>
+      <label class="reciter-pick"><span>${esc(t("Reciter"))}</span><select data-pick-reciter>${C.reciters.map((r) => `<option value="${r.id}" ${r.id === reciter().id ? "selected" : ""}>${esc(isAr() ? r.ar : r.name)}</option>`).join("")}</select></label>
     </div>
     <article class="paper${data.hafs ? " hafs-page" : ""}" data-paper lang="ar">
       <div class="head"><span>${esc(surahsOnPage.map((s) => surahName(s).name.replace(/^سُورَةُ\s*/, "")).join(" · "))}</span><span>الجزء ${nf(first.juz)}</span></div>
@@ -339,17 +384,41 @@ export async function mushafView({ page }) {
       const unSwipe = swipeNav(paper, go, { rtlBook: true });
       const onKey = (e) => { if (e.target.closest("input, select, textarea")) return; if (e.key === "ArrowLeft") go(1); if (e.key === "ArrowRight") go(-1); };
       document.addEventListener("keydown", onKey);
-      const unsub = player.subscribe((st) => {
-        const key = st.item?.group === "mushaf" ? st.item.key : null;
+      // Ready before the tap, so the browser still counts the tap as the reason to play.
+      surahsOnPage.forEach((s) => ayahTimings(reciter(), s));
+      const playBtn = $("[data-play-page]", root);
+      let label = "";
+      const onState = (st) => {
+        const here = recitedAyah(st), key = here ? `${here.s}:${here.n}` : null;
         $$("[data-a]", root).forEach((el) => el.classList.toggle("hl", el.dataset.a === key));
-        // Follow the recitation onto the next page.
-        if (key && st.item.page !== p && st.playing) location.hash = `#/mushaf/${st.item.page}`;
+        const next = st.item?.group === "mushaf" && st.playing ? "pause" : "play";
+        if (next !== label) { label = next; playBtn.innerHTML = `${icon(next)}${esc(next === "pause" ? (isAr() ? "إيقاف مؤقت" : "Pause") : (isAr() ? "التلاوة من هذه الصفحة" : "Recite from this page"))}`; }
+        if (!here) return;
+        // Follow the recitation onto the next page, unless the reader has turned to another one.
+        const target = pageOf(here.s, here.n), before = recital.page;
+        recital.page = target;
+        if (st.playing && before === p && target !== p) location.hash = `#/mushaf/${target}`;
+      };
+      const unsub = player.subscribe(onState);
+      onState(player.state());
+      $("[data-pick-reciter]", root).addEventListener("change", (e) => {
+        const st = player.state(), item = mushafItem(), here = recitedAyah(st);
+        store.set("reciter", e.target.value);
+        toast(isAr() ? reciter().ar : reciter().name);
+        surahsOnPage.forEach((s) => ayahTimings(reciter(), s));
+        if (!item) return;
+        // The new reciter takes over at the same ayah; when paused, at the next play.
+        const at = here || (surahsOnPage.includes(item.surah) ? ayahs.find((a) => a.s === item.surah) : { s: item.surah, n: 1 });
+        if (st.playing) recite(data, at.s, at.n);
+        else { player.stop(); recital.resume = { s: at.s, n: at.n, page: pageOf(at.s, at.n) }; }
       });
       root.addEventListener("click", (e) => {
         if (e.target.closest("[data-play-page]")) {
-          const items = [];
-          for (let pg = p; pg <= Math.min(604, p + 20); pg++) for (const a of data.pages[pg]) items.push({ url: ayahAudio(a.s, a.n), title: `${surahName(a.s).englishName} ${a.s}:${a.n}`, sub: "Mishary Alafasy", group: "mushaf", key: `${a.s}:${a.n}`, page: pg });
-          player.play(items);
+          const st = player.state();
+          if (mushafItem() && st.playing) return player.toggle();
+          if (mushafItem() && recital.page === p) return player.toggle();
+          const at = recital.resume?.page === p ? recital.resume : first;
+          return recite(data, at.s, at.n);
         }
         if (e.target.closest("[data-style]")) return textSheet(render);
         const size = e.target.closest("[data-size]");
@@ -372,8 +441,7 @@ export async function mushafView({ page }) {
         const ay = e.target.closest("[data-a]");
         if (ay) {
           const [s, n] = ay.dataset.a.split(":").map(Number);
-          const items = data.pages[p].filter((a) => a.s > s || (a.s === s && a.n >= n)).map((a) => ({ url: ayahAudio(a.s, a.n), title: `${surahName(a.s).englishName} ${a.s}:${a.n}`, sub: "Mishary Alafasy", group: "mushaf", key: `${a.s}:${a.n}`, page: p }));
-          player.play(items);
+          recite(data, s, n);
         }
       });
       return () => { unSwipe(); unsub(); document.removeEventListener("keydown", onKey); };

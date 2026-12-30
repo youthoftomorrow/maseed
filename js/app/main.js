@@ -50,7 +50,7 @@ function shell() {
     bar.classList.toggle("hidden", !s.item);
     if (!s.item) return;
     $("[data-pt]", bar).textContent = s.item.title || "MASEED";
-    $("[data-ps]", bar).textContent = `${s.item.sub || ""}${s.queue.length > 1 ? ` · ${nf(s.index + 1)}/${nf(s.queue.length)}` : ""}`;
+    $("[data-ps]", bar).textContent = `${s.item.sub || ""}${s.queue.length > 1 && s.item.group !== "mushaf" ? ` · ${nf(s.index + 1)}/${nf(s.queue.length)}` : ""}`;
     $("[data-toggle]", bar).innerHTML = icon(s.playing ? "pause" : "play");
     $("[data-rate]", bar).textContent = `${s.rate}×`;
     const seek = $("[data-seek]", bar);

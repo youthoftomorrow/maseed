@@ -700,3 +700,9 @@ table.timetable tr.today td { background: var(--primary-soft); font-weight: 700;
 /* Verses quoted inside other text */
 .hafs.quoted { font-size: 1.25em; line-height: 1.7; }
 .list .item .ar.hafs, .words .w.hafs { font-family: "MASEED Hafs"; }
+
+/* Mushaf: recite from the page, by the chosen reciter */
+.mushaf-bar { justify-content: space-between; flex-wrap: wrap; }
+.reciter-pick { display: flex; align-items: center; gap: 8px; min-width: 0; font-weight: 600; }
+.reciter-pick select { width: auto; max-width: 230px; }
+@media (max-width: 520px) { .mushaf-bar { position: static; } .mushaf-bar > * { flex: 1 1 100%; justify-content: center; } .reciter-pick select { flex: 1; max-width: none; } }
