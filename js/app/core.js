@@ -27,6 +27,13 @@ const webAr = {
   "Notifications are on.": "الإشعارات مفعّلة.",
   "Browsers can only call the Adhan while this page is open in a tab. For alarms when the phone is locked, use the MASEED app.":
     "لا يستطيع المتصفح رفع الأذان إلا والصفحة مفتوحة. للتنبيه والهاتف مقفل استخدم تطبيق المسيد.",
+  "Islamic New Year": "رأس السنة الهجرية", "Tasu'a": "تاسوعاء", "Ashura": "عاشوراء", "Ramadan Begins": "أول رمضان", "Last Ten Nights": "العشر الأواخر", "Eid al-Fitr": "عيد الفطر",
+  "First Ten Days of Dhul-Hijjah": "عشر ذي الحجة", "Eid al-Adha": "عيد الأضحى", "Days of Tashreeq": "أيام التشريق", "White Days": "الأيام البيض",
+  "1 Muharram — start of the Hijri year.": "1 محرم، بداية السنة الهجرية.", "Recommended fast alongside Ashura.": "يُستحب صيامه مع عاشوراء.",
+  "Fasting expiates the sins of the previous year (Muslim 1162).": "صيامه يكفّر السنة التي قبله (مسلم 1162).", "The month of fasting and the Quran.": "شهر الصيام والقرآن.",
+  "Seek Laylat al-Qadr in the odd nights.": "تُلتمس ليلة القدر في الليالي الوتر.", "Festival of breaking the fast. Fasting is not permitted.": "عيد الفطر من الصيام، ولا يجوز صيامه.",
+  "The best days of the year for good deeds.": "أفضل أيام السنة للعمل الصالح.", "Fasting expiates two years of sins for non-pilgrims (Muslim 1162).": "صيامه لغير الحاج يكفّر سنتين (مسلم 1162).",
+  "Festival of sacrifice. Fasting is not permitted.": "عيد الأضحية، ولا يجوز صيامه.", "11–13 Dhul-Hijjah: days of eating, drinking and remembrance.": "11–13 ذو الحجة: أيام أكل وشرب وذكر لله.",
   "Surahs": "السور", "Juz": "الأجزاء", "Bookmarks": "العلامات", "Search surahs": "ابحث في السور", "Reciter": "القارئ",
   "Continue from page": "تابع من الصفحة", "Open the Mushaf": "افتح المصحف", "Page": "صفحة", "Play surah": "تشغيل السورة",
   "Translation": "الترجمة", "Word by word": "كلمة بكلمة", "Tafsir": "التفسير", "Compare": "مقارنة الترجمات", "Copy": "نسخ", "Share": "مشاركة",
@@ -349,7 +356,7 @@ export async function render() {
 }
 function markNav(path) {
   const section = "/" + (path.split("/")[1] || "prayer");
-  const map = { "/surah": "/quran", "/mushaf": "/quran", "/dua": "/duas", "/hisn": "/duas", "/ruqyah": "/duas", "/tasbih": "/duas",
+  const map = { "/surah": "/quran", "/mushaf": "/quran", "/dua": "/duas", "/hisn": "/duas", "/month": "/prayer", "/ruqyah": "/duas", "/tasbih": "/duas",
     "/article": "/knowledge", "/prophets": "/knowledge", "/tree": "/knowledge", "/companions": "/knowledge", "/guide": "/knowledge",
     "/new-muslim": "/knowledge", "/kids": "/knowledge", "/teens": "/knowledge", "/youth": "/knowledge", "/circles": "/knowledge", "/school": "/knowledge", "/quran-classes": "/knowledge", "/arabic-classes": "/knowledge", "/hadith": "/knowledge", "/names": "/knowledge" };
   const tab = map[section] || section;

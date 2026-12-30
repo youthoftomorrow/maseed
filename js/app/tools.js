@@ -5,6 +5,7 @@ import { C, store, t, isAr, esc, icon, head, getJSON, toast, player, nf, hijri, 
 import { location_, schedule, locate, locationForm, bindLocationForm, startAdhanWatcher, VOICES, methodName, methodId } from "./prayer.js";
 import { reciter, reciterStrip, bindReciterStrip } from "./quran.js";
 import { duaCard, bindDuaCards } from "./duas.js";
+import { recommendedFasts, monthButton } from "./month.js";
 
 // ---------- More ----------
 export async function moreView() {
@@ -85,16 +86,6 @@ export async function trackerView() {
 
 // ---------- Calendar ----------
 function hijriParts(date) { return hijri(date); }
-function recommendedFasts(date) {
-  const h = hijriParts(date); const out = [];
-  if (h.month === 9 || (h.month === 10 && h.day === 1) || (h.month === 12 && h.day >= 10 && h.day <= 13)) return out;
-  if (h.month === 12 && h.day === 9) out.push("Day of Arafah");
-  if (h.month === 1 && h.day === 10) out.push("Ashura");
-  if (h.month === 1 && h.day === 9) out.push("Tasu'a");
-  if (h.day >= 13 && h.day <= 15) out.push("White Days");
-  if (date.getDay() === 1 || date.getDay() === 4) out.push("Monday / Thursday");
-  return out;
-}
 export async function calendarView({ m }) {
   const offset = Number(m || 0);
   const base = new Date(); base.setDate(1); base.setMonth(base.getMonth() + offset);
@@ -105,7 +96,7 @@ export async function calendarView({ m }) {
     const date = new Date(base.getFullYear(), base.getMonth(), d), h = hijriParts(date);
     const ev = C.events.filter((e) => e.month === h.month && e.day === h.day);
     const fasts = recommendedFasts(date);
-    cells.push(`<div class="d ${dayKey(date) === todayK ? "today" : ""} ${ev.length ? "event" : ""} ${fasts.length ? "fast" : ""}" title="${esc([...ev.map((e) => e.name), ...fasts].join(" · "))}"><b>${nf(h.day)}</b><span>${nf(d)}</span>${ev.length ? `<span style="color:var(--coral);font-weight:700">${esc(ev[0].name)}</span>` : ""}</div>`);
+    cells.push(`<div class="d ${dayKey(date) === todayK ? "today" : ""} ${ev.length ? "event" : ""} ${fasts.length ? "fast" : ""}" title="${esc([...ev.map((e) => e.name), ...fasts].map(t).join(" · "))}"><b>${nf(h.day)}</b><span>${nf(d)}</span>${ev.length ? `<span style="color:var(--coral);font-weight:700">${esc(t(ev[0].name))}</span>` : ""}</div>`);
   }
   const upcoming = [];
   for (let i = 0; i < 400 && upcoming.length < 8; i++) {
@@ -121,10 +112,11 @@ export async function calendarView({ m }) {
       <a class="iconbtn" href="#/calendar?m=${offset + 1}" aria-label="${esc(t("Next"))}">${icon("chevron-right", "flip")}</a></div>
     <div class="cal">${Array.from({ length: 7 }, (_, i) => `<div class="dow">${esc(fmtDate(new Date(2024, 0, 7 + i), { weekday: "short" }))}</div>`).join("")}${cells.join("")}</div>
     <p class="small muted">${esc(isAr() ? "المربع الملون: مناسبة. النقطة: صيام مستحب." : "Tinted day: Islamic event. Dot: recommended fast.")}</p>
+    <div style="margin-top:12px">${monthButton("calendar", offset)}</div>
     <h2 class="sec">${esc(t("Upcoming"))}</h2>
-    <div class="list">${upcoming.map(({ e, d, i }) => `<div class="item"><span class="num">${esc(i === 0 ? "★" : nf(i))}</span><div class="grow"><div class="t">${esc(e.name)} ${e.major ? `<span class="badge coral">${esc(isAr() ? "مهم" : "Major")}</span>` : ""}</div><div class="s">${esc(e.detail)}</div></div><div class="end small muted">${esc(fmtDate(d, { day: "numeric", month: "short" }))}<br>${i === 0 ? esc(t("Today")) : `${nf(i)} ${esc(isAr() ? "يومًا" : "days")}`}</div></div>`).join("")}</div>
+    <div class="list">${upcoming.map(({ e, d, i }) => `<div class="item"><span class="num">${esc(i === 0 ? "★" : nf(i))}</span><div class="grow"><div class="t">${esc(t(e.name))} ${e.major ? `<span class="badge coral">${esc(isAr() ? "مهم" : "Major")}</span>` : ""}</div><div class="s">${esc(t(e.detail))}</div></div><div class="end small muted">${esc(fmtDate(d, { day: "numeric", month: "short" }))}<br>${i === 0 ? esc(t("Today")) : `${nf(i)} ${esc(isAr() ? "يومًا" : "days")}`}</div></div>`).join("")}</div>
     <h2 class="sec">${esc(t("Recommended fasts"))}</h2>
-    <div class="list">${Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() + i); return { d, f: recommendedFasts(d) }; }).filter((x) => x.f.length).slice(0, 6).map(({ d, f }) => `<div class="item">${icon("moon")}<div class="grow"><div class="t">${esc(fmtDate(d, { weekday: "long", day: "numeric", month: "long" }))}</div><div class="s">${esc(f.join(" · "))}</div></div></div>`).join("")}</div>`;
+    <div class="list">${Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() + i); return { d, f: recommendedFasts(d) }; }).filter((x) => x.f.length).slice(0, 6).map(({ d, f }) => `<div class="item">${icon("moon")}<div class="grow"><div class="t">${esc(fmtDate(d, { weekday: "long", day: "numeric", month: "long" }))}</div><div class="s">${esc(f.map(t).join(" · "))}</div></div></div>`).join("")}</div>`;
   return { title: "Calendar", html };
 }
 

@@ -1,6 +1,7 @@
 // Boots the MASEED web app: language, theme, content, navigation, routes, the mini player and the Adhan watcher.
 import { store, t, isAr, esc, icon, setLang, applyTheme, loadContent, route, render, player, nf, $ } from "./core.js";
 import { prayerView, qiblaView, startAdhanWatcher } from "./prayer.js";
+import { monthView } from "./month.js";
 import { quranHome, surahView, mushafView } from "./quran.js";
 import { duasHome, duaCategory, duaDetail, hisnHome, hisnChapter, ruqyahView, tasbihView } from "./duas.js";
 import { knowledgeHome, articleView, prophetsView, treeView, companionsView, guideView, newMuslimView, hadithList, hadithView, namesView } from "./knowledge.js";
@@ -77,6 +78,7 @@ function routes() {
   route("/companions", companionsView); route("/guide/:id", guideView); route("/new-muslim", newMuslimView);
   route("/hadith", hadithList); route("/hadith/:coll", hadithList); route("/hadith/:coll/:id", hadithView); route("/names", namesView);
   learnRoutes(route); circleRoutes(route); schoolRoutes(route); parentRoutes(route);
+  route("/month", monthView);
   route("/more", moreView); route("/tracker", trackerView); route("/calendar", calendarView); route("/ramadan", ramadanView);
   route("/khatmah", khatmahView); route("/zakat", zakatView); route("/mosques", mosquesView); route("/live", liveView);
   route("/settings", settingsView); route("/about", aboutView);

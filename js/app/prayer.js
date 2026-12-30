@@ -1,5 +1,6 @@
 // Prayer times (AlAdhan), the Adhan while the site is open, Adhan voices, monthly timetable, and the Qibla compass.
-import { C, store, t, isAr, esc, icon, head, getJSON, toast, fmtTime, fmtDate, hijri, nf, modal, $, $$ } from "./core.js";
+import { C, store, t, isAr, esc, icon, head, getJSON, toast, fmtTime, fmtDate, dayKey, hijri, nf, modal, $, $$ } from "./core.js";
+import { monthButton } from "./month.js";
 
 export const PRAYERS = [
   { key: "Fajr", ar: "الفجر", icon: "moon", alert: true },
@@ -58,7 +59,7 @@ export const methodId = () => {
   const loc = location_(); const chosen = store.get("method", "auto");
   return chosen === "auto" ? (loc ? recommendedMethod(loc.lat, loc.lng) : 3) : Number(chosen);
 };
-export const methodName = (id) => C.methods.find((m) => m.id === id)?.title || "";
+export const methodName = (id) => t(C.methods.find((m) => m.id === id)?.title || "");
 
 const inflight = new Map();
 function month(year, monthIndex) {
@@ -96,6 +97,24 @@ async function loadMonth(year, monthIndex) {
     }
     if (!data.length) throw err;
   }
+  return parseDays(data);
+}
+/** Every day of a month, for printing. Days the month calendar didn't give are fetched one by one; throws if any is still missing. */
+export async function fullMonth(year, monthIndex, onProgress = () => {}) {
+  const count = new Date(year, monthIndex + 1, 0).getDate(), loc = location_();
+  const got = new Map((await month(year, monthIndex).catch(() => [])).map((d) => [d.key, d]));
+  const missing = Array.from({ length: count }, (_, i) => i + 1).filter((d) => !got.has(dayKey(new Date(year, monthIndex, d))));
+  const query = `latitude=${loc.lat.toFixed(4)}&longitude=${loc.lng.toFixed(4)}&method=${methodId()}&school=${store.get("hanafi", false) ? 1 : 0}`;
+  for (let i = 0; i < missing.length; i += 4) {
+    onProgress(got.size);
+    if (i) await new Promise((r) => setTimeout(r, 500));
+    const batch = await Promise.all(missing.slice(i, i + 4).map((d) => getJSON(`https://api.aladhan.com/v1/timings/${String(d).padStart(2, "0")}-${String(monthIndex + 1).padStart(2, "0")}-${year}?${query}`)));
+    parseDays(batch.map((b) => b.data)).forEach((d) => got.set(d.key, d));
+  }
+  if (got.size < count) throw new Error("incomplete month");
+  return [...got.values()].sort((a, b) => a.date - b.date);
+}
+function parseDays(data) {
   return data.map((day) => {
     const zone = day.meta.timezone;
     const [d, m, y] = day.date.gregorian.date.split("-").map(Number);
@@ -252,6 +271,7 @@ export async function prayerView() {
       <div class="dates">${esc(isAr() ? h.ar : h.en)} · ${esc(fmtDate(new Date()))}</div>
       <div class="next"><div><small>${esc(t("Next prayer"))}</small><div class="name" data-next-name></div><div class="at" data-next-at></div></div>
         <div class="count" data-count aria-live="off">--:--:--</div></div>
+      <a class="sky-print" href="#/month?kind=times">${icon("scroll")}${esc(isAr() ? "طباعة الشهر / PDF" : "Print month / PDF")}</a>
       <div class="meta">${esc(t("Calculation method"))}: ${esc(methodName(method))}${store.get("hanafi", false) ? ` · ${esc(t("Hanafi Asr (later)"))}` : ""}</div>
     </div>
     <div class="list times" data-times>${PRAYERS.map((p) => {
@@ -277,14 +297,15 @@ export async function prayerView() {
     <div class="card"><div class="grid" style="--min:260px">
       <div class="field"><label for="method">${esc(t("Calculation method"))}</label>
         <select id="method" data-method><option value="auto">${esc(t("Automatic (by region)"))} — ${esc(methodName(recommendedMethod(loc.lat, loc.lng)))}</option>
-        ${C.methods.filter((m) => m.id !== 0).map((m) => `<option value="${m.id}" ${String(store.get("method", "auto")) === String(m.id) ? "selected" : ""}>${esc(m.title)}</option>`).join("")}</select></div>
+        ${C.methods.filter((m) => m.id !== 0).map((m) => `<option value="${m.id}" ${String(store.get("method", "auto")) === String(m.id) ? "selected" : ""}>${esc(t(m.title))}</option>`).join("")}</select></div>
       <label class="row" style="justify-content:space-between;align-self:end;padding:10px 0"><span>${esc(t("Hanafi Asr (later)"))}</span><span class="switch"><input type="checkbox" data-hanafi ${store.get("hanafi", false) ? "checked" : ""}><span></span></span></label>
     </div></div>
 
     <h2 class="sec">${esc(t("Timetable"))} <span class="ar">جدول المواقيت</span></h2>
     <div class="card flat scroll-x"><table class="timetable"><thead><tr><th>${esc(t("Date"))}</th>${PRAYERS.map((p) => `<th>${isAr() ? p.ar : esc(t(p.key))}</th>`).join("")}</tr></thead>
       <tbody>${days.filter((d) => d.date.getMonth() === new Date().getMonth()).map((d) => `<tr class="${d.key === today.key ? "today" : ""}"><td>${esc(fmtDate(d.date, { day: "numeric", month: "short" }))}</td>${PRAYERS.map((p) => `<td>${esc(fmtTime(d.times[p.key], d.zone))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-    <p class="small muted">${esc(isAr() ? "المواقيت من AlAdhan والبحث عن المدن من Open-Meteo." : "Times from AlAdhan; city search by Open-Meteo.")}</p>`;
+    <p class="small muted">${esc(isAr() ? "المواقيت من AlAdhan والبحث عن المدن من Open-Meteo." : "Times from AlAdhan; city search by Open-Meteo.")}</p>
+    <div>${monthButton("times")}</div>`;
 
   return {
     title: "Prayer", html,
