@@ -1,5 +1,5 @@
 // Duas (Rabbana, Ramadan, 19 topics, feelings, favourites), Hisn al-Muslim with recordings, Ruqyah and the Tasbih.
-import { C, store, t, isAr, esc, icon, head, getJSON, toast, player, copyText, shareText, shareImage, nf, dayOfYearSeed, $, $$ } from "./core.js";
+import { C, store, t, kn, isAr, esc, icon, head, getJSON, toast, player, copyText, shareText, shareImage, nf, dayOfYearSeed, $, $$ } from "./core.js";
 import { ayahEnd } from "./script.js";
 import { mushafData, ayahAudio } from "./quran.js";
 
@@ -13,7 +13,7 @@ const favs = () => new Set(store.get("favDuas", []));
 export function duaCard(d, { open = true } = {}) {
   const fav = favs().has(d.id);
   return `<article class="dua" data-dua="${esc(d.id)}">
-    <div class="title"><div class="grow">${open ? `<a href="#/dua/${esc(d.id)}" style="color:inherit;text-decoration:none">${esc(d.title)}</a>` : esc(d.title)}</div>
+    <div class="title"><div class="grow">${open ? `<a href="#/dua/${esc(d.id)}" style="color:inherit;text-decoration:none">${esc(kn(d.title))}</a>` : esc(kn(d.title))}</div>
       <button class="iconbtn sm play" data-play aria-label="${esc(t("Play"))}" ${d.audio.length ? "" : "disabled title=\"" + esc(t("No recording is available for this dua yet.")) + "\""}>${icon("play")}</button></div>
     <div class="arabic">${esc(d.ar)}</div>
     ${d.tr ? `<div class="tr">${esc(d.tr)}</div>` : ""}
@@ -32,9 +32,9 @@ export function bindDuaCards(root, list) {
     const card = e.target.closest("[data-dua]"); if (!card) return;
     const d = list.find((x) => x.id === card.dataset.dua); if (!d) return;
     const b = e.target.closest("button"); if (!b) return;
-    if (b.hasAttribute("data-play")) player.play(d.audio.map((url, i) => ({ url, title: d.title, sub: d.ref, group: `dua-${d.id}`, i })));
+    if (b.hasAttribute("data-play")) player.play(d.audio.map((url, i) => ({ url, title: kn(d.title), sub: d.ref, group: `dua-${d.id}`, i })));
     if (b.hasAttribute("data-copy")) copyText(`${d.ar}\n\n${d.tr ? d.tr + "\n\n" : ""}${d.en}\n\n— ${d.ref}`);
-    if (b.hasAttribute("data-share")) shareText(d.title, `${d.ar}\n\n${d.en}\n\n— ${d.ref}`);
+    if (b.hasAttribute("data-share")) shareText(kn(d.title), `${d.ar}\n\n${d.en}\n\n— ${d.ref}`);
     if (b.hasAttribute("data-img")) shareImage({ arabic: d.ar, english: d.en, source: d.ref });
     if (b.hasAttribute("data-fav")) {
       const set = favs(); set.has(d.id) ? set.delete(d.id) : set.add(d.id); store.set("favDuas", [...set]);
@@ -60,7 +60,7 @@ export async function duasHome() {
     <div data-home>
       <div class="grid" style="--min:170px">${tiles.map(([href, en, ar, ic, c, sub]) => `<a class="tile" href="${href}" style="--c:${c}"><span class="ico">${icon(ic)}</span><div><b>${isAr() ? esc(ar) : esc(t(en))}</b>${isAr() ? "" : `<div class="ar">${esc(ar)}</div>`}</div><p>${esc(sub)}</p></a>`).join("")}</div>
       <h2 class="sec">${esc(t("How are you feeling?"))} <span class="ar">كيف حالك؟</span></h2>
-      <div class="feel">${C.emotionTags.map((tag) => `<a class="chip" href="#/duas/feeling-${encodeURIComponent(tag)}">${esc(t(tag[0].toUpperCase() + tag.slice(1)))}</a>`).join("")}</div>
+      <div class="feel">${C.emotionTags.map((tag) => `<a class="chip" href="#/duas/feeling-${encodeURIComponent(tag)}">${esc(kn(tag[0].toUpperCase() + tag.slice(1)))}</a>`).join("")}</div>
       <h2 class="sec">${esc(t("Dua of the day"))} <span class="ar">دعاء اليوم</span></h2>
       <div data-today>${duaCard(today)}</div>
       <h2 class="sec">${esc(t("Categories"))} <span class="ar">التصنيفات</span><a href="#/duas/favourites">${icon("heart")} ${esc(t("Favourites"))}</a></h2>
@@ -78,7 +78,7 @@ export async function duasHome() {
         const q = e.target.value.trim().toLowerCase();
         home.classList.toggle("hidden", !!q); results.classList.toggle("hidden", !q);
         if (!q) return;
-        const hits = C.duas.filter((d) => [d.title, d.tr, d.en, d.ref, d.ar, ...(d.tags || [])].join(" ").toLowerCase().includes(q)).slice(0, 40);
+        const hits = C.duas.filter((d) => [d.title, kn(d.title), d.tr, d.en, d.ref, d.ar, ...(d.tags || [])].join(" ").toLowerCase().includes(q)).slice(0, 40);
         results.innerHTML = hits.length ? hits.map((d) => duaCard(d)).join("") : `<div class="empty">${esc(isAr() ? "لا نتائج" : "No duas match.")}</div>`;
       });
     },
@@ -90,7 +90,7 @@ export async function duaCategory({ cat }) {
   if (cat === "favourites") { const f = favs(); list = C.duas.filter((d) => f.has(d.id)); title = "Favourites"; ar = "المفضلة"; }
   else if (cat.startsWith("feeling-")) {
     const tag = decodeURIComponent(cat.slice(8)); list = C.duas.filter((d) => d.tags.includes(tag));
-    title = tag[0].toUpperCase() + tag.slice(1); ar = "";
+    title = kn(tag[0].toUpperCase() + tag.slice(1)); ar = "";
   } else { const c = C.duaCategories.find((x) => x.id === cat); list = C.duas.filter((d) => d.cat === cat); title = c?.title || cat; ar = c?.ar; }
   const playable = list.filter((d) => d.audio.length);
   const html = `${head(title, ar, { back: "#/duas", extra: playable.length ? `<button class="btn coral" data-all>${icon("play")}${esc(t("Play all"))}</button>` : "" })}
@@ -99,7 +99,7 @@ export async function duaCategory({ cat }) {
     title, html,
     mount(root) {
       bindDuaCards(root, list);
-      $("[data-all]", root)?.addEventListener("click", () => player.play(playable.flatMap((d) => d.audio.map((url) => ({ url, title: d.title, sub: d.ref, group: `dua-${d.id}` })))));
+      $("[data-all]", root)?.addEventListener("click", () => player.play(playable.flatMap((d) => d.audio.map((url) => ({ url, title: kn(d.title), sub: d.ref, group: `dua-${d.id}` })))));
     },
   };
 }
@@ -107,12 +107,12 @@ export async function duaCategory({ cat }) {
 export async function duaDetail({ id }) {
   const d = C.duas.find((x) => x.id === id) || C.ruqyah.duas.find((x) => x.id === id);
   if (!d) return { html: `<div class="empty">404</div>` };
-  const html = `${head(d.title, "", { back: `#/duas/${d.cat}` })}${duaCard(d, { open: false })}
+  const html = `${head(kn(d.title), "", { back: `#/duas/${d.cat}` })}${duaCard(d, { open: false })}
     <div class="card center" style="margin-top:12px"><div class="label">${esc(t("Repeat"))} · ${nf(d.rep)} ${esc(t("times"))}</div>
       <button class="bead" data-count style="width:180px;margin:14px auto"><div><div class="n" data-n>0</div><div class="of">/ ${nf(d.rep)}</div></div></button>
       <button class="btn ghost sm" data-reset>${icon("refresh")}${esc(t("Reset"))}</button></div>`;
   return {
-    title: d.title, html,
+    title: kn(d.title), html,
     mount(root) {
       bindDuaCards(root, [d]);
       let n = 0;
@@ -177,7 +177,7 @@ export async function hisnChapter({ id }) {
     ${items.map((d) => duaCard(d, { open: false })).join("")}`;
   return { title: ch.title, html, mount(root) {
     bindDuaCards(root, items);
-    $("[data-all]", root).addEventListener("click", () => player.play(items.filter((d) => d.audio.length).map((d) => ({ url: d.audio[0], title: d.title, sub: "Hisn al-Muslim" }))));
+    $("[data-all]", root).addEventListener("click", () => player.play(items.filter((d) => d.audio.length).map((d) => ({ url: d.audio[0], title: kn(d.title), sub: "Hisn al-Muslim" }))));
   } };
 }
 
